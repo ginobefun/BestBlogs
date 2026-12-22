@@ -313,7 +313,6 @@ BestBlogs 与读见完全公开建造过程，以下是部分建造日志与背�
 | [docs/2-PRODUCT.md](./docs/2-PRODUCT.md) | 产品策略、能力矩阵与产品边界 |
 | [docs/3-BRAND.md](./docs/3-BRAND.md) | 品牌基线与表达规范 |
 | [docs/5-DESIGN.md](./docs/5-DESIGN.md) | 视觉与交互设计原则 |
-| [docs/6-UI-SPEC.md](./docs/6-UI-SPEC.md) | UI 设计规范与视觉细节 |
 | [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) | 当前阶段与已上线能力概览 |
 | [docs/10-TERMINOLOGY.md](./docs/10-TERMINOLOGY.md) | 术语与品牌统一表达标准 |
 

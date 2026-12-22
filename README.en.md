@@ -311,7 +311,6 @@ BestBlogs and Dujian are built in public. Here are behind-the-scenes posts on pr
 | [docs/2-PRODUCT.md](./docs/2-PRODUCT.md) | Product strategy, capability matrix, and boundaries |
 | [docs/3-BRAND.md](./docs/3-BRAND.md) | Brand guidelines and expression standards |
 | [docs/5-DESIGN.md](./docs/5-DESIGN.md) | Visual and interaction design principles |
-| [docs/6-UI-SPEC.md](./docs/6-UI-SPEC.md) | UI specifications and visual guidelines |
 | [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) | Current phase and live capabilities overview |
 | [docs/10-TERMINOLOGY.md](./docs/10-TERMINOLOGY.md) | Unified terminology and brand copy standards |
 
