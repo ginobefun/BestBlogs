@@ -100,7 +100,7 @@ describe.skipIf(!shouldRun)('bestblogs CLI E2E smoke', () => {
       expect(first.resourceId).toBeTypeOf('string')
       // candidateSource 可能为 null（老数据尚未 enrich），但若存在必须是合法枚举
       if (first.candidateSource) {
-        expect(['my_brief', 'public_brief', 'public_brief_fallback', 'for_you', 'following'])
+        expect(['my_brief', 'public_brief', 'public_brief_fallback', 'following'])
           .toContain(first.candidateSource)
       }
     }

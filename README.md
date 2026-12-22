@@ -3,16 +3,17 @@
 > **Discover content truly worth your time.**  
 > 发现真正适合你的高质量内容 —— BestBlogs 是 AI 驱动的私人阅读助手。
 
-替你判断什么值得读、协助你读得更快读得更顺、和你一起学习让推荐越来越贴合你。原生接入 RSS / Newsletter / Twitter / YouTube / Podcast 五种源，打通中英双语质量池。目前已有超过 **2 万**注册用户。
+BestBlogs 专注高质量内容的采集、精选与个人阅读，帮你发现值得读的文章、播客和视频，并持续开放面向开发者的能力（RSS / OpenAPI / CLI / Skills）；[读见](https://dujian.net/about)是 BestBlogs 出品的兴趣阅读平台，把你关心的话题持续整理成专栏。
 
-**v2.4.0 里程碑**：Pro 开通后 15 分钟内即可收到首份个性化早报；粘贴链接自动识别并接入 YouTube / 小宇宙 / 公众号订阅源；我的阅读、我的关注全面合并重组，私人阅读助手工作流更完整。
+你可以先读《BestBlogs AI 早报》和《BestBlogs 精选周刊》的往期，喜欢再订阅。使用读见 Pro 还可以定制私人专栏，试读样刊后再启用。两站共用账号和 Pro 权益，需分别登录。
 
-**世界杯专刊已上线**：围绕赛前信息、赛后回顾与精选内容做轻量更新，方便看球前后快速跟上关键脉络。
+BestBlogs 支持 RSS、Newsletter、Twitter、YouTube 和播客，提供中英文内容。
 
 <p align="center">
-  <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 Try BestBlogs.dev →</b></a> &nbsp;·&nbsp;
-  <a href="https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-secondary"><b>📬 Subscribe Newsletter</b></a> &nbsp;·&nbsp;
-  <a href="https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-pro"><b>⭐ Try Pro (7-day free)</b></a> &nbsp;·&nbsp;
+  <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 打开 BestBlogs →</b></a> &nbsp;·&nbsp;
+  <a href="https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-dujian"><b>📖 探索读见（dujian.net）</b></a> &nbsp;·&nbsp;
+  <a href="https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-secondary"><b>📬 订阅《BestBlogs 精选周刊》</b></a> &nbsp;·&nbsp;
+  <a href="https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-pro"><b>⭐ 了解 Pro</b></a> &nbsp;·&nbsp;
   <a href="./README.en.md"><b>English</b></a>
 </p>
 
@@ -51,8 +52,8 @@ BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端�
 
 | 入口 | 说明 |
 |---|---|
-| **每日早报** | 中英双语图文 + 10-15 分钟播客（Apple / Spotify / 小宇宙）+ 海报 / Telegram / X / RSS 多渠道分发 |
-| **精选周刊** | 每周精审一份高质量内容合集，对本周值得回顾的内容做二次提纯 |
+| **BestBlogs AI 早报** | 中英双语图文 + 10-15 分钟播客（Apple / Spotify / 小宇宙）+ 海报 / Telegram / X / RSS 多渠道分发 |
+| **BestBlogs 精选周刊** | 每周精审一份高质量内容合集，对本周值得回顾的内容做二次提纯 |
 | **主题解读** | 围绕重要事件 / 领域 / 人物 / 关键产品对比形成的编辑式深度解读，把碎片内容聚合成主题全景 |
 | **内容广场** | BestBlogs 全部公开内容的浏览主入口，「精选 / 最新」双视角，不做个性化排序 |
 
@@ -60,7 +61,7 @@ BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端�
 
 | 入口 | 说明 |
 |---|---|
-| **我的早报** | 基于关注、兴趣标签与阅读行为的个性化每日早报（图文 + 邮件），Pro 解锁；**Pro 开通后 15 分钟内即送首份** |
+| **我的早报** | BestBlogs Pro 根据你的关注和阅读偏好选文，可在网页阅读或开启邮件订阅。 |
 | **我的关注** | 五种源（RSS / Newsletter / Twitter / YouTube / Podcast）三列工作台统一管理；粘贴 YouTube / 小宇宙 / 公众号链接即可自动识别并接入 |
 | **我的阅读** | AI 伴读协助理解（摘要 / 翻译 / 提问 / 章节跳转）+ 图书馆沉淀（书签 / 划线 / 历史） |
 | **我的回顾** | 每天晚间自动生成一份回顾页，把当日阅读足迹组织成「一天的阅读小结」 |
@@ -77,7 +78,7 @@ BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端�
 
 **公共策展层**
 
-![每日早报](./images/public_daily_brief.png)
+![BestBlogs AI 早报](./images/public_daily_brief.png)
 
 ![内容广场](./images/explore_contents.png)
 
@@ -91,30 +92,52 @@ BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端�
 
 ---
 
-## 3. Free vs Pro
+## 3. 读见（dujian.net）：BestBlogs 出品的兴趣阅读平台
 
-Free 不是试用版，而是独立可用的高质量阅读产品。Pro 是完整私人阅读助手工作流的兑现。
+> **读你关心的，见识新的世界。**  
+> 读见是一个**兴趣阅读平台**，用 AI 按主题持续选编内容。读者可以订阅公开专栏，也可以按自己的喜好定制私人专栏。
 
-| 能力 | Free | Pro |
+2026 年 10 月，我们上线了面向专栏阅读的新产品 **[读见（dujian.net）](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-section)**（微信服务号「读见网」）。把两个产品放在一起看，分工清晰互补：
+
+| 产品 | 定位与职责 | 核心形态 |
 |---|---|---|
-| **公共策展层全部入口** | ✅ 完整开放 | ✅ 完整开放 |
-| 每日早报 / 精选周刊 / 主题解读 / 内容广场 | ✅ | ✅ |
-| **我的早报（个性化）** | ❌ | ✅ 图文 + 邮件每日触达 |
-| **我的回顾** | ❌ | ✅ 日终阅读小结 |
-| **自定义视图** | ❌ | ✅ 按主题 / 标签 / 来源组合 |
-| **关注源数量** | 限量 | **10× 显著放宽** |
-| **AI 伴读** | 3 次/天 | **30 次/天（10×）** |
-| **沉浸式翻译** | 3 次/天 | **30 次/天（10×）** |
-| **基础阅读沉淀**（书签 / 划线 / 历史） | ✅ | ✅ |
-| **OpenAPI v2 接入** | ✅ | ✅ |
+| **BestBlogs**（[bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-bb)） | **AI 驱动的私人阅读助手**——专注高质量内容的采集与精选、跨语言阅读理解与个人早报，并持续开放面向开发者的能力 | 公共策展、我的空间、AI 伴读与沉浸式翻译、RSS / OpenAPI / CLI / Skills |
+| **读见**（[dujian.net](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-dujian)） | **兴趣阅读平台**——把你关心的话题做成持续更新的专栏，让认真阅读与分享的人相遇 | 公开专栏（日报 / 周刊 / 月刊）、私人专栏（读见 Pro）、主理人工作台与订阅更新 |
 
-**Pro 试用**：新用户 7 天、老用户 14 天免费试用，完整体验私人阅读助手工作流 → [立即试用 Pro](https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=free-vs-pro)
+### 在读见能做什么
 
-> 配额具体数字由后端动态调整；BestBlogs 不做首屏强弹窗、强制升级和骚扰式触达，升级动机来自用户真实触达能力天花板。
+- **订阅公开专栏（免费）**：读见协助整理候选，不同领域的主理人审稿把关。无需订阅即可先读往期，喜欢再订阅。《BestBlogs AI 早报》与《BestBlogs 精选周刊》也已同步入驻读见专栏。→ [浏览公开专栏](https://dujian.net/columns?utm_source=github&utm_medium=readme&utm_campaign=dujian-columns)
+- **定制私人专栏（读见 Pro）**：写下你长期关心的主题、想多读的内容与偏好的来源，先试读样刊、满意再启用。后续按你的阅读和反馈持续选编更新。→ [了解读见](https://dujian.net/about?utm_source=github&utm_medium=readme&utm_campaign=dujian-about)
+- **成为专栏主理人**：无论大众议题还是小众热爱，你都可以围绕自己喜欢的话题办一份专栏——AI 按期整理备稿，每期由你挑文定序再发布，找到志同道合的读者。→ [阅读《做 BestBlogs 的第三年，想给你写封信》](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=reader-letter)
+- **账号与 Pro 权益互通**：直接使用原有 BestBlogs 账号即可登录读见，无需重复注册；有效 Pro 权益在两站通用，各自维护登录态。
 
 ---
 
-## 4. 快速上手
+## 4. Free vs Pro
+
+免费版可以浏览精选内容、关注来源和在读见订阅公开专栏。Pro 解锁 BestBlogs「我的早报」与读见「私人专栏」等完整能力。
+
+| 能力 | Free | Pro |
+|---|---|---|
+| **在读见订阅公开专栏** | ✅ | ✅ |
+| BestBlogs AI 早报 / BestBlogs 精选周刊 / 主题解读 / 内容广场 | ✅ | ✅ |
+| **我的早报** | ❌ | ✅ 网页和邮件 |
+| **创建读见私人专栏** | ❌ | ✅ |
+| **我的回顾** | ❌ | ✅ 日终阅读小结 |
+| **自定义视图** | ❌ | ✅ 按主题 / 标签 / 来源组合 |
+| **关注源数量** | 限量 | **显著放宽** |
+| **AI 伴读** | 每日免费额度 | **显著放宽** |
+| **沉浸式翻译** | 每日免费额度 | **显著放宽** |
+| **基础阅读沉淀**（书签 / 划线 / 历史） | ✅ | ✅ |
+| **OpenAPI v2 / CLI / Skills 接入** | ✅ | ✅ |
+
+符合条件的新账号注册时可获得 Pro 试用。查看[当前 Pro 权益](https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=free-vs-pro) 或 [读见会员权益](https://dujian.net/membership?utm_source=github&utm_medium=readme&utm_campaign=free-vs-pro-dujian)。
+
+> 具体配额与价格以两站会员页的当前说明为准。
+
+---
+
+## 5. 快速上手
 
 **直接浏览**：访问 [bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=quickstart-web)，免费阅读所有公开内容。
 
@@ -136,26 +159,27 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 ---
 
-## 5. 订阅
+## 6. 订阅
 
-每周五发送**精选周刊（Featured Weekly Newsletter）**，由 AI 初评 + 编辑精审形成本周高质量内容合集，覆盖图文、邮件、图文精读、播客四种形态 → [浏览往期](https://www.bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=newsletter-section)
+每周五发送 **BestBlogs 精选周刊（BestBlogs Weekly）**，由 AI 初评 + 编辑精审形成本周高质量内容合集，覆盖图文、邮件、图文精读、播客四种形态 → [浏览往期](https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=newsletter-section)
 
-![精选周刊](./images/newsletters.png)
+![BestBlogs 精选周刊](./images/newsletters.png)
 
 ---
 
-## 6. RSS 订阅
+## 7. RSS 订阅
 
-BestBlogs.dev 支持灵活的 RSS 订阅：
+内容订阅默认最多返回 100 条。阅读器同步频繁时，可在地址里加 `limit=20` 或 `limit=50`，减少下载量。两次同步之间新增内容超过上限时，阅读器可能漏掉较早的条目。周刊和早报单独提供订阅。
 
 | 订阅范围 | 地址 |
 |---|---|
-| 全站 | `https://www.bestblogs.dev/zh/feeds/rss` |
-| 仅精选内容 | `https://www.bestblogs.dev/zh/feeds/rss?featured=y` |
-| 编程类文章 | `https://www.bestblogs.dev/zh/feeds/rss?category=programming&type=article` |
-| AI 高分内容（英文） | `https://www.bestblogs.dev/en/feeds/rss?category=ai&minScore=90` |
-| 精选周刊（Newsletter） | `https://www.bestblogs.dev/zh/feeds/rss/newsletter` |
-| 每日早报 | `https://www.bestblogs.dev/zh/feeds/rss/daily-brief` |
+| 全站 | `https://bestblogs.dev/zh/feeds/rss` |
+| 最新 20 条播客 | `https://bestblogs.dev/zh/feeds/rss?type=podcast&limit=20` |
+| 仅精选内容 | `https://bestblogs.dev/zh/feeds/rss?featured=y` |
+| 编程类文章 | `https://bestblogs.dev/zh/feeds/rss?category=programming&type=article` |
+| AI 高分内容（英文） | `https://bestblogs.dev/en/feeds/rss?category=ai&minScore=90` |
+| BestBlogs 精选周刊（BestBlogs Weekly） | `https://bestblogs.dev/zh/feeds/rss/newsletter` |
+| BestBlogs AI 早报 | `https://bestblogs.dev/zh/feeds/rss/daily-brief` |
 
 更多参数说明见 [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)。
 
@@ -187,7 +211,7 @@ BestBlogs 团队正在系统整理高质量 RSS 订阅源，按来源类型分�
 
 ---
 
-## 7. 开放 API（v2）
+## 8. 开放 API（v2）
 
 BestBlogs v2 API 面向开发者开放，提供内容发现、阅读与个人数据管理能力。
 
@@ -205,11 +229,11 @@ BestBlogs v2 API 面向开发者开放，提供内容发现、阅读与个人数
 
 典型使用路径：认证 → Intake 建立画像 → Discover 发现内容 → Read 深度阅读 → Capture 留存笔记
 
-> v1 API 已停止接入，历史文档见 [archive/v1-openapi.md](./archive/v1-openapi.md)
+> v1 API 已停止接入，历史文档见 Git history（原 `archive/v1-openapi.md`）
 
 ---
 
-## 8. CLI & Agent Skills
+## 9. CLI & Agent Skills
 
 ### @bestblogs/cli
 
@@ -218,7 +242,7 @@ BestBlogs v2 API 面向开发者开放，提供内容发现、阅读与个人数
 ```bash
 npm install -g @bestblogs/cli
 bestblogs auth login
-bestblogs intake setup           # 冷启动：选兴趣标签
+bestblogs intake setup           # 冷启动：关注推荐源并完成引导
 bestblogs discover today --limit 20
 bestblogs read deep <resourceId>
 bestblogs capture bookmark add <resourceId> --note "值得反复读"
@@ -230,7 +254,16 @@ bestblogs capture bookmark add <resourceId> --note "值得反复读"
 
 ### BestBlogs Skills
 
-一组 SKILL.md 文件，让 Claude Code / Codex / Cursor / OpenClaw 等 Agent 主动触发 BestBlogs 能力（25 个稳定原语）。
+一组 `SKILL.md` 文件（共 **8 个 Skills、38 个稳定原语**），让 Claude Code / Codex / Cursor / OpenClaw 等 Agent 主动触发 BestBlogs 能力：
+
+- `bestblogs-brief`（查看《BestBlogs AI 早报》与「我的早报」）
+- `bestblogs-discover`（今日精选、关注流、搜索与《BestBlogs 精选周刊》）
+- `bestblogs-trending`（今日 / 本周 / 本月热门内容）
+- `bestblogs-topic`（主题解读与主题筛选）
+- `bestblogs-read`（深度阅读与全文获取）
+- `bestblogs-capture`（书签、划线笔记与阅读历史）
+- `bestblogs-explain`（兴趣画像与评分解释）
+- `bestblogs-profile`（冷启动与配置状态）
 
 ```bash
 npx @bestblogs/skills             # 默认安装到 Claude Code 和 Codex
@@ -240,6 +273,7 @@ npx @bestblogs/skills upgrade     # 升级到最新版
 
 安装后直接说：
 - 「今天有什么值得读的？」→ `bestblogs-discover`
+- 「给我看今天的早报」→ `bestblogs-brief`
 - 「深度阅读这篇」→ `bestblogs-read`
 - 「收藏这篇，加笔记」→ `bestblogs-capture`
 - 「为什么推这条给我？」→ `bestblogs-explain`
@@ -251,75 +285,72 @@ npx @bestblogs/skills upgrade     # 升级到最新版
 
 ---
 
-## 9. Build in Public
+## 10. Build in Public
 
-BestBlogs 是一个完全公开建造过程的独立产品，以下是部分建造日志与背后的思考：
+BestBlogs 与读见完全公开建造过程，以下是部分建造日志与背后的思考：
 
 | 文章 | 日期 | 说明 |
 |---|---|---|
-| [BestBlogs 2.0 内测开启：我想重新做一款更适合自己的阅读产品](./posts/20260412_bestblogs_v2_beta.mdx) | 2026-04 | v2.0 内测发布时的产品思考，重新理解「适合自己的阅读产品」是什么 |
-| [为什么 BestBlogs 开始按 Agent Native 来设计开放能力](./posts/20260420_bestblogs_agent_native_next_step.mdx) | 2026-04 | OpenAPI / CLI / Skills 开放的背后：把阅读能力整理成可组合的工作流原语 |
-| [解密 BestBlogs 早报背后的 AI 助手](./posts/20260307_bestblogs_daily_digest_behind_the_scenes.mdx) | 2026-03 | 拆解早报背后的 AI Agent 工作流：Skill 是什么、Agent 怎么工作 |
-| [BestBlogs.dev 基于 Dify Workflow 的文章智能分析实践](./posts/20240714_bestblogs_use_dify_workflow.mdx) | 2024-07 | 从文章初评到深度分析再到多语言翻译的全流程实现 |
-| [BestBlogs 订阅源分享第一期：微信公众号篇](./posts/bestblogs_sources_wechat_part1.md) | 2026-06 | 375 个仍在更新的微信公众号 RSS 源整理与分享 |
+| [做 BestBlogs 的第三年，想给你写封信](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=build-in-public-letter) | 2026-12 | 三年回顾、BestBlogs 与读见的清晰分工、2027 规划与专栏主理人招募 |
+| [把你关心的变成专栏：谈谈 BestBlogs 3.0 的一些思考](./posts/20260831_bestblogs_3_start_from_what_you_care_about.mdx) | 2026-08 | 从「订阅源与早报」走向「用户意图驱动的持续专栏」——读见的起点 |
+| [BestBlogs 订阅源分享第三波：AI 领域高质量来源篇](./posts/bestblogs_sources_part3_ai_high_quality_sources.md) | 2026-06 | 基于全量订阅源与标签体系整理的 AI 领域高质量内容来源清单 |
 | [BestBlogs 订阅源分享第二波：播客与视频篇](./posts/bestblogs_sources_part2_podcasts_videos.md) | 2026-06 | 57 个小宇宙播客 + 119 个 YouTube 频道整理与分享 |
+| [BestBlogs 订阅源分享第一期：微信公众号篇](./posts/bestblogs_sources_wechat_part1.md) | 2026-06 | 375 个仍在更新的微信公众号 RSS 源整理与分享 |
+| [为什么 BestBlogs 开始按 Agent Native 来设计开放能力](./posts/20260420_bestblogs_agent_native_next_step.mdx) | 2026-04 | OpenAPI / CLI / Skills 开放的背后：把阅读能力整理成可组合的工作流原语 |
+| [BestBlogs 2.0 内测开启：我想重新做一款更适合自己的阅读产品](./posts/20260412_bestblogs_v2_beta.mdx) | 2026-04 | v2.0 发布时的产品思考，重新理解「适合自己的阅读产品」是什么 |
+| [解密 BestBlogs 早报背后的 AI 助手](./posts/20260307_bestblogs_daily_digest_behind_the_scenes.mdx) | 2026-03 | 拆解早报背后的 AI Agent 工作流：Skill 是什么、Agent 怎么工作 |
+| [BestBlogs.dev 基于 Dify Workflow 的文章智能分析实践](./posts/20240714_bestblogs_use_dify_workflow.mdx) | 2024-07 | 1.0 时代从文章初评到深度分析再到多语言翻译的完整实践参考 |
 
 ---
 
-## 10. 文档与资源
+## 11. 文档与资源
 
-### 产品与技术文档
+### 产品、品牌与设计文档
 
 | 文档 | 说明 |
 |---|---|
 | [docs/1-VISION.md](./docs/1-VISION.md) | 愿景与长期方向 |
-| [docs/2-PRODUCT.md](./docs/2-PRODUCT.md) | 产品策略、能力矩阵、执行版路线 |
+| [docs/2-PRODUCT.md](./docs/2-PRODUCT.md) | 产品策略、能力矩阵与产品边界 |
 | [docs/3-BRAND.md](./docs/3-BRAND.md) | 品牌基线与表达规范 |
-| [docs/4-ARCHITECTURE.md](./docs/4-ARCHITECTURE.md) | 系统边界、技术链路与开关 |
-| [docs/5-DESIGN.md](./docs/5-DESIGN.md) | 视觉与交互规范 |
-| [docs/6-UI-SPEC.md](./docs/6-UI-SPEC.md) | UI 组件与交互细则 |
-| [docs/7-CONVENTIONS.md](./docs/7-CONVENTIONS.md) | 开发规范与代码风格 |
-| [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) | 当前阶段、能力概览与路线图 |
-| [docs/9-TESTING.md](./docs/9-TESTING.md) | 测试分层、覆盖原则与质量门禁 |
-| [docs/10-TERMINOLOGY.md](./docs/10-TERMINOLOGY.md) | 中英术语表 |
-| [docs/11-OPERATIONS.md](./docs/11-OPERATIONS.md) | 运维原则、监控与回滚边界 |
-| [docs/12-WORKFLOW.md](./docs/12-WORKFLOW.md) | 开发流程、评审标准与交付闭环 |
-| [docs/13-INFRA-DEPS.md](./docs/13-INFRA-DEPS.md) | 全局技术架构、运行组件与外部依赖概览 |
+| [docs/5-DESIGN.md](./docs/5-DESIGN.md) | 视觉与交互设计原则 |
+| [docs/6-UI-SPEC.md](./docs/6-UI-SPEC.md) | UI 设计规范与视觉细节 |
+| [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) | 当前阶段与已上线能力概览 |
+| [docs/10-TERMINOLOGY.md](./docs/10-TERMINOLOGY.md) | 术语与品牌统一表达标准 |
 
 ### 版本历史
 
-详细双语 Changelog 见 [changelog/](./changelog/)（从 v2.0.0 起）。每次大版本（v2.x.0）会同步在 [GitHub Releases](https://github.com/ginobefun/BestBlogs/releases) 发布，附带本月产品大事件。
+详细双语 Changelog 见 [changelog/](./changelog/)（覆盖 v2.x 与 v3.x 演进记录）。重要版本会同步发布在 [GitHub Releases](https://github.com/ginobefun/BestBlogs/releases)。
 
 ### Roadmap 与社区讨论
 
-- 🗺️ **Roadmap**：见 [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) 的「阶段路线图」章节
-- 💬 **GitHub Discussions**：开放 Roadmap 讨论、功能建议、月度更新 → [参与讨论](https://github.com/ginobefun/BestBlogs/discussions)
+- 🗺️ **Roadmap**：见 [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md)
+- 💬 **GitHub Discussions**：开放 Roadmap 讨论、功能建议与版本反馈 → [参与讨论](https://github.com/ginobefun/BestBlogs/discussions)
 
 ### 历史归档
 
-[archive/](./archive/) 包含 v1 API 文档、早期 Dify 实现文档等历史资料，仅供参考。
+v1 API 与早期资料仅存 Git 历史与 `archive/` 目录。
 
 ---
 
-## 11. 实现原理
+## 12. 实现原理
 
-### AI 内容处理流水线
+### AI 内容处理与专栏选编流水线
 
 ```
-RSS 爬取 → 初筛过滤 → AI 深度分析 → 多语言翻译 → 入库 → 个性化推荐
+多源采集 → 初筛过滤 → AI 深度分析（六维评分/摘要/标签） → 多语言翻译 → 入库 → 个人早报 / 读见专栏选编
 ```
 
-**1. 内容爬取**：基于 RSS + 无头浏览器提取全文，支持订阅源配置正文选择器
+**1. 多源采集**：支持 RSS / Newsletter / Twitter / YouTube / Podcast / B 站等多形态内容采集与正文清理提取
 
-**2. 初筛过滤**：语言类型、内容质量特征初步评分，过滤低价值内容
+**2. 初筛过滤**：语言识别、内容安全与质量特征初评，过滤低价值与噪音内容
 
-**3. AI 深度分析**：大语言模型生成六维评分 + 摘要 + 关键观点 + 金句 + 标签
+**3. AI 深度分析**：大模型生成六维评分（选题 / 内容 / 深度 / 实用 / 创新 / 表达）、摘要、关键观点、金句与兴趣标签
 
-**4. 多语言翻译**：识别专业术语 → 初译 → 检查 → 意译优化，支持中英双语
+**4. 多语言翻译**：识别专业术语 → 初译 → 校对 → 意译优化，支持中英双语沉浸式阅读
 
-**5. 个性化推荐**：六维兴趣标签匹配 + 早报智能编排
+**5. 个性化推荐与专栏选编**：在 BestBlogs 驱动「我的早报」与个性化推荐，在读见驱动公开专栏与私人专栏的持续寻源、选材与备稿
 
-详细实践文档与 Dify DSL：
+早期 1.0 阶段基于 Dify 的开源工作流 DSL 仍保留在本仓库供参考学习：
 
 - [BestBlogs 文章智能分析实践](./flows/Dify/BestBlogs.dev%20基于%20Dify%20Workflow%20的文章智能分析实践.md)
 - [Intelligent Article Analysis at BestBlogs.dev](./flows/Dify/Intelligent%20Article%20Analysis%20at%20BestBlogs.dev%3A%20A%20Case%20Study%20Using%20Dify%20Workflow.md)
@@ -327,31 +358,32 @@ RSS 爬取 → 初筛过滤 → AI 深度分析 → 多语言翻译 → 入库 �
 
 ---
 
-## 12. 支持与交流
+## 13. 支持与交流
 
-这次除了整理播客和 YouTube 频道，也顺手把 BestBlogs 对外的交流和发布入口整理了一下。
-
-如果你对 RSS、AI 阅读、Agent 工作流、高质量信息源和个人内容管理感兴趣，可以通过以下渠道继续关注 BestBlogs：
+如果你对 RSS、AI 阅读、专栏策展、Agent 工作流和高质量信息源感兴趣，可以通过以下渠道继续关注 BestBlogs 与读见：
 
 | 渠道 | 说明 |
 |---|---|
-| **微信交流群** | 日常交流、反馈问题、推荐订阅源；二维码过期可添加小助手 **ginobot** 拉入群 |
-| **微信公众号** | 同步产品更新、订阅源整理和阅读方法 → [关注公众号](https://mp.weixin.qq.com/s/PjLi-o2-kxIWqIGT7_0o4A?scene=1) |
+| **BestBlogs 主站** | 高质量内容发现、个人早报与开发者能力 → [bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=channels-bb) |
+| **读见（兴趣阅读平台）** | 订阅公开专栏、定制私人专栏、成为专栏主理人 → [dujian.net](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=channels-dujian) |
+| **微信服务号「读见网」** | 专栏精选荐读、读见产品更新与主理人招募（微信搜索「读见网」） |
+| **微信公众号（BestBlogs）** | 同步《BestBlogs AI 早报》、订阅源整理与阅读方法 → [关注公众号](https://mp.weixin.qq.com/s/PjLi-o2-kxIWqIGT7_0o4A?scene=1) |
+| **微信交流群** | 日常交流、反馈问题、推荐订阅源；二维码过期可添加 **ginobot** 或 **guang_guang77** 拉入群 |
 | **飞书群** | 更深入的产品、技术和运营讨论 → [加入飞书群](https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=e71u9acd-3f93-4d7d-95b2-94111c51a668) |
-| **小宇宙** | 中文早报、内容精选和产品动态 → [收听](https://www.xiaoyuzhoufm.com/podcast/69acf4bcfe570e1a10f20f73) |
-| **Apple Podcasts** | 适合习惯用苹果播客收听的用户 → [Subscribe](https://podcasts.apple.com/us/podcast/bestblogs/id1896876403) |
-| **公开仓库** | OPML、订阅源、OpenAPI、CLI 和 Agent 相关能力 → [BestBlogs on GitHub](https://github.com/ginobefun/BestBlogs) |
-| **作者博客** | 产品迭代、技术架构、增长运营和独立开发思考 → [GinoNotes](https://www.ginonotes.com/) |
-| **官方推特** | 产品动态、每日早报和精选内容 → [@BestBlogsDev](https://x.com/BestBlogsDev) |
-| **Gino 推特** | BestBlogs、AI 阅读、RSS、Agent 和独立开发 → [@hongming731](https://x.com/hongming731) |
-| **小光推特** | 产品、内容、社区、创业和高质量阅读体验 → [@puliandc](https://x.com/puliandc) |
+| **小宇宙** | 《BestBlogs AI 早报》与《BestBlogs 精选周刊》中文播客 → [收听](https://www.xiaoyuzhoufm.com/podcast/69acf4bcfe570e1a10f20f73) |
+| **Apple Podcasts** | 适合习惯用苹果播客收听的读者 → [Subscribe](https://podcasts.apple.com/us/podcast/bestblogs/id1896876403) |
+| **公开仓库** | OPML、订阅源、OpenAPI、CLI、Agent Skills 与产品文档 → [BestBlogs on GitHub](https://github.com/ginobefun/BestBlogs) |
+| **作者博客** | 产品迭代、技术架构、增长运营与独立开发思考 → [GinoNotes](https://www.ginonotes.com/) |
+| **官方 X（Twitter）** | 产品动态、《BestBlogs AI 早报》与精选内容 → [@BestBlogsDev](https://x.com/BestBlogsDev) |
+| **Gino on X** | BestBlogs、读见、AI 阅读、RSS、Agent 与独立开发 → [@hongming731](https://x.com/hongming731) |
+| **Jason on X** | 产品、内容、专栏生态、创业与高质量阅读体验 → [@puliandc](https://x.com/puliandc) |
 
 如果 BestBlogs.dev 对你有帮助，也欢迎：
 
 - ⭐ 给项目点个 Star —— 让更多人发现这个工具
 - 🚀 [注册 BestBlogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=support-cta) —— 完整体验 AI 阅读助手
 - 💝 赞赏支持项目发展
-- 📧 邮件反馈建议：[hi@gino.bot](mailto:hi@gino.bot)
+- 📧 邮件反馈建议：[admin@bestblogs.dev](mailto:admin@bestblogs.dev)（开发者联系：[gino@bestblogs.dev](mailto:gino@bestblogs.dev) / [jason@bestblogs.dev](mailto:jason@bestblogs.dev)）
 - 🐛 提交 Issue：[GitHub Issues](https://github.com/ginobefun/BestBlogs/issues)
 - 💬 参与讨论：[GitHub Discussions](https://github.com/ginobefun/BestBlogs/discussions)
 

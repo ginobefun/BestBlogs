@@ -43,10 +43,7 @@ Intake 是使用 BestBlogs 个性化功能的起点。通过以下接口，可�
               "zhName": "AI 编程",
               "enName": "AI Coding",
               "type": "topic",
-              "category": "AI & Machine Learning",
               "parentCode": "artificial-intelligence",
-              "exposedToUser": true,
-              "usedInColdStart": true,
               "enabled": true,
               "referenceCount": 1234
             }
@@ -70,10 +67,9 @@ Intake 是使用 BestBlogs 个性化功能的起点。通过以下接口，可�
   |   └ zhName | String | 标签中文名称 |
   |   └ enName | String | 标签英文名称 |
   |   └ type | String | 标签类型：`domain`（领域）/ `topic`（主题）/ `entity`（实体）/ `format`（形式） |
-  |   └ category | String | 所属分类 |
+  |   └ category | String | 仅 Domain 标签返回一级分类 code；其他类型为空 |
   |   └ parentCode | String | 父级标签编码 |
-  |   └ usedInColdStart | Boolean | 是否用于冷启动选择 |
-  |   └ referenceCount | Integer | 选择该标签的用户数，可用于排序展示热度 |
+  |   └ referenceCount | Integer | 历史校准字段，当前暂留；不得解释为统一使用量，处置延期到 personal.profile 专项 |
   | total | Integer | 标签总数（所有分类之和） |
 
 ---
@@ -146,40 +142,9 @@ Intake 是使用 BestBlogs 个性化功能的起点。通过以下接口，可�
 
 ---
 
-### 更新我的兴趣
+### 显式兴趣设置已退出
 
-- **接口地址**：`PUT /openapi/v2/me/interests`
-- **接口描述**：更新用户的显式兴趣标签。支持全量替换（REPLACE）或增量合并（MERGE）两种模式。
-- **鉴权**：需要 API Key
-- **请求体**（JSON）：
-
-  | 字段 | 类型 | 必填 | 说明 |
-  |------|------|------|------|
-  | mode | String | 是 | 更新模式：`REPLACE`（清空后重建）/ `MERGE`（追加不存在的标签） |
-  | interests | Array | 是 | 兴趣标签列表 |
-  | └ tagId | String | 是 | 标签 ID（来自标签库接口） |
-  | └ weight | Double | 否 | 权重（0.1 ~ 2.0，默认 1.0） |
-  | languagePreference | String | 否 | 内容语言偏好：`zh_first` / `en_first` / `both` |
-
-- **请求示例**：
-
-  ```json
-  {
-    "mode": "REPLACE",
-    "interests": [
-      { "tagId": "tag_001", "weight": 1.5 },
-      { "tagId": "tag_002", "weight": 1.0 }
-    ],
-    "languagePreference": "both"
-  }
-  ```
-
-- **响应字段说明**：
-
-  | 字段 | 类型 | 说明 |
-  |------|------|------|
-  | savedCount | Integer | 成功保存的兴趣标签数量 |
-  | languagePreference | String | 生效的语言偏好 |
+`PUT /openapi/v2/me/interests` 已删除，不再接受 REPLACE/MERGE、tags 或语言偏好的显式写入。画像读取中的历史投影不代表仍可修改。`bestblogs intake setup` 只关注推荐源并完成 onboarding，不回执未发生的兴趣设置。
 
 ---
 
@@ -318,7 +283,7 @@ Intake 是使用 BestBlogs 个性化功能的起点。通过以下接口，可�
 ### 完成 Onboarding 引导
 
 - **接口地址**：`POST /openapi/v2/me/onboarding/complete`
-- **接口描述**：标记用户已完成冷启动引导。完成后 `shouldShowOnboarding` 将变为 `false`，For You 信息流开始基于兴趣画像个性化推荐。
+- **接口描述**：标记用户已完成冷启动引导。完成后 `shouldShowOnboarding` 将变为 `false`，用户可以继续查看今日推荐和已关注来源。
 - **鉴权**：需要 API Key
 - **请求体**：无
 
@@ -328,21 +293,14 @@ Intake 是使用 BestBlogs 个性化功能的起点。通过以下接口，可�
 
 ## 典型 Intake 流程示例
 
-```bash
-# 1. 查看兴趣标签库
-GET /openapi/v2/interests/tags?limit=60
-
-# 2. 设置兴趣（选取 ai-coding、llm-application 两个标签）
-PUT /openapi/v2/me/interests
-Body: {"mode": "REPLACE", "interests": [{"tagId": "tag_001"}, {"tagId": "tag_002"}], "languagePreference": "both"}
-
-# 3. 获取推荐订阅源
+```text
+# 1. 获取推荐订阅源
 GET /openapi/v2/me/onboarding/recommended-sources?limit=10
 
-# 4. 关注推荐的源
+# 2. 关注推荐的源
 POST /openapi/v2/me/onboarding/follow
 Body: {"sourceIds": ["SOURCE_e24314", "SOURCE_f38521"]}
 
-# 5. 完成引导
+# 3. 完成引导
 POST /openapi/v2/me/onboarding/complete
 ```

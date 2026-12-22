@@ -36,7 +36,7 @@ bestblogs explain profile --json
 - `onboardingCompleted`
 - `languagePreference`
 - `driftDetected` — 漂移检测（true 时建议提醒用户重设兴趣）
-- `explicitInterests[]` — 用户主动选择的标签
+- `explicitInterests[]` — 历史显式兴趣只读投影；不可直接写入 `explicitInterests`
 - `implicitInterests[]` — 行为推断
 - `recentActiveTopics[]` — 近 7 天活跃主题
 

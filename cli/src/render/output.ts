@@ -23,7 +23,7 @@ export function writeJson(payload: unknown): void {
 }
 
 /**
- * 渲染候选列表（discover today/for-you/following/search 共用）。
+ * 渲染候选列表（discover today/following/search 共用）。
  */
 export function renderCandidateList(
   candidates: Array<{
@@ -93,10 +93,9 @@ function formatCandidateSource(source: string | null | undefined, fallback: bool
   if (!source) return ''
   const label = (() => {
     switch (source) {
-      case 'my_brief': return chalk.magenta('Pro 早报')
-      case 'public_brief': return chalk.blue('公共早报')
-      case 'public_brief_fallback': return chalk.yellow('公共早报 · 降级')
-      case 'for_you': return chalk.green('为你推荐')
+      case 'my_brief': return chalk.magenta('我的早报')
+      case 'public_brief': return chalk.blue('BestBlogs AI 早报')
+      case 'public_brief_fallback': return chalk.yellow('BestBlogs AI 早报 · 回退')
       case 'following': return chalk.cyan('关注流')
       default: return chalk.dim(source)
     }

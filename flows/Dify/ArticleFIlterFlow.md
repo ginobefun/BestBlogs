@@ -3,7 +3,7 @@
 > ⚠️ Issue #564 改造（2026-05）：评分尺度从 **0-5 改为 0-100**（与 analysis totalScore 同尺度），
 > 输入字段扩展为 source / category / language / publish_time / original_summary 等富元信息。
 > **提示词事实来源**：`bestblogs-docs/workflows/prompts/article-filter.md`（中英双版）。
-> 完整契约见 `bestblogs-docs/specs/content-pipeline-filter.md`。
+> 管线入口见 `bestblogs-docs/specs/content-pipeline-filter.md`；字段与开关以代码 / ConfigKey / 本 flow 提示词为准。
 
 ## 整体流程图
 

@@ -3,16 +3,15 @@
 > **Discover content truly worth your time.**  
 > BestBlogs is an AI-powered personal reading assistant.
 
-It judges what's worth reading, helps you read faster and deeper, and learns your preferences over time. Natively supports RSS, Newsletter, Twitter, YouTube, and Podcast — bridging a bilingual (Chinese/English) quality pool. Over **20,000 registered users** and growing.
+BestBlogs focuses on collecting, curating, and helping you read high-quality articles, podcasts, and videos—while opening developer capabilities through RSS, OpenAPI, CLI, and Skills. [Dujian](https://dujian.net/about) is an interest-based reading platform from BestBlogs where you can follow topics through regularly updated columns in Chinese. Read past issues of the public daily and weekly columns before subscribing, or use Pro to create a private column and preview a sample issue. Sign in separately on each site with the same account to share Pro benefits.
 
-**v2.4.0 highlights**: Your first personalized Pro brief arrives within 15 minutes after activation. Paste a link to auto-detect and add YouTube, Xiaoyuzhou, or WeChat sources. My Reading and My Follows are now unified into a streamlined workspace.
-
-**World Cup Special is live**: concise match context, recaps, and curated reading help you catch up before and after matches.
+BestBlogs supports RSS, newsletters, Twitter, YouTube and podcasts, with content in English and Chinese.
 
 <p align="center">
-  <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 Try BestBlogs.dev →</b></a> &nbsp;·&nbsp;
-  <a href="https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-secondary"><b>📬 Subscribe Newsletter</b></a> &nbsp;·&nbsp;
-  <a href="https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-pro"><b>⭐ Try Pro (7-day free)</b></a> &nbsp;·&nbsp;
+  <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 Try BestBlogs →</b></a> &nbsp;·&nbsp;
+  <a href="https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-dujian"><b>📖 Explore Dujian (dujian.net)</b></a> &nbsp;·&nbsp;
+  <a href="https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-secondary"><b>📬 Subscribe to BestBlogs Weekly</b></a> &nbsp;·&nbsp;
+  <a href="https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-pro"><b>⭐ Explore Pro</b></a> &nbsp;·&nbsp;
   <a href="./README.md"><b>中文</b></a>
 </p>
 
@@ -51,8 +50,8 @@ Both are powered by the same shared quality pool (AI pre-screening + editorial c
 
 | Feature | Description |
 |---|---|
-| **Daily Brief** | Bilingual (Chinese/English) digest + 10–15 min podcast (Apple / Spotify / Xiaoyuzhou) + distributed via poster, Telegram, X, and RSS |
-| **Featured Weekly** | A weekly hand-curated collection of the most valuable content, refined further from the public quality pool |
+| **BestBlogs Daily** | Bilingual (Chinese/English) digest + 10–15 min podcast (Apple / Spotify / Xiaoyuzhou) + distributed via poster, Telegram, X, and RSS |
+| **BestBlogs Weekly** | A weekly hand-curated collection of the most valuable content, refined further from the public quality pool |
 | **Topic Pages** | Editorial deep-dives around key events, domains, people, and product comparisons — fragments assembled into a full-picture view |
 | **Explore** | The main browsing hub for all public BestBlogs content — "Featured / Latest" dual views, no personalization |
 
@@ -60,7 +59,7 @@ Both are powered by the same shared quality pool (AI pre-screening + editorial c
 
 | Feature | Description |
 |---|---|
-| **My Brief** | Personalized daily digest (text + email) based on your follows, interest tags, and reading behavior — Pro only; **first brief arrives within 15 min of Pro activation** |
+| **My Brief** | With Pro, read a selection based on your interests and followed sources on the web or by email. |
 | **My Follows** | Three-column workspace for five source types (RSS / Newsletter / Twitter / YouTube / Podcast); paste a URL to auto-detect and add YouTube, Xiaoyuzhou, or WeChat sources |
 | **My Reading** | AI reading copilot (summary / translation / Q&A / chapter navigation) + library (bookmarks / highlights / history) — all in one unified page |
 | **My Review** | An evening recap page that organizes your day's reading footprint into a daily reading summary — Pro only |
@@ -77,7 +76,7 @@ Both are powered by the same shared quality pool (AI pre-screening + editorial c
 
 **Public Curation Layer**
 
-![Daily Brief](./images/public_daily_brief.png)
+![BestBlogs Daily](./images/public_daily_brief.png)
 
 ![Explore](./images/explore_contents.png)
 
@@ -91,30 +90,52 @@ Both are powered by the same shared quality pool (AI pre-screening + editorial c
 
 ---
 
-## 3. Free vs Pro
+## 3. Dujian (`dujian.net`): Interest-Based Reading Platform by BestBlogs
 
-Free is a complete, standalone high-quality reading product. Pro is the full personal reading assistant workflow.
+> **Read what you care about. Discover a wider world.** *(读你关心的，见识新的世界。)*  
+> Dujian is an **interest-based reading platform** from BestBlogs. It uses AI to curate articles, podcasts, and videos by topic into columns in Chinese.
 
-| Feature | Free | Pro |
+Launched in October 2026, **[Dujian (dujian.net)](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-section)** (WeChat service account: 「读见网」) complements BestBlogs with clear responsibilities:
+
+| Product | Positioning & Focus | Core Experience |
 |---|---|---|
-| **Full Public Curation Layer** | ✅ | ✅ |
-| Daily Brief / Featured Weekly / Topic Pages / Explore | ✅ | ✅ |
-| **My Brief (personalized)** | ❌ | ✅ Text + email, daily delivery |
-| **My Review** | ❌ | ✅ Evening reading summary |
-| **Custom Views** | ❌ | ✅ Filter by topic / tag / source |
-| **Source follow limit** | Capped | **10× higher** |
-| **AI Reading Copilot** | 3/day | **30/day (10×)** |
-| **Immersive Translation** | 3/day | **30/day (10×)** |
-| **Basic Reading Library** (bookmarks / highlights / history) | ✅ | ✅ |
-| **OpenAPI v2** | ✅ | ✅ |
+| **BestBlogs** ([bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-bb)) | **AI-powered personal reading assistant** — focused on collecting, curating, and helping you read high-quality content, plus open developer capabilities | Public curation, My Space, AI Reading Copilot & immersive translation, RSS / OpenAPI / CLI / Skills |
+| **Dujian** ([dujian.net](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-dujian)) | **Interest-based reading platform** (Chinese) — turn topics you care about into regularly updated columns and connect with fellow readers | Public columns (daily / weekly / monthly), private columns (Dujian Pro), host studio & subscription inbox |
 
-**Pro Trial**: 7 days free for new users, 14 days for returning users — full access to the personal reading assistant workflow → [Start Free Trial](https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=free-vs-pro)
+### What You Can Do on Dujian
 
-> Quotas are adjusted dynamically by the backend. BestBlogs has no aggressive upgrade popups or forced upsells — the motivation to upgrade comes from actually hitting the ceiling on capabilities you use.
+- **Subscribe to public columns (Free)**: Dujian gathers and organizes candidates while column hosts review every issue. Browse past issues freely—including *BestBlogs Daily (《BestBlogs AI 早报》)* and *BestBlogs Weekly (《BestBlogs 精选周刊》)*—and subscribe when you like what you read. → [Browse Public Columns](https://dujian.net/columns?utm_source=github&utm_medium=readme&utm_campaign=dujian-columns)
+- **Create private columns (Dujian Pro)**: Describe the topic you want to follow, optionally add favorite sources, preview a sample issue, and enable automatic updates tuned by your reading and feedback. → [About Dujian](https://dujian.net/about?utm_source=github&utm_medium=readme&utm_campaign=dujian-about)
+- **Host a column**: Curate a column around any mainstream or niche interest—Dujian prepares draft issues on schedule while you review, order, and publish to like-minded readers. → [Read our Year-3 Reader Letter (ZH)](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=reader-letter)
+- **Shared account & Pro**: Sign in to Dujian directly with your BestBlogs account—no separate registration needed. Active Pro benefits work across both sites (each site maintains its own login session).
 
 ---
 
-## 4. Quick Start
+## 4. Free vs Pro
+
+The free plan includes editorial picks, source follows, and subscribing to public columns on Dujian. Pro unlocks My Brief on BestBlogs and private columns on Dujian.
+
+| Feature | Free | Pro |
+|---|---|---|
+| **Subscribe to public columns on Dujian** | ✅ | ✅ |
+| BestBlogs Daily / BestBlogs Weekly / Topic Pages / Explore | ✅ | ✅ |
+| **My Brief** | ❌ | ✅ Web and email |
+| **Create private columns on Dujian** | ❌ | ✅ |
+| **My Review** | ❌ | ✅ Evening reading summary |
+| **Custom Views** | ❌ | ✅ Filter by topic / tag / source |
+| **Source follow limit** | Standard | **Significantly higher** |
+| **AI Reading Copilot** | Daily free quota | **Significantly higher** |
+| **Immersive Translation** | Daily free quota | **Significantly higher** |
+| **Basic Reading Library** (bookmarks / highlights / history) | ✅ | ✅ |
+| **OpenAPI v2 / CLI / Skills** | ✅ | ✅ |
+
+Eligible new accounts can receive a Pro trial at signup. [Explore BestBlogs Pro](https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=free-vs-pro) · [Dujian Membership](https://dujian.net/membership?utm_source=github&utm_medium=readme&utm_campaign=free-vs-pro-dujian)
+
+> Check the membership pages for current quotas and pricing.
+
+---
+
+## 5. Quick Start
 
 **Browse directly**: Visit [bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=quickstart-web) — all public content is free to read.
 
@@ -136,26 +157,27 @@ npx @bestblogs/skills           # Install all Skills in one step
 
 ---
 
-## 5. Newsletter
+## 6. Newsletter
 
-Every Friday, the **Featured Weekly Newsletter** delivers a hand-curated collection of the week's best content — AI pre-screened and editorially refined, available as text, email, annotated read, and podcast → [Browse past issues](https://www.bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=newsletter-section)
+Every Friday, **BestBlogs Weekly** delivers a hand-curated collection of the week's best content — AI pre-screened and editorially refined, available as text, email, annotated read, and podcast → [Browse past issues](https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=newsletter-section)
 
-![Featured Weekly](./images/newsletters.png)
+![BestBlogs Weekly](./images/newsletters.png)
 
 ---
 
-## 6. RSS Feeds
+## 7. RSS Feeds
 
-BestBlogs.dev offers flexible RSS subscriptions:
+Content feeds return up to 100 items by default. If your reader syncs frequently, add `limit=20` or `limit=50` to reduce downloads. You may miss older items if more than that many appear between syncs. The weekly and daily feeds have separate schedules.
 
 | Scope | URL |
 |---|---|
-| All content | `https://www.bestblogs.dev/zh/feeds/rss` |
-| Featured only | `https://www.bestblogs.dev/zh/feeds/rss?featured=y` |
-| Programming articles | `https://www.bestblogs.dev/zh/feeds/rss?category=programming&type=article` |
-| High-score AI content (English) | `https://www.bestblogs.dev/en/feeds/rss?category=ai&minScore=90` |
-| Featured Weekly (Newsletter) | `https://www.bestblogs.dev/zh/feeds/rss/newsletter` |
-| Daily Brief | `https://www.bestblogs.dev/zh/feeds/rss/daily-brief` |
+| All content | `https://bestblogs.dev/zh/feeds/rss` |
+| Latest 20 podcasts | `https://bestblogs.dev/en/feeds/rss?type=podcast&limit=20` |
+| Featured only | `https://bestblogs.dev/zh/feeds/rss?featured=y` |
+| Programming articles | `https://bestblogs.dev/zh/feeds/rss?category=programming&type=article` |
+| High-score AI content (English) | `https://bestblogs.dev/en/feeds/rss?category=ai&minScore=90` |
+| BestBlogs Weekly | `https://bestblogs.dev/en/feeds/rss/newsletter` |
+| BestBlogs Daily | `https://bestblogs.dev/en/feeds/rss/daily-brief` |
 
 Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
@@ -187,7 +209,7 @@ Have a quality RSS source to recommend? [Open an Issue](https://github.com/ginob
 
 ---
 
-## 7. OpenAPI v2
+## 8. OpenAPI v2
 
 BestBlogs v2 API is open to developers, providing content discovery, reading, and personal data management.
 
@@ -205,11 +227,11 @@ BestBlogs v2 API is open to developers, providing content discovery, reading, an
 
 Typical flow: Auth → Intake (build profile) → Discover (find content) → Read (deep read) → Capture (save notes)
 
-> v1 API is deprecated. Historical docs: [archive/v1-openapi.md](./archive/v1-openapi.md)
+> v1 API is deprecated. Historical docs are available in Git history (formerly `archive/v1-openapi.md`).
 
 ---
 
-## 8. CLI & Agent Skills
+## 9. CLI & Agent Skills
 
 ### @bestblogs/cli
 
@@ -218,7 +240,7 @@ The official command-line tool, built on OpenAPI v2. All commands support `--jso
 ```bash
 npm install -g @bestblogs/cli
 bestblogs auth login
-bestblogs intake setup           # Cold start: pick interest tags
+bestblogs intake setup           # Cold start: follow recommended sources and finish onboarding
 bestblogs discover today --limit 20
 bestblogs read deep <resourceId>
 bestblogs capture bookmark add <resourceId> --note "Worth re-reading"
@@ -230,7 +252,16 @@ bestblogs capture bookmark add <resourceId> --note "Worth re-reading"
 
 ### BestBlogs Skills
 
-A set of SKILL.md files that let Claude Code, Codex, Cursor, OpenClaw, and other agents actively invoke BestBlogs capabilities (25 stable primitives).
+A set of `SKILL.md` files (**8 Skills, 38 stable primitives**) that let Claude Code, Codex, Cursor, OpenClaw, and other agents actively invoke BestBlogs capabilities:
+
+- `bestblogs-brief` (BestBlogs Daily & My Brief)
+- `bestblogs-discover` (today's picks, following feed, search & BestBlogs Weekly)
+- `bestblogs-trending` (daily / weekly / monthly trending content)
+- `bestblogs-topic` (topic pages & filtering)
+- `bestblogs-read` (deep reading & full markdown retrieval)
+- `bestblogs-capture` (bookmarks, highlights, notes & history)
+- `bestblogs-explain` (interest profile & score explanations)
+- `bestblogs-profile` (onboarding & profile status)
 
 ```bash
 npx @bestblogs/skills             # Install to Claude Code and Codex by default
@@ -240,6 +271,7 @@ npx @bestblogs/skills upgrade     # Upgrade to the latest version
 
 After install, just say:
 - "What's worth reading today?" → `bestblogs-discover`
+- "Show me today's brief" → `bestblogs-brief`
 - "Deep-read this article" → `bestblogs-read`
 - "Bookmark this with a note" → `bestblogs-capture`
 - "Why was this recommended to me?" → `bestblogs-explain`
@@ -251,75 +283,72 @@ After install, just say:
 
 ---
 
-## 9. Build in Public
+## 10. Build in Public
 
-BestBlogs is built entirely in public. Here are some behind-the-scenes posts on product decisions and technical implementation:
+BestBlogs and Dujian are built in public. Here are behind-the-scenes posts on product decisions and technical implementation:
 
 | Post | Date | Summary |
 |---|---|---|
-| [BestBlogs 2.0 Beta: Building a Reading Product That Actually Fits Me](./posts/20260412_bestblogs_v2_beta.mdx) | Apr 2026 | What the v2.0 beta launch taught me about what the product should really solve |
-| [Why BestBlogs Is Going Agent Native](./posts/20260420_bestblogs_agent_native_next_step.mdx) | Apr 2026 | Opening OpenAPI / CLI / Skills: organizing reading capabilities into composable workflow primitives |
-| [Inside the BestBlogs Daily Brief AI System](./posts/20260307_bestblogs_daily_digest_behind_the_scenes.mdx) | Mar 2026 | How the AI agent workflow behind the daily brief actually works — Skills, Agents, and automation |
-| [AI Content Analysis with Dify Workflow at BestBlogs.dev](./posts/20240714_bestblogs_use_dify_workflow.mdx) | Jul 2024 | Full walkthrough: from article pre-screening to deep analysis to multilingual translation |
-| [BestBlogs Source Curation Vol. 1: WeChat Public Accounts](./posts/bestblogs_sources_wechat_part1.md) | Jun 2026 | 375 actively updated WeChat public account RSS feeds, organized by category |
+| [Year Three of BestBlogs: A Letter to Our Readers (ZH)](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=build-in-public-letter) | Dec 2026 | Three-year recap, clear BestBlogs × Dujian boundary, 2027 roadmap, and column host invitation |
+| [Turn What You Care About Into a Column: Thoughts on BestBlogs 3.0 (ZH)](./posts/20260831_bestblogs_3_start_from_what_you_care_about.mdx) | Aug 2026 | Moving from source feeds to intent-driven ongoing columns — the origin of Dujian |
+| [BestBlogs Source Curation Vol. 3: High-Quality AI Sources (ZH)](./posts/bestblogs_sources_part3_ai_high_quality_sources.md) | Jun 2026 | High-quality AI sources selected from our full source directory and interest tag taxonomy |
 | [BestBlogs Source Curation Vol. 2: Podcasts & Videos](./posts/bestblogs_sources_part2_podcasts_videos.md) | Jun 2026 | 57 Xiaoyuzhou podcasts + 119 YouTube channels, organized by category |
+| [BestBlogs Source Curation Vol. 1: WeChat Public Accounts](./posts/bestblogs_sources_wechat_part1.md) | Jun 2026 | 375 actively updated WeChat public account RSS feeds, organized by category |
+| [Why BestBlogs Is Going Agent Native](./posts/20260420_bestblogs_agent_native_next_step.mdx) | Apr 2026 | Opening OpenAPI / CLI / Skills: organizing reading capabilities into composable workflow primitives |
+| [BestBlogs 2.0 Beta: Building a Reading Product That Actually Fits Me](./posts/20260412_bestblogs_v2_beta.mdx) | Apr 2026 | What the v2.0 launch taught us about building a truly personal reading product |
+| [Inside the BestBlogs Daily Brief AI System](./posts/20260307_bestblogs_daily_digest_behind_the_scenes.mdx) | Mar 2026 | How the AI agent workflow behind the daily brief works — Skills, Agents, and automation |
+| [AI Content Analysis with Dify Workflow at BestBlogs.dev](./posts/20240714_bestblogs_use_dify_workflow.mdx) | Jul 2024 | v1.0 walkthrough: from article pre-screening to deep analysis and multilingual translation |
 
 ---
 
-## 10. Docs & Resources
+## 11. Docs & Resources
 
-### Product and Technical Docs
+### Product, Brand & Design Docs
 
 | Document | Description |
 |---|---|
 | [docs/1-VISION.md](./docs/1-VISION.md) | Vision and long-term direction |
-| [docs/2-PRODUCT.md](./docs/2-PRODUCT.md) | Product strategy, capability matrix, execution roadmap |
+| [docs/2-PRODUCT.md](./docs/2-PRODUCT.md) | Product strategy, capability matrix, and boundaries |
 | [docs/3-BRAND.md](./docs/3-BRAND.md) | Brand guidelines and expression standards |
-| [docs/4-ARCHITECTURE.md](./docs/4-ARCHITECTURE.md) | System boundaries, technical pipeline, and feature flags |
-| [docs/5-DESIGN.md](./docs/5-DESIGN.md) | Visual and interaction guidelines |
-| [docs/6-UI-SPEC.md](./docs/6-UI-SPEC.md) | UI component and interaction specs |
-| [docs/7-CONVENTIONS.md](./docs/7-CONVENTIONS.md) | Development conventions and code style |
-| [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) | Current phase, capabilities, and roadmap |
-| [docs/9-TESTING.md](./docs/9-TESTING.md) | Test layering, coverage principles, and quality gates |
-| [docs/10-TERMINOLOGY.md](./docs/10-TERMINOLOGY.md) | Chinese/English terminology reference |
-| [docs/11-OPERATIONS.md](./docs/11-OPERATIONS.md) | Operations principles, monitoring, and rollback boundaries |
-| [docs/12-WORKFLOW.md](./docs/12-WORKFLOW.md) | Development workflow, review standards, and delivery loop |
-| [docs/13-INFRA-DEPS.md](./docs/13-INFRA-DEPS.md) | Global technical architecture, runtime components, and external dependencies |
+| [docs/5-DESIGN.md](./docs/5-DESIGN.md) | Visual and interaction design principles |
+| [docs/6-UI-SPEC.md](./docs/6-UI-SPEC.md) | UI specifications and visual guidelines |
+| [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md) | Current phase and live capabilities overview |
+| [docs/10-TERMINOLOGY.md](./docs/10-TERMINOLOGY.md) | Unified terminology and brand copy standards |
 
 ### Version History
 
-Full bilingual changelogs in [changelog/](./changelog/) (from v2.0.0). Each minor release (v2.x.0) is also published as a [GitHub Release](https://github.com/ginobefun/BestBlogs/releases).
+Full bilingual changelogs live in [changelog/](./changelog/) (covering both v2.x and v3.x releases). Major milestones are also published as [GitHub Releases](https://github.com/ginobefun/BestBlogs/releases).
 
 ### Roadmap & Community
 
-- 🗺️ **Roadmap**: See the "Roadmap" section in [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md)
-- 💬 **GitHub Discussions**: Roadmap discussions, feature requests, monthly updates → [Join the discussion](https://github.com/ginobefun/BestBlogs/discussions)
+- 🗺️ **Roadmap**: See [docs/8-CURRENT_STATE.md](./docs/8-CURRENT_STATE.md)
+- 💬 **GitHub Discussions**: Roadmap discussions, feature requests, and updates → [Join the discussion](https://github.com/ginobefun/BestBlogs/discussions)
 
 ### Historical Archive
 
-[archive/](./archive/) contains v1 API docs, early Dify implementation documents, and other historical materials for reference only.
+Historical v1 API docs and early materials live in `archive/` and Git history.
 
 ---
 
-## 11. How It Works
+## 12. How It Works
 
-### AI Content Processing Pipeline
+### AI Content Processing & Column Curation Pipeline
 
 ```
-RSS crawl → pre-filter → AI deep analysis → multilingual translation → index → personalized recommendation
+Multi-source ingestion → pre-filter → AI deep analysis (6D scoring / summary / tags) → multilingual translation → index → My Brief / Dujian column curation
 ```
 
-**1. Content Crawl**: RSS + headless browser full-text extraction; sources support custom CSS selectors.
+**1. Multi-source Ingestion**: Collects and cleans full content across RSS, newsletters, Twitter/X, YouTube, podcasts, and Bilibili.
 
-**2. Pre-filter**: Language detection, quality signal scoring, filtering of low-value content.
+**2. Pre-filter**: Language detection, safety checks, and quality screening to filter out low-signal noise.
 
-**3. AI Deep Analysis**: LLM generates six-dimensional scores + summary + key insights + quotes + tags.
+**3. AI Deep Analysis**: Generates six-dimensional scores (Topic / Content / Depth / Practicality / Innovation / Expression), summaries, key insights, quotes, and interest tags.
 
-**4. Multilingual Translation**: Terminology detection → initial translation → review → idiomatic refinement; bilingual Chinese/English.
+**4. Multilingual Translation**: Terminology detection → initial translation → review → idiomatic refinement for bilingual Chinese/English reading.
 
-**5. Personalized Recommendation**: Six-dimensional interest tag matching + daily brief intelligent curation.
+**5. Personalization & Column Curation**: Powers My Brief and personalized discovery on BestBlogs, and ongoing topic-based sourcing, selection, and drafting on Dujian.
 
-Detailed implementation docs and Dify DSLs:
+Early v1.0 Dify workflow DSLs remain preserved in this repository as an open reference:
 
 - [BestBlogs.dev AI Content Analysis (Chinese)](./flows/Dify/BestBlogs.dev%20基于%20Dify%20Workflow%20的文章智能分析实践.md)
 - [Intelligent Article Analysis at BestBlogs.dev (English)](./flows/Dify/Intelligent%20Article%20Analysis%20at%20BestBlogs.dev%3A%20A%20Case%20Study%20Using%20Dify%20Workflow.md)
@@ -327,30 +356,31 @@ Detailed implementation docs and Dify DSLs:
 
 ---
 
-## 12. Community & Support
+## 13. Community & Support
 
-Alongside the podcast and YouTube source curation, we've also organized BestBlogs' public channels for community and updates.
-
-If you're interested in RSS, AI-powered reading, agent workflows, high-quality sources, or personal knowledge management, follow BestBlogs here:
+If you're interested in RSS, AI-powered reading, column curation, agent workflows, or high-quality sources, follow BestBlogs and Dujian here:
 
 | Channel | Description |
 |---|---|
-| **WeChat Group** | Day-to-day chat, feedback, and source recommendations; if the QR code expires, add **ginobot** on WeChat to join |
-| **WeChat Official Account** | Product updates, source curation, and reading tips → [Follow](https://mp.weixin.qq.com/s/PjLi-o2-kxIWqIGT7_0o4A?scene=1) |
+| **BestBlogs** | High-quality content discovery, personal daily brief & developer tools → [bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=channels-bb) |
+| **Dujian (dujian.net)** | Interest-based reading platform in Chinese: public columns, private columns & host studio → [dujian.net](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=channels-dujian) |
+| **WeChat Service Account 「读见网」** | Featured column recommendations, Dujian updates & host invitations (search「读见网」on WeChat) |
+| **WeChat Official Account (BestBlogs)** | *BestBlogs Daily*, source curation & reading guides → [Follow](https://mp.weixin.qq.com/s/PjLi-o2-kxIWqIGT7_0o4A?scene=1) |
+| **WeChat Group** | Day-to-day chat, feedback, and source recommendations; add **ginobot** or **guang_guang77** on WeChat to join |
 | **Feishu Group** | Deeper product, engineering, and ops discussions → [Join](https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=e71u9acd-3f93-4d7d-95b2-94111c51a668) |
-| **Xiaoyuzhou Podcast** | Chinese daily brief, curated picks, and product news → [Listen](https://www.xiaoyuzhoufm.com/podcast/69acf4bcfe570e1a10f20f73) |
+| **Xiaoyuzhou Podcast** | Chinese *BestBlogs Daily* & *BestBlogs Weekly* podcasts → [Listen](https://www.xiaoyuzhoufm.com/podcast/69acf4bcfe570e1a10f20f73) |
 | **Apple Podcasts** | For listeners who prefer Apple Podcasts → [Subscribe](https://podcasts.apple.com/us/podcast/bestblogs/id1896876403) |
-| **Public Repo** | OPML, source lists, OpenAPI, CLI, and Agent skills → [BestBlogs on GitHub](https://github.com/ginobefun/BestBlogs) |
+| **Public Repo** | OPML, source lists, OpenAPI, CLI, Agent skills, and docs → [BestBlogs on GitHub](https://github.com/ginobefun/BestBlogs) |
 | **Author's Blog** | Product iteration, architecture, growth, and indie dev notes → [GinoNotes](https://www.ginonotes.com/) |
 | **Official X** | Product updates, daily brief, and curated content → [@BestBlogsDev](https://x.com/BestBlogsDev) |
-| **Gino on X** | BestBlogs, AI reading, RSS, agents, and indie dev → [@hongming731](https://x.com/hongming731) |
-| **Xiaoguang on X** | Product, content, community, startups, and reading experience → [@puliandc](https://x.com/puliandc) |
+| **Gino on X** | BestBlogs, Dujian, AI reading, RSS, agents, and indie dev → [@hongming731](https://x.com/hongming731) |
+| **Jason on X** | Product, content, column ecosystem, startups, and reading experience → [@puliandc](https://x.com/puliandc) |
 
 If BestBlogs.dev has been useful to you:
 
 - ⭐ Star this repo — help others discover it
 - 🚀 [Sign up at BestBlogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=support-cta) — experience the full AI reading assistant
-- 📧 Email feedback: [hi@gino.bot](mailto:hi@gino.bot)
+- 📧 Email feedback: [admin@bestblogs.dev](mailto:admin@bestblogs.dev) (Founders: [gino@bestblogs.dev](mailto:gino@bestblogs.dev) / [jason@bestblogs.dev](mailto:jason@bestblogs.dev))
 - 🐛 File an issue: [GitHub Issues](https://github.com/ginobefun/BestBlogs/issues)
 - 💬 Join the discussion: [GitHub Discussions](https://github.com/ginobefun/BestBlogs/discussions)
 

@@ -148,16 +148,13 @@ API Key 可在 BestBlogs 设置页面获取，或通过 `bestblogs auth login` �
     "data": {
       "userId": "USER_abc123",
       "email": "user@example.com",
-      "userName": "johndoe",
       "displayName": "John Doe",
       "avatarUrl": "https://cdn.bestblogs.dev/avatar/abc123.jpg",
       "userTier": "PRO",
       "language": "zh_CN",
       "onboardingCompleted": true,
-      "interestTags": ["ai-coding", "llm-application"],
       "briefEmailEnabled": true,
       "notificationTimezone": "Asia/Shanghai",
-      "notificationDeliveryTime": "08:00",
       "oauthProvider": "GOOGLE",
       "hasPassword": false,
       "adminFlag": false
@@ -171,17 +168,14 @@ API Key 可在 BestBlogs 设置页面获取，或通过 `bestblogs auth login` �
   |------|------|------|
   | userId | String | 用户唯一 ID |
   | email | String | 登录邮箱 |
-  | userName | String | 用户名（来自 OAuth 或邮箱前缀） |
-  | displayName | String | 显示名称 |
+  | displayName | String | 显示名称，来源为账号 `nickName` |
   | avatarUrl | String | 头像 URL |
   | userTier | String | 用户层级：`FREE` / `PRO` |
   | language | String | 界面语言偏好：`zh_CN` / `en_US` |
   | onboardingCompleted | Boolean | 是否已完成冷启动引导 |
-  | interestTags | Array&lt;String&gt; | 用户选择的兴趣标签 ID 列表（轻量化） |
   | briefEmailEnabled | Boolean | 是否启用每日早报邮件推送 |
   | notificationTimezone | String | 通知时区（IANA 格式，如 `Asia/Shanghai`） |
-  | notificationDeliveryTime | String | 通知发送时间（HH:mm 格式） |
-  | oauthProvider | String | OAuth 登录提供商：`GOOGLE` / `GITHUB` / null（本地账号） |
+  | oauthProvider | String | 最近一次兼容写入的 OAuth 提供商：`GOOGLE` / `GITHUB` / null；稳定身份以服务端 `bb_user_identity` 为准 |
   | hasPassword | Boolean | 是否已设置密码 |
 
 ---

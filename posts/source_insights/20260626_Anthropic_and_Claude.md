@@ -409,7 +409,7 @@ Anthropic 安全团队 30 天内让 CLUE 自动化约 12,000 次查询和 27,000
 |---|---|---|---|---|---|---|
 | 1 | 内容处理流水线引入顾问策略（Opus 规划 + Sonnet 执行 + 抽样验收） | 同等质量降低 5 倍成本 [↗](https://claude.com/blog/the-advisor-strategy) | bestblogs-worker / 内容分析 | 高 | 低 | 实验 |
 | 2 | 批量处理会话改为追加式 Prompt 缓存架构（80-90% 命中率，最高 90% 折扣） | Prompt 缓存架构实测数据 [↗](https://www.youtube.com/watch?v=P0uMXS6emHA) | bestblogs-worker / API 调用层 | 高 | 低 | Issue |
-| 3 | 建立季度性模型重评估机制（Haiku 4.5 已接近旧前沿模型，成本 1/3） | 前沿模型性能 5 个月内以 1/3 成本重现 [↗](https://www.anthropic.com/news/claude-haiku-4-5) | bestblogs-common / 模型配置 | 高 | 低 | 文档 + Issue |
+| 3 | 建立季度性模型重评估机制（Haiku 4.5 已接近旧前沿模型，成本 1/3） | 前沿模型性能 5 个月内以 1/3 成本重现 [↗](https://www.anthropic.com/news/claude-haiku-4-5) | bestblogs-core / 模型配置 | 高 | 低 | 文档 + Issue |
 | 4 | 为长上下文 Agent 任务引入上下文编辑（删除旧工具调用结果） | 减少 84% token + 提升 29% 性能 [↗](https://www.anthropic.com/news/context-management) | bestblogs-worker | 高 | 中 | Issue |
 | 5 | 重构 Claude Code Routines：为每个 Routine 明确设计中途干预接口（Steerability） | 三要素框架 [↗](https://www.youtube.com/watch?v=eSP7PLTXNy8) | bestblogs-skills / bestblogs-cli | 中 | 中 | Issue |
 | 6 | 为内容分析 Agent 设计 Dreaming 模式（空闲期回顾处理历史，更新分析策略） | Dreaming 机制 ⭑×4 [↗](https://claude.com/blog/new-in-claude-managed-agents) | bestblogs-worker / Agent 基础设施 | 中 | 高 | 实验 |

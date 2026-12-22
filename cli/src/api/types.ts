@@ -10,7 +10,6 @@ export const CandidateSourceEnum = z.enum([
   'my_brief',
   'public_brief',
   'public_brief_fallback',
-  'for_you',
   'following',
 ])
 export type CandidateSource = z.infer<typeof CandidateSourceEnum>

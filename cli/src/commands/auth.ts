@@ -92,7 +92,7 @@ export function registerAuthCommands(parent: Command): void {
         if (asJson) return writeJson(payload)
         renderKeyValue('Auth Status', [
           ['状态', '已登录'],
-          ['用户', (profile as any).displayName ?? (profile as any).userName ?? (profile as any).email ?? '-'],
+          ['用户', (profile as any).displayName ?? (profile as any).email ?? '-'],
           ['Key 来源', keySource === 'env' ? '环境变量 BESTBLOGS_API_KEY' : '配置文件'],
           ['Base URL', cfg.baseUrl],
           ['Config', configPath()],

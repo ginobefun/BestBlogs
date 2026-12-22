@@ -21,7 +21,7 @@ export function registerTrendingCommand(parent: Command): void {
     .description('热门精选内容（today / week / month）')
     .option('-p, --period <p>', 'today | week | month', 'week')
     .option('-l, --limit <n>', '返回条数', '20')
-    .option('--lang <code>', '语言过滤（en_US / zh_CN）')
+    .option('--lang <code>', '语言过滤（en_US / zh_CN / ja_JP / ko_KR / es_ES）')
     .option('--json', 'JSON 输出')
     .action(async (opts: { period?: string; limit?: string; lang?: string; json?: boolean }) => {
       const asJson = resolveJsonMode(opts)

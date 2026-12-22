@@ -1,4 +1,6 @@
-# 安装 bestblogs-skills
+# 安装 BestBlogs Skills
+
+用 BestBlogs Skills，在常用的 AI 助手里找文章、读早报、做笔记。
 
 ## 1. 先安装 CLI
 

@@ -1,6 +1,8 @@
-# bestblogs-skills
+# BestBlogs Skills
 
-一组给智能体（Claude Code、Codex、Cursor 等支持 SKILL.md 约定的客户端）使用的 BestBlogs 技能包。
+用 BestBlogs Skills，在常用的 AI 助手里找文章、读早报、做笔记。
+
+支持 Claude Code、Codex、Cursor 等能读取 `SKILL.md` 的客户端。[BestBlogs](https://bestblogs.dev) 帮你发现值得读的文章、播客和视频，读见（兴趣阅读平台）把你关心的话题持续整理成专栏。想持续跟进一个主题，可以[了解读见专栏](https://dujian.net/about)。
 
 每个 skill 都是一份 `SKILL.md` 文件，描述触发词、原语清单、动作示例与错误处理。内部实现统一 shell out 到 `bestblogs` CLI（见 `../bestblogs-cli/`）并消费其 `--json` 输出。
 
@@ -13,8 +15,11 @@
 | [`bestblogs-read`](skills/bestblogs-read/SKILL.md) | 深读一条内容（meta + markdown + read 回传） | 1（编排级） |
 | [`bestblogs-capture`](skills/bestblogs-capture/SKILL.md) | 收藏 / 划线 / 笔记 / 历史 | 12 |
 | [`bestblogs-explain`](skills/bestblogs-explain/SKILL.md) | 画像 / 来源贡献 / 评分 | 3 |
+| [`bestblogs-brief`](skills/bestblogs-brief/SKILL.md) | 查看早报，区分「BestBlogs AI 早报」与「我的早报」 | 3 |
+| [`bestblogs-topic`](skills/bestblogs-topic/SKILL.md) | 查看主题解读、筛选主题 | 5 |
+| [`bestblogs-trending`](skills/bestblogs-trending/SKILL.md) | 今日 / 本周 / 本月热门内容 | 5 |
 
-合计 **25 个稳定原语**，覆盖 v2.0.7 首发范围。
+合计 **38 个稳定原语**。
 
 ## 前置
 
@@ -53,8 +58,8 @@ Codex 已有的内置 skills（`~/.codex/skills/.system`）和 gstack skills（`
 也可以手动 clone + 指定 skill dir：
 
 ```bash
-git clone https://github.com/ginobefun/bestblogs-monorepo.git
-ln -s $(pwd)/bestblogs-monorepo/bestblogs-skills/skills/* ~/.codex/skills/
+git clone https://github.com/ginobefun/BestBlogs.git
+ln -s $(pwd)/BestBlogs/skills/bestblogs-* ~/.codex/skills/
 ```
 
 或者使用 npm 安装器：
@@ -90,7 +95,7 @@ TOOL_SCHEMA:
 
 ## 解释字段（跨 skill 共享契约）
 
-`discover today / for-you / following` 以及 brief 类返回的每条候选都带：
+`discover today / following` 以及 brief 类返回的每条候选都带：
 
 | 字段 | 含义 |
 |---|---|

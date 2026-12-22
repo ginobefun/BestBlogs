@@ -104,6 +104,20 @@ install_to_dir() {
   mkdir -p "$target_dir"
   echo "Installing BestBlogs skills to $target_dir"
 
+  for link in "$target_dir"/bestblogs-*; do
+    [ -L "$link" ] || continue
+    current="$(readlink "$link")"
+    case "$current" in
+      "$SOURCE_DIR"/*)
+        name="$(basename "$link")"
+        if [ ! -d "$SOURCE_DIR/$name" ]; then
+          unlink "$link"
+          echo "- Pruned retired $name"
+        fi
+        ;;
+    esac
+  done
+
   for skill in "$SOURCE_DIR"/bestblogs-*; do
     name="$(basename "$skill")"
     link="$target_dir/$name"

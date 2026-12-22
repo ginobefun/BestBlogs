@@ -19,8 +19,6 @@ export const interests = {
   tags: (params?: { category?: string; keyword?: string; limit?: number }) =>
     request<unknown>('/openapi/v2/interests/tags', { query: params, anonymous: true }),
   getMine: () => request<unknown>('/openapi/v2/me/interests'),
-  replaceMine: (body: { mode: 'REPLACE' | 'MERGE'; interests: Array<{ tagId: string; weight?: number }>; languagePreference?: string }) =>
-    request<unknown>('/openapi/v2/me/interests', { method: 'PUT', body }),
 }
 
 export const onboarding = {
@@ -47,11 +45,6 @@ export const briefs = {
 }
 
 export const feeds = {
-  forYou: (params: { page?: number; pageSize?: number; language?: string; uiLang?: string }) =>
-    request<{ dataList: ResourceMeta[]; totalCount?: number; currentPage?: number; pageSize?: number }>(
-      '/openapi/v2/me/feeds/for-you',
-      { query: params },
-    ),
   subscriptions: (params: { page?: number; pageSize?: number; language?: string; uiLang?: string }) =>
     request<{ dataList: ResourceMeta[]; totalCount?: number; currentPage?: number; pageSize?: number }>(
       '/openapi/v2/me/feeds/subscriptions',

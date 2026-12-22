@@ -1,5 +1,5 @@
 /**
- * discover 命令组：today / for-you / following / search / newsletters / newsletter。
+ * discover 命令组：today / following / search / newsletters / newsletter。
  */
 
 import { Command } from 'commander'
@@ -20,7 +20,7 @@ export function registerDiscoverCommands(parent: Command): void {
   const group = parent.command('discover').description('发现：今日、个性化、关注流、搜索、周刊')
 
   group.command('today')
-    .description('今天最值得读的内容（Pro → 个性化 → 公共 → for-you → following 回退链）')
+    .description('今天最值得读的内容（我的早报 → BestBlogs AI 早报 → 关注流回退链）')
     .option('-l, --limit <n>', '返回条数', '20')
     .option('--json', 'JSON 输出')
     .action(async (opts: { limit?: string; json?: boolean }) => {
@@ -28,30 +28,11 @@ export function registerDiscoverCommands(parent: Command): void {
       try {
         const result = await discoverToday({ limit: parseLimit(opts.limit) })
         if (asJson) return writeJson(result)
-        const label = result.primarySource === 'my_brief' ? 'Today (Pro 精选)' : 'Today (公共精选)'
+        const label = result.primarySource === 'my_brief' ? '今日推荐（我的早报）' : '今日推荐（BestBlogs AI 早报）'
         renderCandidateList(result.candidates, label)
         if (result.fallbackApplied) {
           process.stdout.write(chalk.yellow(`⚠ 已触发降级回退（来源链: ${result.details.triedSources.join(' → ')}）\n`))
         }
-      } catch (err) {
-        printError(err, asJson)
-        process.exit(exitCodeFor(err))
-      }
-    })
-
-  group.command('for-you')
-    .description('个性化推荐流（需 Pro）')
-    .option('-l, --limit <n>', '返回条数', '20')
-    .option('--lang <code>', 'language 过滤（en_US / zh_CN）')
-    .option('--json', 'JSON 输出')
-    .action(async (opts: { limit?: string; lang?: string; json?: boolean }) => {
-      const asJson = resolveJsonMode(opts)
-      try {
-        const page = await feeds.forYou({ page: 1, pageSize: parseLimit(opts.limit), language: opts.lang })
-        const metas = (page?.dataList ?? []).map((r) => ResourceMetaSchema.parse(r))
-        const candidates = metas.map((m) => fromResourceMeta(m))
-        if (asJson) return writeJson({ candidates })
-        renderCandidateList(candidates, 'For You')
       } catch (err) {
         printError(err, asJson)
         process.exit(exitCodeFor(err))
@@ -81,7 +62,7 @@ export function registerDiscoverCommands(parent: Command): void {
     .description('关键词搜索内容')
     .option('-l, --limit <n>', '返回条数', '20')
     .option('--type <t>', 'ARTICLE / PODCAST / VIDEO / TWITTER')
-    .option('--lang <code>', 'en_US / zh_CN')
+    .option('--lang <code>', 'en_US / zh_CN / ja_JP / ko_KR / es_ES')
     .option('--sort <s>', 'recent / score / readCount')
     .option('--json', 'JSON 输出')
     .action(async (queryParts: string[], opts: { limit?: string; type?: string; lang?: string; sort?: string; json?: boolean }) => {
@@ -108,7 +89,7 @@ export function registerDiscoverCommands(parent: Command): void {
     .description('热趋内容（今日 / 本周 / 本月）')
     .option('-p, --period <p>', 'today | week | month', 'week')
     .option('-l, --limit <n>', '返回条数', '20')
-    .option('--lang <code>', '语言过滤（en_US / zh_CN）')
+    .option('--lang <code>', '语言过滤（en_US / zh_CN / ja_JP / ko_KR / es_ES）')
     .option('--json', 'JSON 输出')
     .action(async (opts: { period?: string; limit?: string; lang?: string; json?: boolean }) => {
       const asJson = resolveJsonMode(opts)

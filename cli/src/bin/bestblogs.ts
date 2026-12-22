@@ -4,7 +4,7 @@
  *
  * 三层分工：
  * - commands/*：声明 + action（薄）
- * - api/*：端点与 http client（对齐 openapi-v2.yaml）
+ * - api/*：端点与 http client（对齐 bestblogs-docs/openapi/openapi-v2.yaml）
  * - orchestration/*：多步编排（discover today 的回退链）
  */
 

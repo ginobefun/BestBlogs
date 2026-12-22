@@ -9,10 +9,10 @@ import { resolveJsonMode, writeJson } from '../render/output.js'
 import { exitCodeFor, printError } from '../render/errors.js'
 
 export function registerBriefCommands(parent: Command): void {
-  const group = parent.command('brief').description('每日早报：今日精选、历史归档')
+  const group = parent.command('brief').description('每日早报：BestBlogs AI 早报、我的早报与历史归档')
 
   group.command('today')
-    .description('今日早报（Pro = 个性化，默认 = 公共版）')
+    .description('今日早报（Pro = 我的早报，默认 = BestBlogs AI 早报）')
     .option('--locale <lang>', '语言（zh|en）', 'zh')
     .option('--json', 'JSON 输出')
     .action(async (opts: { locale?: string; json?: boolean }) => {
@@ -20,10 +20,10 @@ export function registerBriefCommands(parent: Command): void {
       try {
         const locale = opts.locale === 'en' ? 'en' : 'zh'
         let brief: unknown
-        let label = '今日早报（公共版）'
+        let label = 'BestBlogs AI 早报'
         try {
           brief = await briefs.myToday()
-          label = '今日早报（Pro 精选）'
+          label = '我的早报'
         } catch {
           brief = await briefs.publicToday({ locale: locale as 'zh' | 'en' })
         }
@@ -36,14 +36,14 @@ export function registerBriefCommands(parent: Command): void {
     })
 
   group.command('latest')
-    .description('最新公开早报')
+    .description('最新一期 BestBlogs AI 早报')
     .option('--json', 'JSON 输出')
     .action(async (opts: { json?: boolean }) => {
       const asJson = resolveJsonMode(opts)
       try {
         const brief = await briefs.latest()
         if (asJson) return writeJson({ brief })
-        renderBrief(brief, '最新早报')
+        renderBrief(brief, 'BestBlogs AI 早报（最新）')
       } catch (err) {
         printError(err, asJson)
         process.exit(exitCodeFor(err))

@@ -1,0 +1,1872 @@
+openapi: 3.1.0
+info:
+  title: BestBlogs OpenAPI v2
+  version: 2.0.7
+  description: |
+    Agent-first OpenAPI contract for BestBlogs.
+
+    Design goals:
+    - REST-style resource paths (`/openapi/v2/*`)
+    - minimal required parameters
+    - stable response envelope for tool calling
+    - direct coverage of core end-user workflows used by bestblogs-app
+    - first-class **Candidate Explain** fields on discovery endpoints
+      (`candidateSource`, `selectionReason`, `fallbackApplied`, `personalized`)
+      so Skills / CLI / OpenClaw 等调用方可以解释"这些内容从哪里来、为什么出现"
+
+    v2.0.7 highlights (2026-04):
+    - POST `/me/bookmarks` 主路径正式入选契约（实现已支持，历史契约仅文档到 folder 子路径）
+    - GET `/me/highlights` 新增 `entryType=all|highlight|note` 过滤（区分"笔记列表 / 划线列表"）
+    - `/me/briefs/today`、`/briefs/public/today`、`/me/feeds/*` 返回项统一补齐 Candidate Explain 字段
+    - `/briefs/public/today`、`/briefs/public/{date}`、`/briefs/public/recent` 正式公开
+
+    Auth:
+    - pass API key in `X-API-KEY`
+    - most `/openapi/v2/me/*` endpoints require user context
+    - user context can be restored from API key metadata
+
+    Error shape:
+    - all responses keep `{success, code, message, requestId, data}`
+    - HTTP status codes are standard (`401`, `429`, `5xx`)
+  contact:
+    name: BestBlogs Team
+    url: https://bestblogs.dev
+servers:
+  - url: https://api.bestblogs.dev
+    description: Production
+  - url: http://localhost:8090
+    description: Local
+security:
+  - apiKey: []
+tags:
+  - name: Discovery
+  - name: Resource
+  - name: Source
+  - name: Distribution
+  - name: Me
+  - name: Reading
+  - name: Platform
+externalDocs:
+  description: OpenAPI v2 module documentation and agent guides
+  url: https://github.com/ginobefun/BestBlogs/tree/main/openapi
+paths:
+  /openapi/v2/resources:
+    get:
+      tags: [Discovery]
+      summary: List resources
+      operationId: listResourcesV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+        - name: type
+          in: query
+          schema: {type: string, enum: [ARTICLE, PODCAST, VIDEO, TWITTER]}
+        - name: category
+          in: query
+          schema: {type: string}
+        - name: language
+          in: query
+          schema: {type: string, enum: [zh_CN, en_US, all]}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/search:
+    get:
+      tags: [Discovery]
+      summary: Search resources (query params)
+      operationId: searchResourcesV2Get
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema: {type: string}
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Discovery]
+      summary: Search resources (JSON body)
+      operationId: searchResourcesV2Post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [query]
+              properties:
+                query: {type: string}
+                page: {type: integer, minimum: 1}
+                pageSize: {type: integer, minimum: 1, maximum: 100}
+                type: {type: string}
+                categories:
+                  type: array
+                  items: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/trending:
+    get:
+      tags: [Discovery]
+      summary: Get trending resources
+      operationId: trendingResourcesV2
+      parameters:
+        - name: period
+          in: query
+          schema: {type: string, enum: [today, week, month], default: week}
+        - name: category
+          in: query
+          schema: {type: string}
+        - name: type
+          in: query
+          schema: {type: string, enum: [ARTICLE, PODCAST, VIDEO, TWITTER]}
+        - name: limit
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 50, default: 10}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}:
+    get:
+      tags: [Resource]
+      summary: Get aggregated resource detail
+      operationId: getResourceDetailV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}/meta:
+    get:
+      tags: [Resource]
+      summary: Get resource metadata
+      operationId: getResourceMetaV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}/content:
+    get:
+      tags: [Resource]
+      summary: Get HTML content
+      operationId: getResourceContentV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}/markdown:
+    get:
+      tags: [Resource]
+      summary: Get markdown content
+      operationId: getResourceMarkdownV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}/podcast/content:
+    get:
+      tags: [Resource]
+      summary: Get podcast transcript/chapters
+      operationId: getPodcastContentV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}/margin-notes:
+    get:
+      tags: [Resource]
+      summary: Get AI margin notes
+      operationId: getResourceMarginNotesV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/{id}/read:
+    post:
+      tags: [Resource]
+      summary: Report read behavior
+      operationId: reportResourceReadV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/batch-meta:
+    post:
+      tags: [Resource]
+      summary: Batch get metadata
+      operationId: batchMetaV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [ids]
+              properties:
+                ids:
+                  type: array
+                  items: {type: string}
+                  minItems: 1
+                  maxItems: 100
+                uiLang:
+                  type: string
+                  maxLength: 20
+                  description: UI display language code (e.g. zh, en, zh_CN, en_US). Overrides Accept-Language header for content localization.
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/resources/system-config:
+    get:
+      tags: [Platform]
+      summary: Get system config for resource rendering
+      operationId: getSystemConfigV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/sources:
+    get:
+      tags: [Source]
+      summary: List sources
+      operationId: listSourcesV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+        - name: keyword
+          in: query
+          schema: {type: string}
+        - name: priority
+          in: query
+          schema: {type: string, enum: [HIGH, MEDIUM, NORMAL, LOW]}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/sources/options:
+    get:
+      tags: [Source]
+      summary: List lightweight source options
+      operationId: sourceOptionsV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/sources/recommended:
+    get:
+      tags: [Source]
+      summary: Get recommended sources
+      operationId: sourceRecommendedV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/sources/discover:
+    get:
+      tags: [Source]
+      summary: Discover sources
+      operationId: sourceDiscoverV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/sources/discover/popular:
+    get:
+      tags: [Source]
+      summary: Get popular discover sources
+      operationId: sourceDiscoverPopularV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/tweets:
+    get:
+      tags: [Distribution]
+      summary: List tweets
+      operationId: listTweetsV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+        - name: sortType
+          in: query
+          schema: {type: string, enum: [default, latest, oldest]}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/tweets/{id}:
+    get:
+      tags: [Distribution]
+      summary: Get tweet detail
+      operationId: getTweetV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/newsletters:
+    get:
+      tags: [Distribution]
+      summary: List newsletters
+      operationId: listNewslettersV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/newsletters/{id}:
+    get:
+      tags: [Distribution]
+      summary: Get newsletter detail
+      operationId: getNewsletterV2
+      parameters:
+        - $ref: '#/components/parameters/ResourceId'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/newsletters/sitemap:
+    get:
+      tags: [Distribution]
+      summary: List newsletter sitemap
+      operationId: sitemapNewslettersV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/briefs/latest:
+    get:
+      tags: [Distribution]
+      summary: Get latest public brief
+      description: |
+        Returns the most recent public (global) daily brief. Each content item
+        carries Candidate Explain fields (`candidateSource=public_brief`,
+        `selectionReason`, `fallbackApplied`, `personalized=false`).
+      operationId: latestBriefV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/briefs/public/today:
+    get:
+      tags: [Distribution]
+      summary: Get today's public brief (Agent-friendly)
+      description: |
+        Today's public brief, accessible to every caller (no Pro required).
+        Used by the CLI `discover today` fallback chain when the user is not Pro
+        or when the personalized brief is unavailable. Response is CDN cacheable
+        (1 hour). Content items carry Candidate Explain fields with
+        `candidateSource=public_brief` and `personalized=false`.
+      operationId: publicBriefTodayV2
+      parameters:
+        - name: locale
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [zh, en]
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/briefs/public/{date}:
+    get:
+      tags: [Distribution]
+      summary: Get public brief by date
+      operationId: publicBriefByDateV2
+      parameters:
+        - name: date
+          in: path
+          required: true
+          schema: {type: string, description: 'YYYY-MM-DD'}
+        - name: locale
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [zh, en]
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/briefs/public/recent:
+    get:
+      tags: [Distribution]
+      summary: Get recent public briefs (RSS-shaped, trimmed)
+      description: |
+        近 N 天公开早报精简列表（去掉大字段，仅 RSS 所需内容）。
+      operationId: publicBriefsRecentV2
+      parameters:
+        - name: days
+          in: query
+          required: false
+          schema: {type: integer, minimum: 1, maximum: 30, default: 7}
+        - name: locale
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [zh, en]
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/share/brief/{shareToken}:
+    get:
+      tags: [Distribution]
+      summary: Get shared brief by token
+      operationId: sharedBriefV2
+      parameters:
+        - name: shareToken
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/interests/tags:
+    get:
+      tags: [Me]
+      summary: Get interest tag library
+      operationId: interestsTagsV2
+      parameters:
+        - name: category
+          in: query
+          schema: {type: string}
+        - name: q
+          in: query
+          schema: {type: string}
+        - name: limit
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 200, default: 50}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/feature-flags:
+    get:
+      tags: [Platform]
+      summary: Get frontend feature flags
+      operationId: featureFlagsV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me:
+    get:
+      tags: [Me]
+      summary: Get current user profile
+      operationId: meProfileV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/interests:
+    get:
+      tags: [Me]
+      summary: Get user interests
+      operationId: meInterestsGetV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/interests/drift/acknowledge:
+    post:
+      tags: [Me]
+      summary: Acknowledge recent profile drift
+      operationId: meInterestsDriftAcknowledgeV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/feeds/subscriptions:
+    get:
+      tags: [Me]
+      summary: Get feed from followed sources only
+      description: |
+        Content from the user's subscribed sources. Each item carries
+        `candidateSource=following`, `personalized=true`.
+      operationId: meFeedSubscriptionsV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions:
+    get:
+      tags: [Me]
+      summary: List subscriptions
+      operationId: meSubscriptionsListV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Subscribe source
+      operationId: meSubscriptionsCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [sourceId]
+              properties:
+                sourceId: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/{sourceId}:
+    delete:
+      tags: [Me]
+      summary: Unsubscribe source
+      operationId: meSubscriptionsDeleteV2
+      parameters:
+        - name: sourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/quota:
+    get:
+      tags: [Me]
+      summary: Get subscription quota
+      operationId: meSubscriptionsQuotaV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/contributions:
+    get:
+      tags: [Me]
+      summary: Get source contribution in recent briefs
+      operationId: meSubscriptionsContributionsV2
+      parameters:
+        - name: days
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 30, default: 7}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/check:
+    post:
+      tags: [Me]
+      summary: Batch check subscription status by source IDs
+      operationId: meSubscriptionsBatchCheckV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [sourceIds]
+              properties:
+                sourceIds:
+                  type: array
+                  items: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/batch/folder:
+    post:
+      tags: [Me]
+      summary: Batch set folder for subscriptions
+      operationId: meSubscriptionsBatchFolderV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [sourceIds]
+              properties:
+                sourceIds:
+                  type: array
+                  items: {type: string}
+                folderId: {type: string, nullable: true}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/batch/tags:
+    post:
+      tags: [Me]
+      summary: Batch set tags for subscriptions
+      operationId: meSubscriptionsBatchTagsV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [sourceIds]
+              properties:
+                sourceIds:
+                  type: array
+                  items: {type: string}
+                tagIds:
+                  type: array
+                  items: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/subscriptions/{sourceId}/featured:
+    put:
+      tags: [Me]
+      summary: Set subscription as featured/unfeatured
+      operationId: meSubscriptionsSetFeaturedV2
+      parameters:
+        - name: sourceId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [featured]
+              properties:
+                featured: {type: boolean}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks:
+    get:
+      tags: [Me]
+      summary: List bookmarks
+      operationId: meBookmarksListV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create bookmark (primary path)
+      description: |
+        Create a bookmark on a resource. Idempotent: creating a bookmark for an
+        already-bookmarked resource returns the existing record instead of
+        creating a duplicate.
+      operationId: meBookmarksCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+                note: {type: string, nullable: true}
+                tagIds:
+                  type: array
+                  items: {type: string}
+                folderId: {type: string, nullable: true}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/{resourceId}:
+    put:
+      tags: [Me]
+      summary: Update bookmark note/tags/folder
+      operationId: meBookmarksUpdateV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete bookmark
+      operationId: meBookmarksDeleteV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/{resourceId}/check:
+    get:
+      tags: [Me]
+      summary: Check if one resource is bookmarked
+      operationId: meBookmarkCheckV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/check:
+    post:
+      tags: [Me]
+      summary: Batch check bookmarks by resource IDs
+      operationId: meBookmarkBatchCheckV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceIds]
+              properties:
+                resourceIds:
+                  type: array
+                  items: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/{resourceId}/organize:
+    put:
+      tags: [Me]
+      summary: Update bookmark folder and tags
+      operationId: meBookmarkOrganizeV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/tags:
+    get:
+      tags: [Me]
+      summary: List bookmark tags
+      operationId: meBookmarkTagsListV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create bookmark tag
+      operationId: meBookmarkTagsCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: {type: string}
+                color: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/tags/{tagId}:
+    put:
+      tags: [Me]
+      summary: Update bookmark tag
+      operationId: meBookmarkTagsUpdateV2
+      parameters:
+        - name: tagId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete bookmark tag
+      operationId: meBookmarkTagsDeleteV2
+      parameters:
+        - name: tagId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/folders:
+    get:
+      tags: [Me]
+      summary: List bookmark folders
+      operationId: meBookmarkFoldersListV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create bookmark folder
+      operationId: meBookmarkFoldersCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: {type: string}
+                color: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/bookmarks/folders/{folderId}:
+    put:
+      tags: [Me]
+      summary: Update bookmark folder
+      operationId: meBookmarkFoldersUpdateV2
+      parameters:
+        - name: folderId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete bookmark folder
+      operationId: meBookmarkFoldersDeleteV2
+      parameters:
+        - name: folderId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/highlights:
+    get:
+      tags: [Me]
+      summary: List highlights (supports note/highlight partition)
+      description: |
+        List user highlights and notes. Use `entryType` to partition:
+        - `highlight` — pure highlights (note is empty/null)
+        - `note` — entries that have a note attached
+        - `all` (default) — both
+
+        CLI commands `bestblogs capture highlights list` and `bestblogs capture notes list`
+        differ only in this parameter.
+      operationId: meHighlightsListV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+        - name: entryType
+          in: query
+          required: false
+          description: Partition filter. Defaults to `all`.
+          schema:
+            type: string
+            enum: [all, highlight, note]
+            default: all
+        - name: resourceId
+          in: query
+          required: false
+          schema: {type: string}
+        - name: tagId
+          in: query
+          required: false
+          schema: {type: string}
+        - name: folderId
+          in: query
+          required: false
+          schema: {type: string}
+        - name: keyword
+          in: query
+          required: false
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create highlight
+      operationId: meHighlightsCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/highlights/resource/{resourceId}:
+    get:
+      tags: [Me]
+      summary: List highlights by resource
+      operationId: meHighlightsByResourceV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/highlights/{highlightId}:
+    put:
+      tags: [Me]
+      summary: Update highlight content/comment
+      operationId: meHighlightUpdateV2
+      parameters:
+        - name: highlightId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete highlight
+      operationId: meHighlightDeleteV2
+      parameters:
+        - name: highlightId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/highlights/{highlightId}/organize:
+    put:
+      tags: [Me]
+      summary: Update highlight folder and tags
+      operationId: meHighlightOrganizeV2
+      parameters:
+        - name: highlightId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/history:
+    get:
+      tags: [Me]
+      summary: List reading history
+      operationId: meHistoryListV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Add reading history
+      operationId: meHistoryCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Clear all reading history
+      operationId: meHistoryClearV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/history/{resourceId}:
+    delete:
+      tags: [Me]
+      summary: Delete one history record
+      operationId: meHistoryDeleteV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/history/{resourceId}/organize:
+    put:
+      tags: [Me]
+      summary: Update history folder and tags
+      operationId: meHistoryOrganizeV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+
+  /openapi/v2/me/briefs/today:
+    get:
+      tags: [Me]
+      summary: Get today's personal brief (Pro)
+      description: |
+        Returns the personalized daily brief (my_brief). Each content item
+        carries Candidate Explain fields: `candidateSource=my_brief`,
+        `selectionReason`, `personalized=true`, `fallbackApplied=false`.
+        Requires Pro subscription.
+      operationId: meBriefTodayV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/briefs/history:
+    get:
+      tags: [Me]
+      summary: Get personal brief history
+      operationId: meBriefHistoryV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/briefs/{briefDate}:
+    get:
+      tags: [Me]
+      summary: Get personal brief by date
+      operationId: meBriefByDateV2
+      parameters:
+        - name: briefDate
+          in: path
+          required: true
+          schema: {type: string, description: YYYY-MM-DD}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/briefs/{briefDate}/share:
+    post:
+      tags: [Me]
+      summary: Create/retrieve share token for one brief date
+      operationId: meBriefShareV2
+      parameters:
+        - name: briefDate
+          in: path
+          required: true
+          schema: {type: string, description: YYYY-MM-DD}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/briefs/{briefDate}/feedback:
+    post:
+      tags: [Me]
+      summary: Submit brief-level feedback
+      operationId: meBriefFeedbackV2
+      parameters:
+        - name: briefDate
+          in: path
+          required: true
+          schema: {type: string, description: YYYY-MM-DD}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/briefs/preferences:
+    get:
+      tags: [Me]
+      summary: Get brief generation preferences
+      operationId: meBriefPreferencesGetV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    put:
+      tags: [Me]
+      summary: Update brief generation preferences
+      operationId: meBriefPreferencesPutV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/briefs/time-budget:
+    get:
+      tags: [Me]
+      summary: Get brief time budget preference
+      operationId: meBriefTimeBudgetGetV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    put:
+      tags: [Me]
+      summary: Update brief time budget preference
+      operationId: meBriefTimeBudgetPutV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sources:
+    get:
+      tags: [Me]
+      summary: List user's private sources
+      operationId: mePrivateSourcesListV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create private source
+      operationId: mePrivateSourcesCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, rssUrl]
+              properties:
+                name: {type: string}
+                rssUrl: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sources/detect-rss:
+    post:
+      tags: [Me]
+      summary: Detect RSS metadata from URL
+      operationId: mePrivateSourcesDetectRssV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url]
+              properties:
+                url: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sources/{sourceId}:
+    put:
+      tags: [Me]
+      summary: Update private source
+      operationId: mePrivateSourcesUpdateV2
+      parameters:
+        - name: sourceId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete private source
+      operationId: mePrivateSourcesDeleteV2
+      parameters:
+        - name: sourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sources/{sourceId}/share:
+    post:
+      tags: [Me]
+      summary: Request public listing/share for private source
+      operationId: mePrivateSourcesShareRequestV2
+      parameters:
+        - name: sourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sources/import/opml/parse:
+    post:
+      tags: [Me]
+      summary: Parse OPML file (multipart)
+      operationId: meOpmlParseV2
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file]
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sources/import/opml/confirm:
+    post:
+      tags: [Me]
+      summary: Confirm OPML import
+      operationId: meOpmlConfirmV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                items:
+                  type: array
+                  items: {type: object}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/api-keys:
+    get:
+      tags: [Me]
+      summary: Get current API key metadata
+      operationId: meApiKeysGetV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create API key (if absent)
+      operationId: meApiKeysCreateV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    put:
+      tags: [Me]
+      summary: Regenerate API key
+      operationId: meApiKeysRegenerateV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Revoke API key
+      operationId: meApiKeysRevokeV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/custom-views:
+    get:
+      tags: [Me]
+      summary: List custom views
+      operationId: meCustomViewsListV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create custom view
+      operationId: meCustomViewsCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/custom-views/{id}:
+    put:
+      tags: [Me]
+      summary: Update custom view
+      operationId: meCustomViewsUpdateV2
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete custom view
+      operationId: meCustomViewsDeleteV2
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/reviews:
+    get:
+      tags: [Me]
+      summary: List daily review history
+      operationId: meReviewsListV2
+      parameters:
+        - name: page
+          in: query
+          schema: {type: integer, minimum: 1}
+        - name: pageSize
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 100}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/reviews/today:
+    get:
+      tags: [Me]
+      summary: Get today's daily review
+      operationId: meReviewsTodayV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/reviews/{reviewDate}:
+    get:
+      tags: [Me]
+      summary: Get one daily review by date
+      operationId: meReviewsByDateV2
+      parameters:
+        - name: reviewDate
+          in: path
+          required: true
+          schema: {type: string, description: YYYY-MM-DD}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/reviews/{reviewDate}/thought:
+    post:
+      tags: [Me]
+      summary: Submit thought answer for one review date
+      operationId: meReviewsThoughtV2
+      parameters:
+        - name: reviewDate
+          in: path
+          required: true
+          schema: {type: string, description: YYYY-MM-DD}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/onboarding/status:
+    get:
+      tags: [Me]
+      summary: Get onboarding status
+      operationId: meOnboardingStatusV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/onboarding/recommended-sources:
+    get:
+      tags: [Me]
+      summary: Get onboarding recommended sources
+      operationId: meOnboardingRecommendedSourcesV2
+      parameters:
+        - name: language
+          in: query
+          schema: {type: string, enum: [zh_CN, en_US, all]}
+        - name: limit
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 50, default: 20}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/onboarding/follow:
+    post:
+      tags: [Me]
+      summary: Batch follow onboarding selected sources
+      operationId: meOnboardingFollowV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [sourceIds]
+              properties:
+                sourceIds:
+                  type: array
+                  items: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/onboarding/complete:
+    post:
+      tags: [Me]
+      summary: Mark onboarding as completed
+      operationId: meOnboardingCompleteV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/invites:
+    get:
+      tags: [Me]
+      summary: Get invite code and quota info
+      operationId: meInvitesInfoV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/invites/records:
+    get:
+      tags: [Me]
+      summary: List invite records
+      operationId: meInvitesRecordsV2
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/invites/apply:
+    post:
+      tags: [Me]
+      summary: Apply an invite code
+      operationId: meInvitesApplyV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [inviteCode]
+              properties:
+                inviteCode: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/tags:
+    get:
+      tags: [Me]
+      summary: List user tags (organize system)
+      operationId: meTagsListV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create user tag (organize system)
+      operationId: meTagsCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: {type: string}
+                color: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/tags/{tagId}:
+    put:
+      tags: [Me]
+      summary: Update user tag (organize system)
+      operationId: meTagsUpdateV2
+      parameters:
+        - name: tagId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete user tag (organize system)
+      operationId: meTagsDeleteV2
+      parameters:
+        - name: tagId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/folders:
+    get:
+      tags: [Me]
+      summary: List user folders (organize system)
+      operationId: meFoldersListV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    post:
+      tags: [Me]
+      summary: Create user folder (organize system)
+      operationId: meFoldersCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: {type: string}
+                color: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/folders/{folderId}:
+    put:
+      tags: [Me]
+      summary: Update user folder (organize system)
+      operationId: meFoldersUpdateV2
+      parameters:
+        - name: folderId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+    delete:
+      tags: [Me]
+      summary: Delete user folder (organize system)
+      operationId: meFoldersDeleteV2
+      parameters:
+        - name: folderId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/organize/counts:
+    get:
+      tags: [Me]
+      summary: Get folder/tag counts for one scope
+      operationId: meOrganizeCountsV2
+      parameters:
+        - name: scope
+          in: query
+          required: true
+          schema: {type: string, enum: [bookmark, history, highlight, subscription]}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sync/notion:
+    post:
+      tags: [Me]
+      summary: Sync resource/highlights to Notion
+      operationId: meSyncNotionV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sync/flomo:
+    post:
+      tags: [Me]
+      summary: Sync resource/highlights to Flomo
+      operationId: meSyncFlomoV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/sync/status/{resourceId}:
+    get:
+      tags: [Me]
+      summary: Get latest sync result by resource ID
+      operationId: meSyncStatusV2
+      parameters:
+        - name: resourceId
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/behaviors/not-interested:
+    post:
+      tags: [Me]
+      summary: Mark one resource as not interested
+      operationId: meBehaviorsNotInterestedV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/behaviors/quality-feedback:
+    post:
+      tags: [Me]
+      summary: Submit quality feedback for one resource
+      operationId: meBehaviorsQualityFeedbackV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId, feedbackType]
+              properties:
+                resourceId: {type: string}
+                feedbackType: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/behaviors/share:
+    post:
+      tags: [Me]
+      summary: Report share behavior
+      operationId: meBehaviorsShareV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+                channel: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/behaviors/batch:
+    post:
+      tags: [Me]
+      summary: Batch report mixed behaviors
+      operationId: meBehaviorsBatchV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                events:
+                  type: array
+                  items: {type: object}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/pro/status:
+    get:
+      tags: [Me]
+      summary: Get Pro status
+      operationId: meProStatusV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/pro/plans:
+    get:
+      tags: [Me]
+      summary: Get Pro plans
+      operationId: meProPlansV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/pro/checkout:
+    post:
+      tags: [Me]
+      summary: Create checkout session for Pro
+      operationId: meProCheckoutV2
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/me/pro/portal:
+    post:
+      tags: [Me]
+      summary: Create billing portal session
+      operationId: meProPortalV2
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/reading/sessions:
+    post:
+      tags: [Reading]
+      summary: Create reading session
+      operationId: readingSessionCreateV2
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resourceId]
+              properties:
+                resourceId: {type: string}
+      responses:
+        '200': {$ref: '#/components/responses/ApiOk'}
+
+  /openapi/v2/reading/sessions/{sessionId}/chat:
+    post:
+      tags: [Reading]
+      summary: Stream chat in reading session (SSE)
+      operationId: readingSessionChatV2
+      parameters:
+        - name: sessionId
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                message: {type: string}
+                skillId: {type: string}
+      responses:
+        '200':
+          description: text/event-stream
+          content:
+            text/event-stream:
+              schema:
+                type: string
+
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: X-API-KEY
+  parameters:
+    Page:
+      name: page
+      in: query
+      schema: {type: integer, minimum: 1, default: 1}
+    PageSize:
+      name: pageSize
+      in: query
+      schema: {type: integer, minimum: 1, maximum: 100, default: 20}
+    ResourceId:
+      name: id
+      in: path
+      required: true
+      schema: {type: string}
+  schemas:
+    ApiResponse:
+      type: object
+      required: [success]
+      properties:
+        success: {type: boolean}
+        code: {type: string, nullable: true}
+        message: {type: string, nullable: true}
+        requestId: {type: string, nullable: true}
+        data: {}
+    CandidateExplain:
+      type: object
+      description: |
+        Agent Native explain fields attached to discovery responses
+        (`/me/briefs/today`, `/briefs/public/today`, `/me/feeds/subscriptions`). Introduced in v2.0.7.
+      properties:
+        candidateSource:
+          type: string
+          description: Which candidate pool this item came from.
+          enum:
+            - my_brief
+            - public_brief
+            - following
+            - public_brief_fallback
+        selectionReason:
+          type: string
+          description: One-sentence human-readable reason, ≤50 chars.
+          nullable: true
+        fallbackApplied:
+          type: boolean
+          description: |
+            True when a downgrade/fallback path was taken — e.g. public brief
+            replacing an unavailable personalized brief.
+        personalized:
+          type: boolean
+          description: True iff derived from user profile / subscriptions.
+  responses:
+    ApiOk:
+      description: Standard API envelope
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ApiResponse'

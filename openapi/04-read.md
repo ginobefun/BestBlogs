@@ -59,7 +59,6 @@
       "languageDesc": "中文",
       "category": "Artificial_Intelligence",
       "categoryDesc": "人工智能",
-      "aiSubCategory": "model_inference",
       "resourceType": "ARTICLE",
       "resourceTypeDesc": "文章",
       "score": 92,
@@ -103,7 +102,6 @@
   | sourceImage | String | 来源图标 URL |
   | language | String | 内容语言：`zh_CN` / `en_US` |
   | category | String | 主分类编码（参见公共枚举） |
-  | aiSubCategory | String | AI 推断的细分类目 |
   | resourceType | String | 内容类型：`ARTICLE` / `PODCAST` / `VIDEO` / `TWEET` |
   | score | Integer | AI 质量评分（0~100） |
   | readCount | Integer | 阅读次数 |

@@ -10,7 +10,7 @@
 | 最新简报（无日期参数） | 需要 API Key |
 | 我的今日简报 | 需要 API Key（Pro） |
 | 我的简报历史 | 需要 API Key |
-| For You 信息流 | 需要 API Key（Pro） |
+| For You 信息流 | 已退出，不再提供接口 |
 | 订阅信息流 | 需要 API Key |
 | 热门内容 | 需要 API Key |
 | 全文搜索 | 需要 API Key |
@@ -143,11 +143,9 @@
 
 ## 信息流
 
-### For You 信息流（Pro）
+### 信息流返回结构
 
-- **接口地址**：`GET /openapi/v2/me/feeds/for-you`
-- **接口描述**：基于用户兴趣画像的个性化推荐内容流。结果包含推荐理由和召回来源，便于 Agent/CLI 解释推荐逻辑。
-- **鉴权**：需要 API Key（Pro 用户专属）
+旧 `GET /openapi/v2/me/feeds/for-you` 已退出；以下只保留通用内容结构说明。当前来源关注入口见下一节，今日整理使用 `bestblogs discover today`；它们不是旧 For You 的无损替代。
 - **请求参数**（Query）：
 
   | 参数 | 类型 | 必填 | 默认值 | 说明 |
@@ -247,7 +245,7 @@
   | sourceId | String | 否 | - | 筛选特定来源 |
   | timeFilter | String | 否 | - | 时间范围：`today` / `week` / `month` |
 
-- **响应格式**：同"For You 信息流"，`candidateSource` 为 `following`
+- **响应格式**：同上方"信息流返回结构"，`candidateSource` 为 `following`
 
 ---
 
@@ -317,7 +315,6 @@
           "categories": ["Artificial_Intelligence"],
           "publishDate": "2026-04-19T00:00:00Z",
           "score": 92,
-          "relevanceScore": 0.876,
           "coverImageUrl": "https://cdn.bestblogs.dev/cover/RES_abc123.jpg"
         }
       ]
@@ -341,7 +338,6 @@
   | categories | Array&lt;String&gt; | 分类列表 |
   | publishDate | String | 发布时间（ISO 8601，UTC） |
   | score | Float | AI 质量评分（0~100） |
-  | relevanceScore | Float | 搜索相关度分数（ES BM25 + kNN 融合分，值域 0~1，越高越相关） |
   | coverImageUrl | String | 封面图 URL |
 
 ---
@@ -351,13 +347,13 @@
 ### 获取热门内容
 
 - **接口地址**：`GET /openapi/v2/resources/trending`
-- **接口描述**：获取指定时间段内的热门精选内容列表，按质量评分和热度综合排序
+- **接口描述**：获取指定时间段内的公开热门内容，按质量评分和热度综合排序
 - **鉴权**：需要 API Key
 - **请求参数**（Query）：
 
   | 参数 | 类型 | 必填 | 默认值 | 说明 |
   |------|------|------|--------|------|
-  | period | String | 否 | `today` | 时间范围：`today`（今日）/ `week`（本周）/ `month`（本月） |
+  | period | String | 否 | `week` | 滚动时间范围，`today`（近 24 小时）/ `week`（近 7 天）/ `month`（近一个月） |
   | limit | Integer | 否 | 10 | 返回数量，最大 50 |
   | language | String | 否 | - | 内容语言过滤 |
   | category | String | 否 | - | 分类过滤 |
@@ -370,7 +366,7 @@
   GET /openapi/v2/resources/trending?period=week&limit=10&language=zh_CN
   ```
 
-- **响应格式**：`data` 为 `ResourceMeta` 数组，字段说明参见"For You 信息流"响应字段（不含个性化字段）。
+- **响应格式**：`data` 为 `ResourceMeta` 数组，字段说明参见"信息流返回结构"响应字段（不含个性化字段）。
 
 ---
 

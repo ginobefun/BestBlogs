@@ -18,7 +18,7 @@
     "build": "tsup",
     "dev": "tsx src/bin/bestblogs.ts",
     "test": "vitest run",
-    "test:unit": "vitest run test/normalize.test.ts test/errors.test.ts",
+    "test:unit": "vitest run test/normalize.test.ts test/errors.test.ts test/intake.test.ts",
     "test:e2e": "vitest run test/smoke.e2e.ts",
     "test:release": "pnpm test:unit && pnpm test:e2e",
     "lint": "tsc --noEmit",
@@ -52,12 +52,12 @@
   "publishConfig": {
     "access": "public"
   },
-  "author": "Gino <hi@bestblogs.dev>",
+  "author": "Gino <gino@bestblogs.dev>",
   "license": "MIT",
   "homepage": "https://bestblogs.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ginobefun/bestblogs-monorepo.git",
-    "directory": "bestblogs-cli"
+    "url": "git+https://github.com/ginobefun/BestBlogs.git",
+    "directory": "cli"
   }
 }

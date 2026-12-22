@@ -14,6 +14,9 @@ const ALL_SKILLS = [
   'bestblogs-read',
   'bestblogs-capture',
   'bestblogs-explain',
+  'bestblogs-brief',
+  'bestblogs-topic',
+  'bestblogs-trending',
 ];
 
 const VERSION_MARKER = '.bestblogs-version';

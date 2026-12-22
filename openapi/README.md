@@ -17,6 +17,7 @@ BestBlogs OpenAPI v2 面向开发者开放，提供内容发现、阅读和个�
 | [03-discover.md](./03-discover.md) | 内容发现 | 每日简报、For You / 订阅信息流、热门内容、搜索、期刊 |
 | [04-read.md](./04-read.md) | 内容阅读 | 资源元信息、全文内容、Markdown 导出、AI 边注、相似推荐 |
 | [05-capture.md](./05-capture.md) | 内容收藏 | 书签、划线笔记、阅读历史 |
+| [openapi-v2.yaml](./openapi-v2.yaml) | 机器规范契约 | OpenAPI 3.1.0 机器可读标准定义文件 |
 
 ## 典型使用路径
 
@@ -37,4 +38,4 @@ BestBlogs OpenAPI v2 面向开发者开放，提供内容发现、阅读和个�
 
 ## 反馈与申请
 
-如需申请 API Key 或提交接口问题，请访问 [GitHub Issues](https://github.com/ginobefun/bestblogs-monorepo/issues)。
+如需申请 API Key 或提交接口问题，请访问 [GitHub Issues](https://github.com/ginobefun/BestBlogs/issues)。

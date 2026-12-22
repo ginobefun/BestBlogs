@@ -15,7 +15,7 @@ npx @bestblogs/cli --help
 装好后同时提供两个命令别名：
 
 - `bestblogs ...`（主命令）
-- `bbcli ...`（短别名，与 [GitHub Issue #108](https://github.com/ginobefun/bestblogs-monorepo/issues/108) 提案的命名对齐）
+- `bbcli ...`（短别名）
 
 ## 三分钟上手
 
@@ -23,7 +23,7 @@ npx @bestblogs/cli --help
 # 1. 登录（首次使用）— 打开 https://bestblogs.dev/settings/api-keys 复制 API Key 粘贴回来
 bestblogs auth login
 
-# 2. 冷启动设置（交互式，挑 3-8 个兴趣主题）
+# 2. 冷启动设置（关注推荐源 → 完成）
 bestblogs intake setup
 
 # 3. 看今天值得读什么
@@ -46,10 +46,9 @@ bestblogs capture history list
 | 命令 | 说明 |
 |---|---|
 | `bestblogs auth login / status / logout` | API Key 登录与切换环境 |
-| `bestblogs intake setup` | 引导完成 onboarding（兴趣标签 → 推荐源 → 完成） |
+| `bestblogs intake setup` | 引导完成 onboarding（关注推荐源 → 完成） |
 | `bestblogs intake show` | 查看当前画像 |
 | `bestblogs discover today` | 今天最值得读的内容（Pro → my_brief, 非 Pro → public_brief，带回退链） |
-| `bestblogs discover for-you` | 个性化推荐流（Pro only） |
 | `bestblogs discover following` | 关注源内容流 |
 | `bestblogs discover search "<q>"` | 关键词搜索 |
 | `bestblogs discover trending [--period week]` | 热趋内容 |
@@ -66,7 +65,7 @@ bestblogs capture history list
 
 ## 解释字段（Agent Native）
 
-`discover today / for-you / following`、`briefs/today / briefs/public/today` 返回的每条候选都带 4 个**解释字段**：
+`discover today / following`、`briefs/today / briefs/public/today` 返回的每条候选都带 4 个**解释字段**：
 
 | 字段 | 含义 |
 |---|---|

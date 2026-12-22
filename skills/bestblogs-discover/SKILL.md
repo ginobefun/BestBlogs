@@ -66,13 +66,13 @@ bestblogs discover today --limit 20 --json
 ```
 
 **candidateSource 枚举**：
-- `my_brief` — Pro 个性化早报
-- `public_brief` — 公共精选（非 Pro 或未生成个性化时）
-- `public_brief_fallback` — 公共早报降级兜底
+- `my_brief` — 个人版「我的早报」
+- `public_brief` — 公开版《BestBlogs AI 早报》
+- `public_brief_fallback` — 本次改用公开版《BestBlogs AI 早报》
 - `for_you` — For You 推荐
 - `following` — 关注源
 
-展示给用户时应按 candidateSource 打徽标，并显式标注降级状态（`fallbackApplied=true` 时）。
+保留候选来源、推荐依据和回退标记。给读者看时用上面的名称，按实际结果说明变化，例如「今天暂时取不到我的早报，以下是公开版《BestBlogs AI 早报》的选文。」没有个人依据时，不写「因为你喜欢」。
 
 ## 其它动作
 
