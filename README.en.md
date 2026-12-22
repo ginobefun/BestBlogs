@@ -181,29 +181,25 @@ Content feeds return up to 100 items by default. If your reader syncs frequently
 
 Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
-### BestBlogs Quality Pool OPML
+### RSS downloads
 
-OPML files of the sources currently tracked by BestBlogs — import into any RSS reader:
+Open an OPML file below, select **Download raw file**, and import it into your RSS reader. The lists reflect the December 22, 2026 snapshots. Import one list at a time or use your reader’s duplicate detection because the lists overlap.
+
+| File | Feeds | Scope |
+|---|---:|---|
+| [All WeChat public accounts](./opml/bestblogs_wechat2rss_opml_all.opml) | 660 | Full Wechat2RSS catalog |
+| [BestBlogs public RSS sources](./opml/bestblogs_public_rss.opml) | 2305 | Exportable enabled BestBlogs feeds grouped into articles, podcasts, videos, and X / Twitter |
+| [Xiaoyuzhou podcasts](./opml/bestblogs_podcast_opml_all.opml) | 80 | Xiaoyuzhou feeds listed on BestBlogs |
+| [YouTube channels](./opml/bestblogs_youtube_opml_all.opml) | 173 | YouTube feeds listed on BestBlogs |
+| [Bilibili channels](./opml/bestblogs_bilibili_opml_all.opml) | 60 | Bilibili video feeds that returned RSS during verification |
+
+### Earlier curated OPML files
 
 - **All (400)**: [BestBlogs_RSS_ALL.opml](./BestBlogs_RSS_ALL.opml)
 - **Articles (170)**: [BestBlogs_RSS_Articles.opml](./BestBlogs_RSS_Articles.opml)
 - **Podcasts (30)**: [BestBlogs_RSS_Podcasts.opml](./BestBlogs_RSS_Podcasts.opml)
 - **Videos (40)**: [BestBlogs_RSS_Videos.opml](./BestBlogs_RSS_Videos.opml)
 - **Twitter (160)**: [BestBlogs_RSS_Twitters.opml](./BestBlogs_RSS_Twitters.opml)
-
-> 💡 After importing, try following these sources on [BestBlogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=opml-followup) — let the AI filter them for you. The question isn't "what did I subscribe to?" but "what's actually worth reading?"
-
-### Curated Source Collection (opml/)
-
-The three files contain **757 feeds**. The WeChat list was updated on December 22, 2026 and includes public feeds with at least one article in the previous 90 days. Open a file and select **Download raw file** to import it into your RSS reader.
-
-**Published so far:**
-
-| File | Type | Count | Notes |
-|---|---|---|---|
-| [opml/bestblogs_wechat2rss_opml_all.opml](./opml/bestblogs_wechat2rss_opml_all.opml) | WeChat Public Accounts | 573 | RSS via [wechat2rss](https://github.com/ttttmr/Wechat2RSS) · [original post](./posts/bestblogs_sources_wechat_part1.md) |
-| [opml/bestblogs_podcast_opml_all.opml](./opml/bestblogs_podcast_opml_all.opml) | Podcasts (Xiaoyuzhou) | 60 | Xiaoyuzhou podcast RSS; [companion post](./posts/bestblogs_sources_part2_podcasts_videos.md) |
-| [opml/bestblogs_youtube_opml_all.opml](./opml/bestblogs_youtube_opml_all.opml) | YouTube | 124 | YouTube channel RSS; [companion post](./posts/bestblogs_sources_part2_podcasts_videos.md) |
 
 Have a quality RSS source to recommend? [Open an Issue](https://github.com/ginobefun/BestBlogs/issues).
 
