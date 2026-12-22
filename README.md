@@ -183,29 +183,25 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 更多参数说明见 [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)。
 
-### BestBlogs 精选池订阅源 OPML
+### RSS 订阅下载
 
-以下为 BestBlogs 当前收录的订阅源 OPML 文件，可导入到任意 RSS 阅读器：
+清单更新于 2026 年 12 月 22 日。打开下表中的文件，点击 **Download raw file**，即可导入 RSS 阅读器。各清单包含部分相同地址，按需选择一份导入，或使用阅读器的去重功能。
+
+| 文件 | 数量 | 收录范围 |
+|---|---:|---|
+| [微信公众号全量 OPML](./opml/bestblogs_wechat2rss_opml_all.opml) | 660 | Wechat2RSS 当前提供的全部公众号 |
+| [BestBlogs 网站公开 RSS](./opml/bestblogs_public_rss.opml) | 2305 | 可导出的已启用公开源，按文章、播客、视频和 X / Twitter 分组 |
+| [小宇宙播客](./opml/bestblogs_podcast_opml_all.opml) | 80 | BestBlogs 上的小宇宙订阅源 |
+| [YouTube 频道](./opml/bestblogs_youtube_opml_all.opml) | 173 | BestBlogs 上的 YouTube 订阅源 |
+| [B 站频道](./opml/bestblogs_bilibili_opml_all.opml) | 60 | 核对时能直接读取 RSS 的 B 站投稿频道 |
+
+### 早期精选订阅清单
 
 - **全部（400 个）**：[BestBlogs_RSS_ALL.opml](./BestBlogs_RSS_ALL.opml)
 - **文章（170 个）**：[BestBlogs_RSS_Articles.opml](./BestBlogs_RSS_Articles.opml)
 - **播客（30 个）**：[BestBlogs_RSS_Podcasts.opml](./BestBlogs_RSS_Podcasts.opml)
 - **视频（40 个）**：[BestBlogs_RSS_Videos.opml](./BestBlogs_RSS_Videos.opml)
 - **Twitter（160 个）**：[BestBlogs_RSS_Twitters.opml](./BestBlogs_RSS_Twitters.opml)
-
-> 💡 导入这些 OPML 后，推荐在 [BestBlogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=opml-followup) 关注这些源，让 AI 帮你做初筛 —— 不只是「订阅了什么」，而是「值得读什么」。
-
-### 精选订阅源整理计划（opml/）
-
-BestBlogs 团队正在系统整理高质量 RSS 订阅源，按来源类型分类收录。目前已发布 **551 个**（公众号 375 + 播客 57 + YouTube 119），更多类型整理中，欢迎持续关注。
-
-**已发布：**
-
-| 文件 | 类型 | 数量 | 说明 |
-|---|---|---|---|
-| [opml/bestblogs_wechat2rss_opml_all.opml](./opml/bestblogs_wechat2rss_opml_all.opml) | 微信公众号 | 375 | 通过 [wechat2rss](https://github.com/ttttmr/Wechat2RSS) 转换；[整理文章](./posts/bestblogs_sources_wechat_part1.md) |
-| [opml/bestblogs_podcast_opml_all.opml](./opml/bestblogs_podcast_opml_all.opml) | 播客（小宇宙） | 57 | 小宇宙播客 RSS；[整理文章](./posts/bestblogs_sources_part2_podcasts_videos.md) |
-| [opml/bestblogs_youtube_opml_all.opml](./opml/bestblogs_youtube_opml_all.opml) | YouTube | 119 | YouTube 频道 RSS；[整理文章](./posts/bestblogs_sources_part2_podcasts_videos.md) |
 
 有优质 RSS 源推荐？欢迎提 [Issue](https://github.com/ginobefun/BestBlogs/issues)。
 

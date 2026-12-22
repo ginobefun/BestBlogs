@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>BestBlogs Bilibili Channel RSS</title>
+  </head>
+  <body>
+    <outline text="36氪" title="36氪" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/90183256/0"/>
+    <outline text="IC实验室" title="IC实验室" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/486287787/0"/>
+    <outline text="Jason的幻象实验室" title="Jason的幻象实验室" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/43129867/0"/>
+    <outline text="Linksphotograph" title="Linksphotograph" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/3816626/0"/>
+    <outline text="MiniMax_稀宇极智" title="MiniMax_稀宇极智" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/3546878859807653/0"/>
+    <outline text="中国国家地理探索" title="中国国家地理探索" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/317319385/0"/>
+    <outline text="中国基金报" title="中国基金报" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/2019119547/0"/>
+    <outline text="中国科普博览" title="中国科普博览" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/73842852/0"/>
+    <outline text="二次元的Datawhale" title="二次元的Datawhale" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/431850986/0"/>
+    <outline text="做游戏的花生" title="做游戏的花生" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/482516206/0"/>
+    <outline text="凉子访谈录" title="凉子访谈录" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/496688267/0"/>
+    <outline text="刀法研究所" title="刀法研究所" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1457800453/0"/>
+    <outline text="刘擎教授" title="刘擎教授" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1001749624/0"/>
+    <outline text="刘文利儿童教育" title="刘文利儿童教育" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1535016452/0"/>
+    <outline text="十三邀" title="十三邀" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/43112644/0"/>
+    <outline text="千问大模型" title="千问大模型" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/3546791320488658/0"/>
+    <outline text="卓叔增重" title="卓叔增重" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/22423090/0"/>
+    <outline text="單讀" title="單讀" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/21065776/0"/>
+    <outline text="图灵的猫" title="图灵的猫" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/371846699/0"/>
+    <outline text="地球知识局" title="地球知识局" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/100785033/0"/>
+    <outline text="小约翰可汗" title="小约翰可汗" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/23947287/0"/>
+    <outline text="小透明明TM" title="小透明明TM" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/192090/0"/>
+    <outline text="巫师财经" title="巫师财经" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/472747194/0"/>
+    <outline text="张翔炜的运动康复" title="张翔炜的运动康复" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/221682694/0"/>
+    <outline text="戴建业老师" title="戴建业老师" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/532741557/0"/>
+    <outline text="技术胖" title="技术胖" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/165659472/0"/>
+    <outline text="数字生命卡兹克" title="数字生命卡兹克" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/313468110/0"/>
+    <outline text="无穷小亮的科普日常" title="无穷小亮的科普日常" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/14804670/0"/>
+    <outline text="晚点LatePost" title="晚点LatePost" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/478559884/0"/>
+    <outline text="曾奇峰心理工作室" title="曾奇峰心理工作室" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/642029984/0"/>
+    <outline text="木鱼水心" title="木鱼水心" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/927587/0"/>
+    <outline text="未来事务管理局" title="未来事务管理局" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/27942566/0"/>
+    <outline text="李自然说" title="李自然说" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/39089748/0"/>
+    <outline text="林亦LYi" title="林亦LYi" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/4401694/0"/>
+    <outline text="柴知道" title="柴知道" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/26798384/0"/>
+    <outline text="歸藏的AI工具箱" title="歸藏的AI工具箱" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1741797/0"/>
+    <outline text="汤山老王" title="汤山老王" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1112568165/0"/>
+    <outline text="游戏葡萄君" title="游戏葡萄君" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/536066324/0"/>
+    <outline text="王德峰" title="王德峰" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/514924891/0"/>
+    <outline text="电影最TOP" title="电影最TOP" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/17819768/0"/>
+    <outline text="盗月社食遇记" title="盗月社食遇记" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/99157282/0"/>
+    <outline text="秦无邪OvO" title="秦无邪OvO" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/335835274/0"/>
+    <outline text="稚晖君" title="稚晖君" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/20259914/0"/>
+    <outline text="绵羊料理" title="绵羊料理" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/18202105/0"/>
+    <outline text="罗翔说刑法" title="罗翔说刑法" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/517327498/0"/>
+    <outline text="美投讲美股" title="美投讲美股" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/500159532/0"/>
+    <outline text="美食作家王刚R" title="美食作家王刚R" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/290526283/0"/>
+    <outline text="老蒋巨靠谱" title="老蒋巨靠谱" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/119801456/0"/>
+    <outline text="营养师顾中一" title="营养师顾中一" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/387460933/0"/>
+    <outline text="虚幻引擎官方" title="虚幻引擎官方" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/138827797/0"/>
+    <outline text="设计1983" title="设计1983" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/220173649/0"/>
+    <outline text="设计师深海" title="设计师深海" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/7212583/0"/>
+    <outline text="都靓Amber" title="都靓Amber" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/272344192/0"/>
+    <outline text="酸梅干超人的电话亭" title="酸梅干超人的电话亭" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/393337657/0"/>
+    <outline text="阿Test正经比比" title="阿Test正经比比" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/434376696/0"/>
+    <outline text="陈鲁豫-慢谈" title="陈鲁豫-慢谈" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1479442448/0"/>
+    <outline text="青年建筑" title="青年建筑" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/274725011/0"/>
+    <outline text="食贫道" title="食贫道" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/39627524/0"/>
+    <outline text="香帅的金融江湖" title="香帅的金融江湖" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1024392768/0"/>
+    <outline text="马克的技术工作坊" title="马克的技术工作坊" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1815948385/0"/>
+  </body>
+</opml>
