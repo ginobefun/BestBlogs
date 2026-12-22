@@ -195,15 +195,15 @@ OPML files of the sources currently tracked by BestBlogs — import into any RSS
 
 ### Curated Source Collection (opml/)
 
-The BestBlogs team is systematically curating high-quality RSS sources by type. **551 sources** are published so far (375 WeChat + 57 podcasts + 119 YouTube channels), with more types coming — stay tuned.
+The three files contain **757 feeds**. The WeChat list was updated on December 22, 2026 and includes public feeds with at least one article in the previous 90 days. Open a file and select **Download raw file** to import it into your RSS reader.
 
 **Published so far:**
 
 | File | Type | Count | Notes |
 |---|---|---|---|
-| [opml/bestblogs_wechat2rss_opml_all.opml](./opml/bestblogs_wechat2rss_opml_all.opml) | WeChat Public Accounts | 375 | RSS via [wechat2rss](https://github.com/ttttmr/Wechat2RSS); [companion post](./posts/bestblogs_sources_wechat_part1.md) |
-| [opml/bestblogs_podcast_opml_all.opml](./opml/bestblogs_podcast_opml_all.opml) | Podcasts (Xiaoyuzhou) | 57 | Xiaoyuzhou podcast RSS; [companion post](./posts/bestblogs_sources_part2_podcasts_videos.md) |
-| [opml/bestblogs_youtube_opml_all.opml](./opml/bestblogs_youtube_opml_all.opml) | YouTube | 119 | YouTube channel RSS; [companion post](./posts/bestblogs_sources_part2_podcasts_videos.md) |
+| [opml/bestblogs_wechat2rss_opml_all.opml](./opml/bestblogs_wechat2rss_opml_all.opml) | WeChat Public Accounts | 573 | RSS via [wechat2rss](https://github.com/ttttmr/Wechat2RSS) · [original post](./posts/bestblogs_sources_wechat_part1.md) |
+| [opml/bestblogs_podcast_opml_all.opml](./opml/bestblogs_podcast_opml_all.opml) | Podcasts (Xiaoyuzhou) | 60 | Xiaoyuzhou podcast RSS; [companion post](./posts/bestblogs_sources_part2_podcasts_videos.md) |
+| [opml/bestblogs_youtube_opml_all.opml](./opml/bestblogs_youtube_opml_all.opml) | YouTube | 124 | YouTube channel RSS; [companion post](./posts/bestblogs_sources_part2_podcasts_videos.md) |
 
 Have a quality RSS source to recommend? [Open an Issue](https://github.com/ginobefun/BestBlogs/issues).
 

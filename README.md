@@ -197,15 +197,15 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 ### 精选订阅源整理计划（opml/）
 
-BestBlogs 团队正在系统整理高质量 RSS 订阅源，按来源类型分类收录。目前已发布 **551 个**（公众号 375 + 播客 57 + YouTube 119），更多类型整理中，欢迎持续关注。
+共 **757 个订阅源**。公众号清单更新于 2026 年 12 月 22 日，收录近 90 天内发布过文章的公开订阅源。点击文件名后选择 **Download raw file**，即可下载并导入 RSS 阅读器。
 
 **已发布：**
 
 | 文件 | 类型 | 数量 | 说明 |
 |---|---|---|---|
-| [opml/bestblogs_wechat2rss_opml_all.opml](./opml/bestblogs_wechat2rss_opml_all.opml) | 微信公众号 | 375 | 通过 [wechat2rss](https://github.com/ttttmr/Wechat2RSS) 转换；[整理文章](./posts/bestblogs_sources_wechat_part1.md) |
-| [opml/bestblogs_podcast_opml_all.opml](./opml/bestblogs_podcast_opml_all.opml) | 播客（小宇宙） | 57 | 小宇宙播客 RSS；[整理文章](./posts/bestblogs_sources_part2_podcasts_videos.md) |
-| [opml/bestblogs_youtube_opml_all.opml](./opml/bestblogs_youtube_opml_all.opml) | YouTube | 119 | YouTube 频道 RSS；[整理文章](./posts/bestblogs_sources_part2_podcasts_videos.md) |
+| [opml/bestblogs_wechat2rss_opml_all.opml](./opml/bestblogs_wechat2rss_opml_all.opml) | 微信公众号 | 573 | 通过 [wechat2rss](https://github.com/ttttmr/Wechat2RSS) 转换 · [首期整理文章](./posts/bestblogs_sources_wechat_part1.md) |
+| [opml/bestblogs_podcast_opml_all.opml](./opml/bestblogs_podcast_opml_all.opml) | 播客（小宇宙） | 60 | 小宇宙播客 RSS；[整理文章](./posts/bestblogs_sources_part2_podcasts_videos.md) |
+| [opml/bestblogs_youtube_opml_all.opml](./opml/bestblogs_youtube_opml_all.opml) | YouTube | 124 | YouTube 频道 RSS；[整理文章](./posts/bestblogs_sources_part2_podcasts_videos.md) |
 
 有优质 RSS 源推荐？欢迎提 [Issue](https://github.com/ginobefun/BestBlogs/issues)。
 
