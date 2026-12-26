@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>BestBlogs · Finance &amp; Economics</title>
+  </head>
+  <body>
+    <outline text="网站与独立播客 / Web &amp; independent podcasts" title="网站与独立播客 / Web &amp; independent podcasts">
+      <outline text="A Long Time in Finance" title="A Long Time in Finance" type="rss" xmlUrl="https://alongtimeinfinance.substack.com/feed" />
+      <outline text="A Wealth of Common Sense" title="A Wealth of Common Sense" type="rss" xmlUrl="https://awealthofcommonsense.com/feed/" />
+      <outline text="Abnormal Returns" title="Abnormal Returns" type="rss" xmlUrl="https://abnormalreturns.com/feed/" />
+      <outline text="Afford Anything" title="Afford Anything" type="rss" xmlUrl="https://affordanything.com/feed/" />
+      <outline text="Alea Research" title="Alea Research" type="rss" xmlUrl="https://alearesearch.substack.com/feed" />
+      <outline text="Alezor Research" title="Alezor Research" type="rss" xmlUrl="https://access.alezor-research.com/rss/" />
+      <outline text="Alpha Architect" title="Alpha Architect" type="rss" xmlUrl="https://alphaarchitect.com/feed/" />
+      <outline text="APRA" title="APRA" type="rss" xmlUrl="https://www.apra.gov.au/rss.xml" />
+      <outline text="Apricitas Economics" title="Apricitas Economics" type="rss" xmlUrl="https://www.apricitas.io/feed" />
+      <outline text="Artemis" title="Artemis" type="rss" xmlUrl="https://www.artemis.bm/feed/" />
+      <outline text="arXiv 交易与市场微观结构" title="arXiv 交易与市场微观结构" type="rss" xmlUrl="https://rss.arxiv.org/rss/q-fin.TR" />
+      <outline text="Bank of England" title="Bank of England" type="rss" xmlUrl="https://www.bankofengland.co.uk/rss/news" />
+      <outline text="Bankless News, Research and Analysis" title="Bankless News, Research and Analysis" type="rss" xmlUrl="https://www.bankless.com/rss/feed" />
+      <outline text="Barbara Friedberg" title="Barbara Friedberg" type="rss" xmlUrl="https://barbarafriedbergpersonalfinance.com/feed/" />
+      <outline text="Behind the Balance Sheet" title="Behind the Balance Sheet" type="rss" xmlUrl="https://behindthebalancesheet.substack.com/feed" />
+      <outline text="Belanger Trading Squawk" title="Belanger Trading Squawk" type="rss" xmlUrl="https://belangertrading.substack.com/feed" />
+      <outline text="Beyond Passive Investing" title="Beyond Passive Investing" type="rss" xmlUrl="https://beyondpassive.substack.com/feed" />
+      <outline text="BG2Pod" title="BG2Pod" type="rss" xmlUrl="https://anchor.fm/s/f06c2370/podcast/rss" />
+      <outline text="BIS 金融稳定学院" title="BIS 金融稳定学院" type="rss" xmlUrl="https://www.bis.org/doclist/bis_fsi_publs.rss" />
+      <outline text="Bitcoin Core Announcements" title="Bitcoin Core Announcements" type="rss" xmlUrl="https://bitcoincore.org/en/announcements.xml" />
+      <outline text="Bitcoin Optech" title="Bitcoin Optech" type="rss" xmlUrl="https://bitcoinops.org/feed.xml" />
+      <outline text="Bitfinex Blog" title="Bitfinex Blog" type="rss" xmlUrl="https://blog.bitfinex.com/feed/" />
+      <outline text="Blockware Intelligence Newsletter" title="Blockware Intelligence Newsletter" type="rss" xmlUrl="https://newsletter.blockwareintelligence.com/feed" />
+      <outline text="BMPI" title="BMPI" type="rss" xmlUrl="https://www.bmpi.dev/index.xml" />
+      <outline text="Boomer &amp; Echo" title="Boomer &amp; Echo" type="rss" xmlUrl="https://feeds.feedburner.com/BoomerEcho" />
+      <outline text="Bridgewater Research &amp; Insights" title="Bridgewater Research &amp; Insights" type="rss" xmlUrl="https://www.bridgewater.com/research-and-insights.rss" />
+      <outline text="Business Breakdowns" title="Business Breakdowns" type="rss" xmlUrl="https://feeds.megaphone.fm/breakdowns" />
+      <outline text="Capital Allocators" title="Capital Allocators" type="rss" xmlUrl="https://rss.libsyn.com/shows/94820/destinations/482814.xml" />
+      <outline text="Capital Gains" title="Capital Gains" type="rss" xmlUrl="https://rss.beehiiv.com/feeds/JyXsSUwlAE.xml" />
+      <outline text="Carlos Chavez" title="Carlos Chavez" type="rss" xmlUrl="https://carloschavezp29.substack.com/feed" />
+      <outline text="Chartbook" title="Chartbook" type="rss" xmlUrl="https://adamtooze.substack.com/feed" />
+      <outline text="China Banking News" title="China Banking News" type="rss" xmlUrl="https://www.chinabankingnews.com/feed" />
+      <outline text="ChinaTalk" title="ChinaTalk" type="rss" xmlUrl="https://www.chinatalk.media/feed" />
+      <outline text="Chubb" title="Chubb" type="rss" xmlUrl="https://investors.chubb.com/rss/pressrelease.aspx" />
+      <outline text="Citrini Research" title="Citrini Research" type="rss" xmlUrl="https://www.citriniresearch.com/feed" />
+      <outline text="Clever Dude Personal Finance &amp; Money" title="Clever Dude Personal Finance &amp; Money" type="rss" xmlUrl="https://www.cleverdude.com/feed/" />
+      <outline text="Coinstack" title="Coinstack" type="rss" xmlUrl="https://coinstack.substack.com/feed" />
+      <outline text="Collaborative Fund" title="Collaborative Fund" type="rss" xmlUrl="https://collabfund.com/feed" />
+      <outline text="Current Federal Tax Developments" title="Current Federal Tax Developments" type="rss" xmlUrl="https://www.currentfederaltaxdevelopments.com/blog?format=rss" />
+      <outline text="Dividend Power" title="Dividend Power" type="rss" xmlUrl="https://www.dividendpower.org/feed/" />
+      <outline text="Don't Mess With Taxes" title="Don't Mess With Taxes" type="rss" xmlUrl="https://dontmesswithtaxes.com/feed/" />
+      <outline text="Doomberg" title="Doomberg" type="rss" xmlUrl="https://newsletter.doomberg.com/feed" />
+      <outline text="East8’s Newsletter · 五仁随笔" title="East8’s Newsletter · 五仁随笔" type="rss" xmlUrl="https://east8.substack.com/feed?section=621" />
+      <outline text="Econbrowser" title="Econbrowser" type="rss" xmlUrl="https://econbrowser.com/feed" />
+      <outline text="Econofact" title="Econofact" type="rss" xmlUrl="https://econofact.org/feed" />
+      <outline text="Economic Times" title="Economic Times" type="rss" xmlUrl="https://economictimes.indiatimes.com/rssfeedsdefault.cms" />
+      <outline text="EconTalk" title="EconTalk" type="rss" xmlUrl="https://feeds.simplecast.com/wgl4xEgL" />
+      <outline text="Energy-Storage.news" title="Energy-Storage.news" type="rss" xmlUrl="https://www.energy-storage.news/feed/" />
+      <outline text="enRICHed with Your Rich BFF" title="enRICHed with Your Rich BFF" type="rss" xmlUrl="https://yourrichbff.substack.com/feed" />
+      <outline text="Epic Retirement UK" title="Epic Retirement UK" type="rss" xmlUrl="https://uk.epicretirement.net/feed" />
+      <outline text="Federal Reserve Bank of San Francisco" title="Federal Reserve Bank of San Francisco" type="rss" xmlUrl="https://www.frbsf.org/feed/" />
+      <outline text="Financial Freedom Countdown" title="Financial Freedom Countdown" type="rss" xmlUrl="https://financialfreedomcountdown.com/feed/" />
+      <outline text="Financial Samurai" title="Financial Samurai" type="rss" xmlUrl="https://www.financialsamurai.com/feed/" />
+      <outline text="FINMA" title="FINMA" type="rss" xmlUrl="https://www.finma.ch/en/rss/news/" />
+      <outline text="Fintech Business Weekly" title="Fintech Business Weekly" type="rss" xmlUrl="https://fintechbusinessweekly.substack.com/feed" />
+      <outline text="FRB: Press Release - All Releases" title="FRB: Press Release - All Releases" type="rss" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" />
+      <outline text="FRB: Speeches" title="FRB: Speeches" type="rss" xmlUrl="https://www.federalreserve.gov/feeds/speeches.xml" />
+      <outline text="FRED Blog" title="FRED Blog" type="rss" xmlUrl="https://fredblog.stlouisfed.org/feed/" />
+      <outline text="FT Alphaville" title="FT Alphaville" type="rss" xmlUrl="https://ftav.substack.com/feed" />
+      <outline text="Full Signal by Max Avery" title="Full Signal by Max Avery" type="rss" xmlUrl="https://maxavery.substack.com/feed" />
+      <outline text="General Situations &amp; Co." title="General Situations &amp; Co." type="rss" xmlUrl="https://generalsituations.substack.com/feed" />
+      <outline text="Global News · Money" title="Global News · Money" type="rss" xmlUrl="https://globalnews.ca/category/money/feed/" />
+      <outline text="Grid Status Exports" title="Grid Status Exports" type="rss" xmlUrl="https://blog.gridstatus.io/rss/" />
+      <outline text="Groww Digest" title="Groww Digest" type="rss" xmlUrl="https://digest.groww.in/feed" />
+      <outline text="Head Start by InCred Money" title="Head Start by InCred Money" type="rss" xmlUrl="https://headsstart.substack.com/feed" />
+      <outline text="Hidden Gems Investing" title="Hidden Gems Investing" type="rss" xmlUrl="https://www.hiddengemsinvesting.com/feed" />
+      <outline text="Hump 🐪 Days" title="Hump 🐪 Days" type="rss" xmlUrl="https://humpdays.substack.com/feed" />
+      <outline text="Hussman Funds" title="Hussman Funds" type="rss" xmlUrl="https://www.hussmanfunds.com/feed/" />
+      <outline text="Infrastructure Capital’s Substack" title="Infrastructure Capital’s Substack" type="rss" xmlUrl="https://infrastructurecapital.substack.com/feed" />
+      <outline text="Insights by Beat The Street" title="Insights by Beat The Street" type="rss" xmlUrl="https://insightsbybeatthestreet.substack.com/feed" />
+      <outline text="Interop Markets" title="Interop Markets" type="rss" xmlUrl="https://interopmarkets.substack.com/feed" />
+      <outline text="Invest Like the Best with Patrick O'Shaughnessy" title="Invest Like the Best with Patrick O'Shaughnessy" type="rss" xmlUrl="https://feeds.megaphone.fm/CLS2859450455" />
+      <outline text="Investigative Economics · Macroeconomics" title="Investigative Economics · Macroeconomics" type="rss" xmlUrl="https://www.investigativeeconomics.org/feed?tag=macroeconomics" />
+      <outline text="Investing.com" title="Investing.com" type="rss" xmlUrl="https://www.investing.com/rss/news.rss" />
+      <outline text="J.P. Morgan Making Sense" title="J.P. Morgan Making Sense" type="rss" xmlUrl="https://feed.podbean.com/marketmatters/feed.xml" />
+      <outline text="Joe Kaye Research" title="Joe Kaye Research" type="rss" xmlUrl="https://joekayeresearch.com/feed" />
+      <outline text="Julian Jessop" title="Julian Jessop" type="rss" xmlUrl="https://julianhjessop.substack.com/feed" />
+      <outline text="Kairos Research" title="Kairos Research" type="rss" xmlUrl="https://kairosresearch.substack.com/feed" />
+      <outline text="Kitces · Weekend Reading for Financial Planners" title="Kitces · Weekend Reading for Financial Planners" type="rss" xmlUrl="https://feeds.kitces.com/KitcesNerdsEyeView/tag/Weekend%20Reading" />
+      <outline text="Klement on Investing" title="Klement on Investing" type="rss" xmlUrl="https://klementoninvesting.substack.com/feed" />
+      <outline text="Liberty Street Economics" title="Liberty Street Economics" type="rss" xmlUrl="https://libertystreeteconomics.newyorkfed.org/feed/" />
+      <outline text="Macro Voices" title="Macro Voices" type="rss" xmlUrl="https://feeds.feedburner.com/macrovoices" />
+      <outline text="Macroeconomic Policy Nexus · Ample Reserves" title="Macroeconomic Policy Nexus · Ample Reserves" type="rss" xmlUrl="https://macroeconomicpolicynexus.substack.com/feed?tag=ample-reserves" />
+      <outline text="MacroMicro 財經M平方" title="MacroMicro 財經M平方" type="rss" xmlUrl="https://www.macromicro.me/feed" />
+      <outline text="Making Sense Of Cents" title="Making Sense Of Cents" type="rss" xmlUrl="https://www.makingsenseofcents.com/feed" />
+      <outline text="Marginal REVOLUTION" title="Marginal REVOLUTION" type="rss" xmlUrl="https://marginalrevolution.com/feed" />
+      <outline text="Marketplace" title="Marketplace" type="rss" xmlUrl="https://feeds.publicradio.org/public_feeds/marketplace" />
+      <outline text="Markus' Academy" title="Markus' Academy" type="rss" xmlUrl="https://markusacademy.substack.com/feed" />
+      <outline text="MBI Deep Dives" title="MBI Deep Dives" type="rss" xmlUrl="https://www.mbi-deepdives.com/rss/" />
+      <outline text="Merkor Research" title="Merkor Research" type="rss" xmlUrl="https://merkorresearch.substack.com/feed" />
+      <outline text="MetLife" title="MetLife" type="rss" xmlUrl="https://investor.metlife.com/rss/pressrelease.aspx" />
+      <outline text="Michael 的美股研究" title="Michael 的美股研究" type="rss" xmlUrl="https://michaelmchang.substack.com/feed" />
+      <outline text="Mind Over Markets by Zerodha Varsity" title="Mind Over Markets by Zerodha Varsity" type="rss" xmlUrl="https://zerodhavarsity.substack.com/feed" />
+      <outline text="Mission Economics by Mariana Mazzucato" title="Mission Economics by Mariana Mazzucato" type="rss" xmlUrl="https://marianamazzucato.substack.com/feed" />
+      <outline text="Modern Value Investing" title="Modern Value Investing" type="rss" xmlUrl="https://modernvalueinvesting.substack.com/feed" />
+      <outline text="Monevator" title="Monevator" type="rss" xmlUrl="https://monevator.com/feed/" />
+      <outline text="Money Box (BBC)" title="Money Box (BBC)" type="rss" xmlUrl="https://podcasts.files.bbci.co.uk/b006qjnv.rss" />
+      <outline text="Money Crashers" title="Money Crashers" type="rss" xmlUrl="https://www.moneycrashers.com/feed/" />
+      <outline text="Money Saving Mom®" title="Money Saving Mom®" type="rss" xmlUrl="https://moneysavingmom.com/feed/" />
+      <outline text="Money Tips Money Hacks" title="Money Tips Money Hacks" type="rss" xmlUrl="https://www.moneytipsmoneyhacks.com/feed" />
+      <outline text="Money Under 30" title="Money Under 30" type="rss" xmlUrl="https://www.moneyunder30.com/feed" />
+      <outline text="MoneyMuscle" title="MoneyMuscle" type="rss" xmlUrl="https://www.moneymuscle.in/feed" />
+      <outline text="MoneyNing" title="MoneyNing" type="rss" xmlUrl="https://feeds.feedburner.com/MoneyNing" />
+      <outline text="Morgan Housel Podcast" title="Morgan Housel Podcast" type="rss" xmlUrl="https://anchor.fm/s/104219ecc/podcast/rss" />
+      <outline text="Musings on Markets" title="Musings on Markets" type="rss" xmlUrl="https://aswathdamodaran.blogspot.com/rss.xml" />
+      <outline text="National Institute of Economic and Social Research" title="National Institute of Economic and Social Research" type="rss" xmlUrl="https://niesr.ac.uk/feed" />
+      <outline text="NerdWallet" title="NerdWallet" type="rss" xmlUrl="https://www.nerdwallet.com/blog/feed/" />
+      <outline text="Net Interest" title="Net Interest" type="rss" xmlUrl="https://www.netinterest.co/feed" />
+      <outline text="Noahpinion" title="Noahpinion" type="rss" xmlUrl="https://www.noahpinion.blog/feed" />
+      <outline text="Novel Investor" title="Novel Investor" type="rss" xmlUrl="https://novelinvestor.com/feed" />
+      <outline text="Odd Lots (Bloomberg)" title="Odd Lots (Bloomberg)" type="rss" xmlUrl="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss" />
+      <outline text="Of Dollars And Data" title="Of Dollars And Data" type="rss" xmlUrl="https://ofdollarsanddata.com/feed/" />
+      <outline text="Personal Finance Club" title="Personal Finance Club" type="rss" xmlUrl="https://personalfinanceclub.com/feed/" />
+      <outline text="Phenomenal World" title="Phenomenal World" type="rss" xmlUrl="https://phenomenalworld.org/feed/" />
+      <outline text="Planet Money (NPR)" title="Planet Money (NPR)" type="rss" xmlUrl="https://feeds.npr.org/510289/podcast.xml" />
+      <outline text="Platypus Economics" title="Platypus Economics" type="rss" xmlUrl="https://newsletter.platypuseconomics.com/feed" />
+      <outline text="Prime Time" title="Prime Time" type="rss" xmlUrl="https://www.primetimers.net/feed" />
+      <outline text="Re7 Research" title="Re7 Research" type="rss" xmlUrl="https://re7research.substack.com/feed" />
+      <outline text="Recent VoxEU Content" title="Recent VoxEU Content" type="rss" xmlUrl="https://cepr.org/rss/vox-content" />
+      <outline text="Regulatory Assistance Project" title="Regulatory Assistance Project" type="rss" xmlUrl="https://www.raponline.org/feed/" />
+      <outline text="Reinsurance News" title="Reinsurance News" type="rss" xmlUrl="https://www.reinsurancene.ws/feed/" />
+      <outline text="RenaissanceRe" title="RenaissanceRe" type="rss" xmlUrl="https://investor.renre.com/news-events/press-releases/rss" />
+      <outline text="Resolution Foundation" title="Resolution Foundation" type="rss" xmlUrl="https://www.resolutionfoundation.org/feed/" />
+      <outline text="RIA Blog" title="RIA Blog" type="rss" xmlUrl="https://blog.acadviser.com/rss.xml" />
+      <outline text="Rule Investment Newesletter" title="Rule Investment Newesletter" type="rss" xmlUrl="https://realrickrule.substack.com/feed" />
+      <outline text="SavingAdvice.com Blog" title="SavingAdvice.com Blog" type="rss" xmlUrl="https://www.savingadvice.com/feed/" />
+      <outline text="Seyi's Investing Journal" title="Seyi's Investing Journal" type="rss" xmlUrl="https://investingjournalbyseyi.substack.com/feed" />
+      <outline text="Sherwood News | RSS Feed" title="Sherwood News | RSS Feed" type="rss" xmlUrl="https://sherwood.news/rss.xml" />
+      <outline text="Simon Wren-Lewis" title="Simon Wren-Lewis" type="rss" xmlUrl="https://sjwrenlewis.substack.com/feed" />
+      <outline text="Sitewide RSS Feed" title="Sitewide RSS Feed" type="rss" xmlUrl="https://www.ark-invest.com/feed" />
+      <outline text="So Money with Farnoosh Torabi" title="So Money with Farnoosh Torabi" type="rss" xmlUrl="https://feeds.megaphone.fm/somoney" />
+      <outline text="SSIR Blog" title="SSIR Blog" type="rss" xmlUrl="https://ssir.org/blog/rss" />
+      <outline text="Stephen Leeb, PhD &gt; Turbulent Times Investor News" title="Stephen Leeb, PhD &gt; Turbulent Times Investor News" type="rss" xmlUrl="https://drstephenleebphd.substack.com/feed" />
+      <outline text="Stocktwits News Feed" title="Stocktwits News Feed" type="rss" xmlUrl="https://stocktwits.com/sitemap/rss_feed.xml" />
+      <outline text="Stripe Economics" title="Stripe Economics" type="rss" xmlUrl="https://www.stripeeconomics.com/feed" />
+      <outline text="Tax Foundation" title="Tax Foundation" type="rss" xmlUrl="https://taxfoundation.org/feed/" />
+      <outline text="The 5-Minute Finance" title="The 5-Minute Finance" type="rss" xmlUrl="https://5minutefinance.substack.com/feed" />
+      <outline text="The Bear Cave" title="The Bear Cave" type="rss" xmlUrl="https://thebearcave.substack.com/feed" />
+      <outline text="The Best Interest" title="The Best Interest" type="rss" xmlUrl="https://bestinterest.blog/feed/" />
+      <outline text="The Big Picture" title="The Big Picture" type="rss" xmlUrl="https://ritholtz.com/feed/" />
+      <outline text="The BondEconomics Newsletter" title="The BondEconomics Newsletter" type="rss" xmlUrl="https://bondeconomics.substack.com/feed" />
+      <outline text="The Capitalist" title="The Capitalist" type="rss" xmlUrl="https://www.thecapitalistmag.com/feed" />
+      <outline text="The Central Banks' Watcher" title="The Central Banks' Watcher" type="rss" xmlUrl="https://gianlucabenigno.substack.com/feed" />
+      <outline text="The Clark Howard Podcast" title="The Clark Howard Podcast" type="rss" xmlUrl="https://feeds.megaphone.fm/clarkhoward" />
+      <outline text="The College Investor" title="The College Investor" type="rss" xmlUrl="https://thecollegeinvestor.com/feed/" />
+      <outline text="The Daily Brief by Zerodha" title="The Daily Brief by Zerodha" type="rss" xmlUrl="https://thedailybrief.zerodha.com/feed" />
+      <outline text="The Daily Upside" title="The Daily Upside" type="rss" xmlUrl="https://www.thedailyupside.com/feed/" />
+      <outline text="The Finance Buff" title="The Finance Buff" type="rss" xmlUrl="https://thefinancebuff.com/feed" />
+      <outline text="The Generalist" title="The Generalist" type="rss" xmlUrl="https://www.generalist.com/feed" />
+      <outline text="The Geneva Association" title="The Geneva Association" type="rss" xmlUrl="https://www.genevaassociation.org/rss.xml" />
+      <outline text="The Grumpy Economist" title="The Grumpy Economist" type="rss" xmlUrl="https://www.grumpy-economist.com/feed" />
+      <outline text="The Indicator from Planet Money" title="The Indicator from Planet Money" type="rss" xmlUrl="https://feeds.npr.org/510325/podcast.xml" />
+      <outline text="The Insurance Black Box · Gilts" title="The Insurance Black Box · Gilts" type="rss" xmlUrl="https://gordonmaitken.substack.com/feed?tag=gilts" />
+      <outline text="The Intellectual Investor · Investing" title="The Intellectual Investor · Investing" type="rss" xmlUrl="https://vitaliy.substack.com/feed?section=investing" />
+      <outline text="The Irrelevant Investor" title="The Irrelevant Investor" type="rss" xmlUrl="https://rss.beehiiv.com/feeds/BJES4OT2HF.xml" />
+      <outline text="The Long View (Morningstar)" title="The Long View (Morningstar)" type="rss" xmlUrl="https://feeds.simplecast.com/5SEwkJYi" />
+      <outline text="The Macro Compass" title="The Macro Compass" type="rss" xmlUrl="https://themacrocompass.substack.com/feed" />
+      <outline text="The Macro Insight" title="The Macro Insight" type="rss" xmlUrl="https://macroinsight360.substack.com/feed" />
+      <outline text="The Overshoot" title="The Overshoot" type="rss" xmlUrl="https://theovershoot.co/feed" />
+      <outline text="The Pomp Letter" title="The Pomp Letter" type="rss" xmlUrl="https://pomp.substack.com/feed" />
+      <outline text="The Price of Risk" title="The Price of Risk" type="rss" xmlUrl="https://thepriceofrisk.substack.com/feed" />
+      <outline text="The Ramsey Show" title="The Ramsey Show" type="rss" xmlUrl="https://daveramsey.libsyn.com/rss" />
+      <outline text="The Stacking Benjamins Show" title="The Stacking Benjamins Show" type="rss" xmlUrl="https://rss.art19.com/stacking-benjamins" />
+      <outline text="The Tax Adviser" title="The Tax Adviser" type="rss" xmlUrl="https://www.thetaxadviser.com/feed/" />
+      <outline text="The Transcript" title="The Transcript" type="rss" xmlUrl="https://thetranscript.substack.com/feed" />
+      <outline text="The White Coat Investor – Investing &amp; Personal Finance for Doctors" title="The White Coat Investor – Investing &amp; Personal Finance for Doctors" type="rss" xmlUrl="https://www.whitecoatinvestor.com/feed/" />
+      <outline text="Todd H Baker's Fintech and Banking Blog" title="Todd H Baker's Fintech and Banking Blog" type="rss" xmlUrl="https://toddhbaker.substack.com/feed" />
+      <outline text="TSOH Investment Research (Alex Morris)" title="TSOH Investment Research (Alex Morris)" type="rss" xmlUrl="https://thescienceofhitting.com/feed" />
+      <outline text="UncoverAlpha" title="UncoverAlpha" type="rss" xmlUrl="https://www.uncoveralpha.com/feed" />
+      <outline text="Unusualwhales Newsletter" title="Unusualwhales Newsletter" type="rss" xmlUrl="https://unusualwhales.substack.com/feed" />
+      <outline text="US Top News and Analysis" title="US Top News and Analysis" type="rss" xmlUrl="https://www.cnbc.com/id/100003114/device/rss/rss.html" />
+      <outline text="VeradiVerdict" title="VeradiVerdict" type="rss" xmlUrl="https://www.veradiverdict.com/feed" />
+      <outline text="Visual Capitalist" title="Visual Capitalist" type="rss" xmlUrl="https://www.visualcapitalist.com/feed/" />
+      <outline text="Vitor Constancio’s MacroViews" title="Vitor Constancio’s MacroViews" type="rss" xmlUrl="https://vconstancio.substack.com/feed" />
+      <outline text="Wealth &amp; Worth" title="Wealth &amp; Worth" type="rss" xmlUrl="https://yourfinancegirl.substack.com/feed" />
+      <outline text="Well Kept Wallet" title="Well Kept Wallet" type="rss" xmlUrl="https://wellkeptwallet.com/feed/" />
+      <outline text="Wise Bread" title="Wise Bread" type="rss" xmlUrl="http://feeds.killeraces.com/wisebread" />
+      <outline text="Wolf Street" title="Wolf Street" type="rss" xmlUrl="https://wolfstreet.com/feed/" />
+      <outline text="研究工程笔记" title="研究工程笔记" type="rss" xmlUrl="https://timyefi.github.io/feed.xml" />
+      <outline text="經濟日報：不僅新聞速度 更有脈絡深度" title="經濟日報：不僅新聞速度 更有脈絡深度" type="rss" xmlUrl="https://money.udn.com/rssfeed/news/1001/5591?ch=money" />
+      <outline text="经济观察网" title="经济观察网" type="rss" xmlUrl="https://www.eeo.com.cn/rss.xml" />
+      <outline text="退休研究室" title="退休研究室" type="rss" xmlUrl="https://potawang.substack.com/feed" />
+      <outline text="鉅亨網" title="鉅亨網" type="rss" xmlUrl="https://news.cnyes.com/rss/v1/news/category/headline" />
+      <outline text="📈 TKer by Sam Ro" title="📈 TKer by Sam Ro" type="rss" xmlUrl="https://www.tker.co/feed" />
+    </outline>
+    <outline text="在用公众号 / Active WeChat accounts" title="在用公众号 / Active WeChat accounts">
+      <outline text="A视野" title="A视野" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/38092d7c956100a340daa22391dc35be66a59fba.xml" />
+      <outline text="Barrons巴伦" title="Barrons巴伦" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/707728196d05deab425a8dfa96f0084b6946f8cf.xml" />
+      <outline text="ETF进化论" title="ETF进化论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0f497c4aabdb12a8831aaa266d595e971962bb68.xml" />
+      <outline text="E起来养基" title="E起来养基" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/46bf0311f70e708a123751cda81f1e866868934f.xml" />
+      <outline text="investguru" title="investguru" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4fb41730a2fa1140fef4d0c1e8e8e70780c7a2c8.xml" />
+      <outline text="LLMQuant" title="LLMQuant" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e6b2df973681eedb8c0b380909a7e4167c92f0cb.xml" />
+      <outline text="Michael的美投日记" title="Michael的美投日记" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8a28239ffbe34207770b13b90e8d561f3a0bad0d.xml" />
+      <outline text="New Economist" title="New Economist" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/59fdf1ee87dd4b9e39f417cbcb7379282856c0ca.xml" />
+      <outline text="Spread Trading" title="Spread Trading" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c26a2534ce5ce5cd9e9023612b47546cbbbe8aa6.xml" />
+      <outline text="Wind万得" title="Wind万得" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/db72a8e611d59e9184668bbdf5089fb298cde97d.xml" />
+      <outline text="一天一篇经济学人" title="一天一篇经济学人" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fc75f34053a2d04d099e2e797b88df189f0cd76a.xml" />
+      <outline text="三折人生" title="三折人生" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/70169da59e7e342ec7b63c90351b224b50cf7cb7.xml" />
+      <outline text="上海未来产业基金" title="上海未来产业基金" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6dfa2f018676c14a44aca11a7e51fd18df3442f7.xml" />
+      <outline text="世界银行" title="世界银行" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8914290fa6b113568831e7e8ae52a3c9cbd061e4.xml" />
+      <outline text="东方财富网" title="东方财富网" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/704303062c285fa1417079b9c95c5c143378bbd8.xml" />
+      <outline text="中信建投证券研究" title="中信建投证券研究" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4333cc90548e4754ab32907072938420c5b064ab.xml" />
+      <outline text="中国经营报" title="中国经营报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c8871fbdd11a759b52232e067c7a7d8e4be8f24c.xml" />
+      <outline text="中国金融四十人论坛" title="中国金融四十人论坛" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/effdfffc5993e7260f3766aaafafc5536b685a54.xml" />
+      <outline text="中国银行保险资产管理业协会" title="中国银行保险资产管理业协会" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5b0d9baebed41d4a65f4920b054d54feda3dd6e3.xml" />
+      <outline text="中新经纬" title="中新经纬" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/18ab9603c5594c8d8c91e60b5016d96cd6f21445.xml" />
+      <outline text="中金点睛" title="中金点睛" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5d4eef298108dd63ce77f40257436e0585bab425.xml" />
+      <outline text="丹湖渔翁" title="丹湖渔翁" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f99601a1572687eda1a324c2f79e041eda1b23f0.xml" />
+      <outline text="也谈钱" title="也谈钱" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c89b83a7d10ad638414aed3a3524e2a32566a8fa.xml" />
+      <outline text="佩妮Penny的世界" title="佩妮Penny的世界" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f171d0866123d3659dd64d3d97007f81c4e0dfac.xml" />
+      <outline text="光远看经济" title="光远看经济" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b1ea48835d4a69d455f0b124bae363b9058c1c30.xml" />
+      <outline text="凤凰网财经" title="凤凰网财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/404573560480142fd2322430f3c1efe696cc89af.xml" />
+      <outline text="刘备教授" title="刘备教授" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1491cf7d5d9179503e809e6e9ffb1da27fed027d.xml" />
+      <outline text="刘润" title="刘润" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c1354f67c314d25d6e236a58724043bdc46d6079.xml" />
+      <outline text="券商中国" title="券商中国" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/eb2d4afb6b3f89a5dda9f796a95ca5372bd83621.xml" />
+      <outline text="力的期权工作室" title="力的期权工作室" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ad25f795c0c88fc123b6665a6b1dd5ac79ef0806.xml" />
+      <outline text="功夫财经" title="功夫财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6471fce0de540deb1b8b977824aab1c86487fcfd.xml" />
+      <outline text="区块链头条" title="区块链头条" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f071affb5e43886a3ad54df80568942d645558af.xml" />
+      <outline text="半导体芯闻" title="半导体芯闻" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4fc48280ce744be49ad16f889b3f558c44c83018.xml" />
+      <outline text="半导体行业观察" title="半导体行业观察" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/39f625822b35f7573a7e70d3b27a735a3c0d24a4.xml" />
+      <outline text="华尔街见闻" title="华尔街见闻" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4162e7fc1ecdeca20d88e9ce3fa0d9070af3eaff.xml" />
+      <outline text="华泰证券海外研究" title="华泰证券海外研究" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/27e320f12357a5e0dc9cb78ca2384c2b67812a39.xml" />
+      <outline text="卓哥投研笔记" title="卓哥投研笔记" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fa3350fd979ba5d41538ae08921fac83a3360346.xml" />
+      <outline text="叶檀财经" title="叶檀财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6c0b8961f68734b500af357c85e31bd77b9107e9.xml" />
+      <outline text="吴晓波频道" title="吴晓波频道" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/604fd0bfbb0214958f7fd2718509e4ea038c6afc.xml" />
+      <outline text="咸蛋黄的存钱罐" title="咸蛋黄的存钱罐" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fb836d2e44980bf4ab6f6ea4df54c43b9fd9ced6.xml" />
+      <outline text="唐僧的碎碎念" title="唐僧的碎碎念" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d8aa59df7d446e21bf181a1cbe7f6db8b4b1fd50.xml" />
+      <outline text="圆方你怎么看啊" title="圆方你怎么看啊" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ca2902e8cd94400e80b6415ba4452eacea24f8f4.xml" />
+      <outline text="复利先生" title="复利先生" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0c03bf483fa1e838f221bdb633d0622e937d9949.xml" />
+      <outline text="大力如山" title="大力如山" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e725f176952cae77a5af36a3384eceb4db9b8450.xml" />
+      <outline text="大滑头" title="大滑头" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b8d8874585040ba5a674b54225f1de0365685f56.xml" />
+      <outline text="央视财经" title="央视财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f53a1ab575594fbfdcb65815157c1eccf2de048a.xml" />
+      <outline text="奔波儿r" title="奔波儿r" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c0b783b2ba444ea10816ed5c088a5d8a1be5a06f.xml" />
+      <outline text="妙投APP" title="妙投APP" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/007c8240e83552954dc66a61bd2c2d54b837833a.xml" />
+      <outline text="孟岩" title="孟岩" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/625e18375243cf380f7f1bcec4b0b3d79e5a3dea.xml" />
+      <outline text="小倍养基" title="小倍养基" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/eb1a6d1f35c2250fe2864839f4aea9a81148e501.xml" />
+      <outline text="山行资本" title="山行资本" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/76787a745daab4bbc83fe3155aa74aaa1d54c7a0.xml" />
+      <outline text="峰瑞资本" title="峰瑞资本" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/add0d6261e87b188e868179f1dc5afc0a5d06c3f.xml" />
+      <outline text="常春藤资本" title="常春藤资本" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6b099aeb43acd74c8d9e1ad0deaa572f39979116.xml" />
+      <outline text="张湧说财经" title="张湧说财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ca54330be89d40f35f8ec253a253d32fdb9d5549.xml" />
+      <outline text="心木微笔" title="心木微笔" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c4be152d8568cb0de06dbf97f164579b80fe614f.xml" />
+      <outline text="思想钢印" title="思想钢印" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9c25c03fc6a13471a096f0737d1cdfe62a7e95bc.xml" />
+      <outline text="投资实习所" title="投资实习所" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1324caa248157b73a64412393f5612931368dd52.xml" />
+      <outline text="投资界" title="投资界" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/94251955e48961a24956ccb721652d02c75a75d0.xml" />
+      <outline text="方伟看十年" title="方伟看十年" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/eaf95898f79359a2e689481c249e4009cde21bd6.xml" />
+      <outline text="李大霄" title="李大霄" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9f3353c071f19713b964e585f97b04130a50cf2a.xml" />
+      <outline text="格兰投研" title="格兰投研" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fdb968fa04c741aee954dc36c25d3dee8063ecee.xml" />
+      <outline text="格隆汇APP" title="格隆汇APP" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/379ce45e27b2c096121d11c0eccdda4cc15511de.xml" />
+      <outline text="棱镜" title="棱镜" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ebf208faff5c5ad865ab5e5a30548633f3b51da7.xml" />
+      <outline text="樱桃大房子" title="樱桃大房子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/28f5e14d39ec0b4e33a3c6ca9818ee2e5f3bf16a.xml" />
+      <outline text="每日经济新闻" title="每日经济新闻" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2a223faf5b8fdf7b95e2ad2f7ab8bfb8e21e5075.xml" />
+      <outline text="毛有话说" title="毛有话说" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4d8e24304b901d974a773c00c12bc87f1c7eaf4d.xml" />
+      <outline text="泽平宏观" title="泽平宏观" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4457d527901114d399a081ba4cf74688617a0ff4.xml" />
+      <outline text="海豚研究" title="海豚研究" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/60b1f9007c87ab75cd83314bf5cfede30addd40a.xml" />
+      <outline text="点拾投资" title="点拾投资" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e460ce1e8b48d9c4baa4fb762e93e4409c7a14fd.xml" />
+      <outline text="猫笔刀" title="猫笔刀" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/21762bfa023b817580db467d80c446ec0dd752fe.xml" />
+      <outline text="界面新闻" title="界面新闻" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8fb942f54d4395888e787210c710e58631d2dacc.xml" />
+      <outline text="真格基金" title="真格基金" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/47798a14d51da72e68fae4f7a259f096750cf03e.xml" />
+      <outline text="社哥讲基" title="社哥讲基" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c294eb56a336bef65fd7193ec89825f717a5b274.xml" />
+      <outline text="第一财经" title="第一财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e2cc4ff2ae914ebfd4150420ece80dd93be7a6d9.xml" />
+      <outline text="第四维的梦想" title="第四维的梦想" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b9376612a0466a1a2c5149e05da39730ddf61224.xml" />
+      <outline text="红杉汇" title="红杉汇" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fb9c7a3ba3666dc1b0956b0dac916cd5c56ecf9f.xml" />
+      <outline text="经济观察报" title="经济观察报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d930069e140c08f249e636f46a2c1f03182b3d0f.xml" />
+      <outline text="经纬创投" title="经纬创投" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/05efb1c4cf91e5a37443cc323150ea38a838e9fd.xml" />
+      <outline text="美投investing" title="美投investing" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4acbe6023ccc17458dbdc6e5e17e25e1308d0a4f.xml" />
+      <outline text="美股大数据StockWe" title="美股大数据StockWe" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/7d72cbc1f50f9ca576460788dfce2a058fe3e328.xml" />
+      <outline text="美股大牛眼" title="美股大牛眼" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3c8493ee4d3166e6f2bfdd1843cc8ccb07a53644.xml" />
+      <outline text="美股投资客" title="美股投资客" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1b0ae6a815d85332dd1cbf043064508b5e906175.xml" />
+      <outline text="美股投资网" title="美股投资网" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6de052588a396e3836b3a4f368c677f7714099a4.xml" />
+      <outline text="美股滚雪球" title="美股滚雪球" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/cde5c1b6d1b4614a5897accd0cd922ad71a4abd0.xml" />
+      <outline text="老张投研" title="老张投研" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/90d66a1550113ac5ee878490529a3bf9f3da8c74.xml" />
+      <outline text="老钱日日谈" title="老钱日日谈" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6e8528014a81863ccd43207355399c224314e405.xml" />
+      <outline text="聪明投资者" title="聪明投资者" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d141c2a7c08d56f573b32c7e2f09b6ee779dc51d.xml" />
+      <outline text="腾讯财经" title="腾讯财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2bbef5993740fcd6ed968d19203962f24db7b442.xml" />
+      <outline text="芒格书院" title="芒格书院" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f2b88534192b444cceb4393d382ebb8e0aead31c.xml" />
+      <outline text="英为财情Investing" title="英为财情Investing" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/206a36e9c568dbf30acbc342886ba74358ab342e.xml" />
+      <outline text="证券时报" title="证券时报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/34f94a9519d93c7b0b08a0fe81bee43d37ba962a.xml" />
+      <outline text="贝叶斯之剑" title="贝叶斯之剑" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/36221d410b5c291beae0c1ba1bb23b4895957fca.xml" />
+      <outline text="财富FORTUNE" title="财富FORTUNE" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c1785b2ac8f74424c44194a75135d4f113f68e07.xml" />
+      <outline text="财新" title="财新" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/871af46d93b7b7370c4ab65330e5d9599f7f540c.xml" />
+      <outline text="财经早餐" title="财经早餐" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fa79da40977d8741fa9ec8a24989718f0707cfcf.xml" />
+      <outline text="财经杂志" title="财经杂志" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/746c29d98c0bec3969f2613b04c4755fd4786f53.xml" />
+      <outline text="财联社" title="财联社" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8e9c7dfaf07013f4da379dd0f87c3a298f2ed501.xml" />
+      <outline text="越女事务所" title="越女事务所" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/dad50cc1dae43c1154ef7e7c3aa05aeb4d1c99aa.xml" />
+      <outline text="逻辑与现实经济" title="逻辑与现实经济" type="rss" xmlUrl="https://wechat2rss.xlab.app/feed/07cd3971227a35b5c35cd94d1961790dad9a87c7.xml" />
+      <outline text="郑立涛" title="郑立涛" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/14fb6a008b286103e05bc153c9dc37d7f5d42c36.xml" />
+      <outline text="钛媒体" title="钛媒体" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3d5672d87be7aba570671c8cb2fdbda36a5dfd9e.xml" />
+      <outline text="银行螺丝钉" title="银行螺丝钉" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/06bb878110fe389ca828db3bacaec38630c7ddc7.xml" />
+      <outline text="阿尔法工场研究院" title="阿尔法工场研究院" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/abadb90a0ca497003389b81cf1d99845c7f57f57.xml" />
+      <outline text="集思录" title="集思录" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/bfc272e0503b84b5f0283ff9042ba105990655ed.xml" />
+      <outline text="雪球" title="雪球" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9d5320cc173fb50df6aadf7e7756d30e5fefa1c3.xml" />
+      <outline text="雷递" title="雷递" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/04bf7d000671f32be98622058c43a00f61a353ac.xml" />
+      <outline text="韭圈儿" title="韭圈儿" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6c02c76139e1ca604f323465ee5ec7cc7323a619.xml" />
+      <outline text="饭统戴老板" title="饭统戴老板" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5f4c620560bd63023df9fb7d330aeee524e41676.xml" />
+      <outline text="香帅的金融江湖" title="香帅的金融江湖" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/14cb1167539ceb3e3b235e1fb01e478056244e23.xml" />
+      <outline text="高工人形机器人" title="高工人形机器人" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a4edf800faa798345e192b1634d93313ad0271f6.xml" />
+      <outline text="高瓴创投" title="高瓴创投" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c678fe78920139132d57163ee5612dc880566ce4.xml" />
+      <outline text="高瓴时间" title="高瓴时间" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/48cf51f4ce98b1a44be820caf6bec3f7e40fae0c.xml" />
+      <outline text="麒元纵论" title="麒元纵论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/65ee79ec0c91866981dc0b70a248ba5fbe302370.xml" />
+    </outline>
+    <outline text="X / Twitter" title="X / Twitter">
+      <outline text="Aon(@Aon_plc)" title="Aon(@Aon_plc)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f5bb51b6a4d24fc29f01285d3f1d6c20" />
+      <outline text="EIA(@EIAgov)" title="EIA(@EIAgov)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b3684de2f22145f99b1f0ca06a2aa94a" />
+      <outline text="Fitch Ratings(@FitchRatings)" title="Fitch Ratings(@FitchRatings)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8a5de32d68c645a08ac5ef6dde4cb8e5" />
+      <outline text="Javier Blas(@JavierBlas)" title="Javier Blas(@JavierBlas)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0d706e3b11b34f92a6b8d8048a9f7a3c" />
+      <outline text="John Kemp(@JKempEnergy)" title="John Kemp(@JKempEnergy)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/eacd878f335247bba38ac6f974453d14" />
+      <outline text="Kylie Kim | 蓝鸟会🕊️(@0xkyliekim)" title="Kylie Kim | 蓝鸟会🕊️(@0xkyliekim)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/291f869cc8624e588fc5c34b0eda1720" />
+      <outline text="Lady Syndicate(@LadySyndicate1)" title="Lady Syndicate(@LadySyndicate1)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/782f6cfa1a8a4cb78f16e47c964d33fa" />
+      <outline text="Lydia(@freedom6863)" title="Lydia(@freedom6863)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1570b9319fd44b97a1f59634a2595e37" />
+      <outline text="Market Decoded(@ReZigong)" title="Market Decoded(@ReZigong)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6890856a5cb44a31a121287c8c17d28d" />
+      <outline text="Meb Faber(@MebFaber)" title="Meb Faber(@MebFaber)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7ac3b882d0fb4069a2b1a817aaf6e174" />
+      <outline text="Mr. Ping(@MrPingChecks)" title="Mr. Ping(@MrPingChecks)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c00c6ef40b5a4eb3a34bc24bb76ccd7c" />
+      <outline text="Nassim Nicholas Taleb(@nntaleb)" title="Nassim Nicholas Taleb(@nntaleb)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2a40941af99441f29b104085dc8c2360" />
+      <outline text="Ray Dalio(@RayDalio)" title="Ray Dalio(@RayDalio)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4838204097ed422eac24ad48e68dc3ff" />
+    </outline>
+    <outline text="YouTube" title="YouTube">
+      <outline text="20VC with Harry Stebbings" title="20VC with Harry Stebbings" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCf0PBRjhf0rF8fWBIxTuoWA" />
+      <outline text="IBHS" title="IBHS" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbpE9lffxgy_0H0fMU8fKwA" />
+      <outline text="Invest Like The Best" title="Invest Like The Best" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCpQBb0fToph3jrDulwz1iUQ" />
+      <outline text="Patrick Boyle" title="Patrick Boyle" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCASM0cgfkJxQ1ICmRilfHLw" />
+      <outline text="Prof G Markets" title="Prof G Markets" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCp4CBeq4nzeg9smAvdjPrig" />
+      <outline text="小Lin说" title="小Lin说" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCilwQlk62k1z7aUEZPOB6yw" />
+    </outline>
+    <outline text="B 站 / Bilibili" title="B 站 / Bilibili">
+      <outline text="David邓博士金融学长" title="David邓博士金融学长" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/3546824916863652/0" />
+      <outline text="中国基金报" title="中国基金报" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/2019119547/0" />
+      <outline text="凤凰网财经" title="凤凰网财经" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/511158615/0" />
+      <outline text="巫师财经" title="巫师财经" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/472747194/0" />
+      <outline text="林姐财经-财经林妹妹" title="林姐财经-财经林妹妹" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/2058242755/0" />
+      <outline text="汤山老王" title="汤山老王" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1112568165/0" />
+      <outline text="美投讲美股" title="美投讲美股" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/500159532/0" />
+      <outline text="财经杂志" title="财经杂志" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/438117314/0" />
+    </outline>
+    <outline text="小宇宙 / Xiaoyuzhou" title="小宇宙 / Xiaoyuzhou">
+      <outline text="厚雪长波" title="厚雪长波" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/646d6bfa53a5e5ea14e69c7c" />
+      <outline text="听懂涨声" title="听懂涨声" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6543750424e7ad2107e8b0b5" />
+      <outline text="大方谈钱" title="大方谈钱" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/66ed1e69dbf9bb012f843e39" />
+      <outline text="巴黎能源人" title="巴黎能源人" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64e11ce678dbd2e1bf35b502" />
+      <outline text="常青藤漫步" title="常青藤漫步" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/629c69c27aac8e587fc0369c" />
+      <outline text="投资ABC" title="投资ABC" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64b0bfde585daadfc82f3b12" />
+      <outline text="搞钱女孩" title="搞钱女孩" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/63d945ece725b5378a158d29" />
+      <outline text="知行小酒馆" title="知行小酒馆" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6013f9f58e2f7ee375cf4216" />
+      <outline text="第一财经" title="第一财经" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64c75555e8176c3ff81de98c" />
+      <outline text="虫虫说电力改革" title="虫虫说电力改革" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61cb01e6f2bb50cf01cf2af5" />
+      <outline text="起朱楼宴宾客" title="起朱楼宴宾客" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61dd99a47b29652ff572257b" />
+      <outline text="面基" title="面基" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6388760f22567e8ea6ad070f" />
+      <outline text="风险密码 · Eric的金融x保险深度对话" title="风险密码 · Eric的金融x保险深度对话" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/69e0f0abb8ecddaf611f621a" />
+    </outline>
+  </body>
+</opml>

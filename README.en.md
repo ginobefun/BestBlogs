@@ -3,9 +3,9 @@
 > **Discover content truly worth your time.**  
 > BestBlogs is an AI-powered personal reading assistant.
 
-BestBlogs focuses on collecting, curating, and helping you read high-quality articles, podcasts, and videos—while opening developer capabilities through RSS, OpenAPI, CLI, and Skills. [Dujian](https://dujian.net/about) is an interest-based reading platform from BestBlogs where you can follow topics through regularly updated columns in Chinese. Read past issues of the public daily and weekly columns before subscribing, or use Pro to create a private column and preview a sample issue. Sign in separately on each site with the same account to share Pro benefits.
+BestBlogs helps you find articles, podcasts and videos in English and Chinese across RSS feeds, newsletters, X and YouTube. Follow sources, personalize your daily brief or bring content into your own tools with [RSS collections](./opml/README.en.md), OpenAPI, the CLI and Skills.
 
-BestBlogs supports RSS, newsletters, Twitter, YouTube and podcasts, with content in English and Chinese.
+Want to follow a topic over time? **[Dujian (读见网 · dujian.net)](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-intro)** is a Chinese-language reading platform from BestBlogs. Read public columns for free or use Pro to create a private column around your interests.
 
 <p align="center">
   <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 Try BestBlogs →</b></a> &nbsp;·&nbsp;
@@ -15,7 +15,7 @@ BestBlogs supports RSS, newsletters, Twitter, YouTube and podcasts, with content
   <a href="./README.md"><b>中文</b></a>
 </p>
 
-![Homepage](./images/homepage.png)
+![BestBlogs homepage](./images/homepage.png)
 
 ---
 
@@ -72,42 +72,25 @@ Both are powered by the same shared quality pool (AI pre-screening + editorial c
 | **Immersive Translation** | Bidirectional Chinese ↔ English, across articles / tweets / podcasts / videos |
 | **Explainable Profile** | Interests driven by explicit behavior (follows, reading, domain-level custom counts) — no manual weight tuning |
 
-### Screenshots
-
-**Public Curation Layer**
-
-![BestBlogs Daily](./images/public_daily_brief.png)
-
-![Explore](./images/explore_contents.png)
-
-![Topic Pages](./images/topics.png)
-
-**My Space (Pro)**
-
-![My Brief](./images/my_daily_brief.png)
-
-![My Follows](./images/my_following.png)
-
 ---
 
-## 3. Dujian (`dujian.net`): Interest-Based Reading Platform by BestBlogs
+## 3. Follow a topic with Dujian (读见网 · dujian.net)
 
-> **Read what you care about. Discover a wider world.** *(读你关心的，见识新的世界。)*  
-> Dujian is an **interest-based reading platform** from BestBlogs. It uses AI to curate articles, podcasts, and videos by topic into columns in Chinese.
+> Read what you care about. Discover a wider world.
 
-Launched in October 2026, **[Dujian (dujian.net)](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-section)** (WeChat service account: 「读见网」) complements BestBlogs with clear responsibilities:
+A column on [Dujian](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-section) follows a question across multiple issues. For example, open the AI coding example on the homepage and describe what you want to read.
 
-| Product | Positioning & Focus | Core Experience |
-|---|---|---|
-| **BestBlogs** ([bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-bb)) | **AI-powered personal reading assistant** — focused on collecting, curating, and helping you read high-quality content, plus open developer capabilities | Public curation, My Space, AI Reading Copilot & immersive translation, RSS / OpenAPI / CLI / Skills |
-| **Dujian** ([dujian.net](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-dujian)) | **Interest-based reading platform** (Chinese) — turn topics you care about into regularly updated columns and connect with fellow readers | Public columns (daily / weekly / monthly), private columns (Dujian Pro), host studio & subscription inbox |
+> Show me how engineers use AI to write code, review changes and add tests in real projects. Prioritize code samples and accounts of what went wrong. Include fewer product announcements.
 
-### What You Can Do on Dujian
+Dujian prepares a sample issue. You can adjust the focus and preferred sources before turning on regular updates.
 
-- **Subscribe to public columns (Free)**: Dujian gathers and organizes candidates while column hosts review every issue. Browse past issues freely—including *BestBlogs Daily (《BestBlogs AI 早报》)* and *BestBlogs Weekly (《BestBlogs 精选周刊》)*—and subscribe when you like what you read. → [Browse Public Columns](https://dujian.net/columns?utm_source=github&utm_medium=readme&utm_campaign=dujian-columns)
-- **Create private columns (Dujian Pro)**: Describe the topic you want to follow, optionally add favorite sources, preview a sample issue, and enable automatic updates tuned by your reading and feedback. → [About Dujian](https://dujian.net/about?utm_source=github&utm_medium=readme&utm_campaign=dujian-about)
-- **Host a column**: Curate a column around any mainstream or niche interest—Dujian prepares draft issues on schedule while you review, order, and publish to like-minded readers. → [Read our Year-3 Reader Letter (ZH)](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=reader-letter)
-- **Shared account & Pro**: Sign in to Dujian directly with your BestBlogs account—no separate registration needed. Active Pro benefits work across both sites (each site maintains its own login session).
+[![Dujian homepage showing a private column example and free public columns](./images/dujian-home.png)](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-homepage)
+
+- **Read public columns for free.** [Browse past issues](https://dujian.net/columns?utm_source=github&utm_medium=readme&utm_campaign=dujian-columns) of BestBlogs Daily, BestBlogs Weekly and other columns in Chinese before subscribing.
+- **Create a private column.** With [Dujian Pro](https://dujian.net/membership?utm_source=github&utm_medium=readme&utm_campaign=dujian-pro), choose a topic, suggest sources and set a reading schedule.
+- **Host a public column.** Apply to make your private column public. Once approved, you confirm publication. AI helps prepare drafts, and you choose, order and publish the selections in each issue. [Read the story behind Dujian (Chinese)](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=reader-letter)
+
+Use the same BestBlogs account and Pro benefits on both sites. Sign in separately on each site. On WeChat, search for the service account 读见网.
 
 ---
 
@@ -161,8 +144,6 @@ npx @bestblogs/skills           # Install all Skills in one step
 
 Every Friday, **BestBlogs Weekly** delivers a hand-curated collection of the week's best content — AI pre-screened and editorially refined, available as text, email, annotated read, and podcast → [Browse past issues](https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=newsletter-section)
 
-![BestBlogs Weekly](./images/newsletters.png)
-
 ---
 
 ## 7. RSS Feeds
@@ -183,15 +164,20 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 ### RSS downloads
 
-Open an OPML file below, select **Download raw file**, and import it into your RSS reader. The lists reflect the December 22, 2026 snapshots. Import one list at a time or use your reader’s duplicate detection because the lists overlap.
+Updated December 26, 2026. Import the [36-feed starter pack](./opml/bestblogs_starter.opml), get the [full collection of 3,257 feeds](./opml/bestblogs_public_rss.opml), or [browse all OPML files by topic, platform, format and language](./opml/README.en.md).
 
-| File | Feeds | Scope |
-|---|---:|---|
-| [All WeChat public accounts](./opml/bestblogs_wechat2rss_opml_all.opml) | 660 | Full Wechat2RSS catalog |
-| [BestBlogs public RSS sources](./opml/bestblogs_public_rss.opml) | 2305 | Exportable enabled BestBlogs feeds grouped into articles, podcasts, videos, and X / Twitter |
-| [Xiaoyuzhou podcasts](./opml/bestblogs_podcast_opml_all.opml) | 80 | Xiaoyuzhou feeds listed on BestBlogs |
-| [YouTube channels](./opml/bestblogs_youtube_opml_all.opml) | 173 | YouTube feeds listed on BestBlogs |
-| [Bilibili channels](./opml/bestblogs_bilibili_opml_all.opml) | 60 | Bilibili video feeds that returned RSS during verification |
+Open a file and choose **Download raw file**. Import the downloaded OPML in your reader. The full collection already includes the platform feeds below.
+
+| Collection | Feeds |
+|---|---:|
+| [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 |
+| [Active WeChat accounts](./opml/platforms/wechat.opml) | 671 |
+| [X / Twitter](./opml/platforms/x.opml) | 530 |
+| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 |
+| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
+| [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 |
+
+The [original Wechat2RSS snapshot](./opml/bestblogs_wechat2rss_opml_all.opml) contains 660 accounts as of December 22, 2026. It overlaps with the active WeChat collection.
 
 ### Earlier curated OPML files
 

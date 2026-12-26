@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>BestBlogs · Artificial Intelligence</title>
+  </head>
+  <body>
+    <outline text="网站与独立播客 / Web &amp; independent podcasts" title="网站与独立播客 / Web &amp; independent podcasts">
+      <outline text="80,000 Hours" title="80,000 Hours" type="rss" xmlUrl="https://80000hours.org/feed/" />
+      <outline text="AddyOsmani.com" title="AddyOsmani.com" type="rss" xmlUrl="https://addyosmani.com/feed.xml" />
+      <outline text="Agentic AI" title="Agentic AI" type="rss" xmlUrl="https://kenhuangus.substack.com/feed" />
+      <outline text="Agentic AI Weekly" title="Agentic AI Weekly" type="rss" xmlUrl="https://berkeleyrdi.substack.com/feed" />
+      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" />
+      <outline text="AI &amp; Tech Insights" title="AI &amp; Tech Insights" type="rss" xmlUrl="https://aitechin.substack.com/feed" />
+      <outline text="AI Agents Simplified" title="AI Agents Simplified" type="rss" xmlUrl="https://aiagentssimplified.substack.com/feed" />
+      <outline text="AI Alignment Forum" title="AI Alignment Forum" type="rss" xmlUrl="https://www.alignmentforum.org/feed.xml" />
+      <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://aisnakeoil.substack.com/feed" />
+      <outline text="AI by Aakash" title="AI by Aakash" type="rss" xmlUrl="https://www.aibyaakash.com/feed" />
+      <outline text="AI Engineering Insider" title="AI Engineering Insider" type="rss" xmlUrl="https://aiengineeringinsider.substack.com/feed" />
+      <outline text="AI Futures Project" title="AI Futures Project" type="rss" xmlUrl="https://blog.aifutures.org/feed" />
+      <outline text="AI Monk" title="AI Monk" type="rss" xmlUrl="https://ainutpam.substack.com/feed" />
+      <outline text="AI Musings by Mu" title="AI Musings by Mu" type="rss" xmlUrl="https://kelvinmu.substack.com/feed" />
+      <outline text="AI Newsletter" title="AI Newsletter" type="rss" xmlUrl="https://nlp.elvissaravia.com/feed" />
+      <outline text="AI Now Institute" title="AI Now Institute" type="rss" xmlUrl="https://ainowinstitute.org/feed" />
+      <outline text="AI Safety Newsletter" title="AI Safety Newsletter" type="rss" xmlUrl="https://newsletter.safe.ai/feed" />
+      <outline text="AI StopWatch" title="AI StopWatch" type="rss" xmlUrl="https://aistop.watch/feed" />
+      <outline text="AI Valley" title="AI Valley" type="rss" xmlUrl="https://api.bestblogs.dev/feed/theaivalley" />
+      <outline text="AI with Aish" title="AI with Aish" type="rss" xmlUrl="https://aishwaryasrinivasan.substack.com/feed" />
+      <outline text="AI+ Community" title="AI+ Community" type="rss" xmlUrl="https://aiplusfounderscommunity.substack.com/feed" />
+      <outline text="Ai, the Humanities, and the Future of Work" title="Ai, the Humanities, and the Future of Work" type="rss" xmlUrl="https://shaeomonijo.substack.com/feed" />
+      <outline text="Ai2 Blog" title="Ai2 Blog" type="rss" xmlUrl="https://allenai.org/rss.xml" />
+      <outline text="AICrunchX" title="AICrunchX" type="rss" xmlUrl="https://aicrunchx.com/cn/feed" />
+      <outline text="AIGAMEHOT — 精选" title="AIGAMEHOT — 精选" type="rss" xmlUrl="https://aigamehot.com/feed.xml" />
+      <outline text="AIHOT — 精选" title="AIHOT — 精选" type="rss" xmlUrl="https://aihot.virxact.com/feed.xml" />
+      <outline text="AIHOT 周报" title="AIHOT 周报" type="rss" xmlUrl="https://aihot.news/feed/weekly.xml" />
+      <outline text="AirOps Blog" title="AirOps Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/airops-blog" />
+      <outline text="AIs Without Minds" title="AIs Without Minds" type="rss" xmlUrl="https://ellennoraburns.substack.com/feed" />
+      <outline text="AITOP · 精选" title="AITOP · 精选" type="rss" xmlUrl="https://airebao.com/feed.xml" />
+      <outline text="AI探索站 - 即刻圈子" title="AI探索站 - 即刻圈子" type="rss" xmlUrl="https://rsshub.bestblogs.dev/jike/topic/63579abb6724cc583b9bba9a" />
+      <outline text="AI时代的人文思考·徐贲" title="AI时代的人文思考·徐贲" type="rss" xmlUrl="https://benxu2.substack.com/feed" />
+      <outline text="AI星球" title="AI星球" type="rss" xmlUrl="https://www.aixq.cc/feed/" />
+      <outline text="AI觀察日記 AI未來週報" title="AI觀察日記 AI未來週報" type="rss" xmlUrl="https://futureaitw.substack.com/feed" />
+      <outline text="Almost Timely Newsletter" title="Almost Timely Newsletter" type="rss" xmlUrl="https://almosttimely.substack.com/feed" />
+      <outline text="Amazon Science homepage" title="Amazon Science homepage" type="rss" xmlUrl="https://www.amazon.science/index.rss" />
+      <outline text="Anthropic Engineering" title="Anthropic Engineering" type="rss" xmlUrl="https://api.bestblogs.dev/feed/anthropic-engineering" />
+      <outline text="Anthropic News" title="Anthropic News" type="rss" xmlUrl="https://rsshub.bestblogs.dev/anthropic/news" />
+      <outline text="Anthropic Research" title="Anthropic Research" type="rss" xmlUrl="https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/anthropic-research.xml" />
+      <outline text="Apple Machine Learning Research" title="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" />
+      <outline text="arXiv · GEO 论文" title="arXiv · GEO 论文" type="rss" xmlUrl="https://export.arxiv.org/api/query?search_query=ti:generative+AND+ti:engine+AND+ti:optimization+AND+cat:cs.IR&amp;sortBy=submittedDate&amp;sortOrder=descending&amp;max_results=12" />
+      <outline text="Asterisk" title="Asterisk" type="rss" xmlUrl="https://asteriskmag.com/feed" />
+      <outline text="Audrey Tang" title="Audrey Tang" type="rss" xmlUrl="https://au.civic.ai/feed" />
+      <outline text="AWS Artificial Intelligence" title="AWS Artificial Intelligence" type="rss" xmlUrl="https://aws.amazon.com/blogs/amazon-ai/feed/" />
+      <outline text="Bay Area Times" title="Bay Area Times" type="rss" xmlUrl="https://rss.beehiiv.com/feeds/0WDaJWk5G1.xml" />
+      <outline text="behindrobotics.com" title="behindrobotics.com" type="rss" xmlUrl="https://hive.behindrobotics.com/rss/" />
+      <outline text="Ben's Bites" title="Ben's Bites" type="rss" xmlUrl="https://www.bensbites.com/feed" />
+      <outline text="Blender Developers" title="Blender Developers" type="rss" xmlUrl="https://code.blender.org/feed/" />
+      <outline text="Build with AI" title="Build with AI" type="rss" xmlUrl="https://buildwithai.to/feed" />
+      <outline text="Center for Technology &amp; Statecraft" title="Center for Technology &amp; Statecraft" type="rss" xmlUrl="https://techstatecraft.substack.com/feed" />
+      <outline text="chaofa用代码打点酱油" title="chaofa用代码打点酱油" type="rss" xmlUrl="https://yuanchaofa.com/rss.xml" />
+      <outline text="ChatGPT for Pros" title="ChatGPT for Pros" type="rss" xmlUrl="https://chatgptpro.substack.com/feed" />
+      <outline text="Claude articles" title="Claude articles" type="rss" xmlUrl="https://claude.com/resources/articles/rss.xml" />
+      <outline text="Claude changelog" title="Claude changelog" type="rss" xmlUrl="https://claude.com/changelog/rss.xml" />
+      <outline text="Comet" title="Comet" type="rss" xmlUrl="https://www.comet.com/site/feed/" />
+      <outline text="Comfy 官方博客" title="Comfy 官方博客" type="rss" xmlUrl="https://blog.comfy.org/feed" />
+      <outline text="ComfyUI Frontend Releases" title="ComfyUI Frontend Releases" type="rss" xmlUrl="https://github.com/Comfy-Org/ComfyUI_frontend/releases.atom" />
+      <outline text="ComfyUI Releases" title="ComfyUI Releases" type="rss" xmlUrl="https://github.com/Comfy-Org/ComfyUI/releases.atom" />
+      <outline text="computer-vision - Stack Overflow" title="computer-vision - Stack Overflow" type="rss" xmlUrl="https://stackoverflow.com/feeds/tag?tagnames=computer-vision&amp;sort=newest" />
+      <outline text="Computing Life" title="Computing Life" type="rss" xmlUrl="https://yage.ai/feeds/rss.xml" />
+      <outline text="Consensus Drift" title="Consensus Drift" type="rss" xmlUrl="https://consensusdrift.substack.com/feed" />
+      <outline text="Core Matter - The Business of Robotics &amp; Physical AI" title="Core Matter - The Business of Robotics &amp; Physical AI" type="rss" xmlUrl="https://read.corematter.com/feed" />
+      <outline text="cs.AI updates on arXiv.org" title="cs.AI updates on arXiv.org" type="rss" xmlUrl="https://rss.arxiv.org/atom/cs.AI" />
+      <outline text="Cursor Blog" title="Cursor Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/cursor-blog" />
+      <outline text="Cybernetic Forests" title="Cybernetic Forests" type="rss" xmlUrl="https://mail.cyberneticforests.com/rss/" />
+      <outline text="Daily Dose of Data Science" title="Daily Dose of Data Science" type="rss" xmlUrl="https://blog.dailydoseofds.com/feed" />
+      <outline text="Dataskater: Mastering AI, Automation &amp; Generative Technologies" title="Dataskater: Mastering AI, Automation &amp; Generative Technologies" type="rss" xmlUrl="https://www.dataskater.com/rss/" />
+      <outline text="Deep (Learning) Focus" title="Deep (Learning) Focus" type="rss" xmlUrl="https://cameronrwolfe.substack.com/feed" />
+      <outline text="deep-learning - Stack Overflow" title="deep-learning - Stack Overflow" type="rss" xmlUrl="https://stackoverflow.com/feeds/tag?tagnames=deep-learning&amp;sort=newest" />
+      <outline text="DEJAN Blog" title="DEJAN Blog" type="rss" xmlUrl="https://dejan.ai/feed/" />
+      <outline text="DEV Community: machinelearning" title="DEV Community: machinelearning" type="rss" xmlUrl="https://dev.to/feed/tag/machinelearning" />
+      <outline text="Diffusers Releases" title="Diffusers Releases" type="rss" xmlUrl="https://github.com/huggingface/diffusers/releases.atom" />
+      <outline text="Dr. Fei-Fei Li" title="Dr. Fei-Fei Li" type="rss" xmlUrl="https://drfeifei.substack.com/feed" />
+      <outline text="Drew Breunig" title="Drew Breunig" type="rss" xmlUrl="https://www.dbreunig.com/feed.xml" />
+      <outline text="Dwarkesh Podcast" title="Dwarkesh Podcast" type="rss" xmlUrl="https://www.dwarkesh.com/feed" />
+      <outline text="Earendil Posts" title="Earendil Posts" type="rss" xmlUrl="https://earendil.com/posts/feed.atom" />
+      <outline text="ElevenLabs Blog" title="ElevenLabs Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/elevenLabsBlog" />
+      <outline text="Ethicore - Responsible AI for Marketers" title="Ethicore - Responsible AI for Marketers" type="rss" xmlUrl="https://ethicore.substack.com/feed" />
+      <outline text="Eugene Yan" title="Eugene Yan" type="rss" xmlUrl="https://eugeneyan.com/rss/" />
+      <outline text="Every" title="Every" type="rss" xmlUrl="https://api.bestblogs.dev/feed/every-newsletter" />
+      <outline text="explainx.ai" title="explainx.ai" type="rss" xmlUrl="https://explainx.ai/blog/rss.xml" />
+      <outline text="Exploring Language Models" title="Exploring Language Models" type="rss" xmlUrl="https://newsletter.maartengrootendorst.com/feed" />
+      <outline text="Explosion · RSS Feed" title="Explosion · RSS Feed" type="rss" xmlUrl="https://explosion.ai/feed.xml" />
+      <outline text="FireCrawl Blog" title="FireCrawl Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/fireCrawlBlog" />
+      <outline text="FlashInfer Releases" title="FlashInfer Releases" type="rss" xmlUrl="https://github.com/flashinfer-ai/flashinfer/releases.atom" />
+      <outline text="GEOLab" title="GEOLab" type="rss" xmlUrl="https://api.bestblogs.dev/feed/geolab-research" />
+      <outline text="GEO智库·研究" title="GEO智库·研究" type="rss" xmlUrl="https://api.bestblogs.dev/feed/geozhiku-research" />
+      <outline text="GEO汇" title="GEO汇" type="rss" xmlUrl="https://api.bestblogs.dev/feed/geohui-research" />
+      <outline text="Global AI Leaders" title="Global AI Leaders" type="rss" xmlUrl="https://www.globalaileaders.com/feed" />
+      <outline text="Gonzo ML" title="Gonzo ML" type="rss" xmlUrl="https://gonzoml.substack.com/feed" />
+      <outline text="Google Cloud Blog" title="Google Cloud Blog" type="rss" xmlUrl="https://cloudblog.withgoogle.com/rss/" />
+      <outline text="Google DeepMind News" title="Google DeepMind News" type="rss" xmlUrl="https://deepmind.com/blog/feed/basic/" />
+      <outline text="Google Developers Blog" title="Google Developers Blog" type="rss" xmlUrl="https://developers.googleblog.com/feeds/posts/default" />
+      <outline text="Google Research Blog" title="Google Research Blog" type="rss" xmlUrl="https://rsshub.bestblogs.dev/google/research" />
+      <outline text="Groq Blog" title="Groq Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/groqBlog" />
+      <outline text="Hacker News - Newest: &quot;AI Agent&quot;" title="Hacker News - Newest: &quot;AI Agent&quot;" type="rss" xmlUrl="https://hnrss.org/newest?q=AI+Agent" />
+      <outline text="Hacker News - Newest: &quot;LLM&quot;" title="Hacker News - Newest: &quot;LLM&quot;" type="rss" xmlUrl="https://hnrss.org/newest?q=LLM&amp;count=15" />
+      <outline text="Hamel's Blog" title="Hamel's Blog" type="rss" xmlUrl="https://hamel.dev/index.xml" />
+      <outline text="Hands On AI Engineering" title="Hands On AI Engineering" type="rss" xmlUrl="https://aieworks.substack.com/feed" />
+      <outline text="Hugging Face - Blog" title="Hugging Face - Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" />
+      <outline text="Huggingface Daily Papers" title="Huggingface Daily Papers" type="rss" xmlUrl="https://rsshub.bestblogs.dev/huggingface/daily-papers" />
+      <outline text="Hyperdimensional" title="Hyperdimensional" type="rss" xmlUrl="https://www.hyperdimensional.co/feed" />
+      <outline text="ICME Labs Blog" title="ICME Labs Blog" type="rss" xmlUrl="https://blog.icme.io/rss/" />
+      <outline text="IEEE Spectrum Robotics" title="IEEE Spectrum Robotics" type="rss" xmlUrl="https://spectrum.ieee.org/feeds/robotics.rss" />
+      <outline text="Immersive &amp; Creative Technologies Lab" title="Immersive &amp; Creative Technologies Lab" type="rss" xmlUrl="https://theictlab.org/rss/" />
+      <outline text="Import AI" title="Import AI" type="rss" xmlUrl="https://importai.substack.com/feed" />
+      <outline text="insufferable.dev" title="insufferable.dev" type="rss" xmlUrl="https://insufferable.dev/rss.xml" />
+      <outline text="Interconnects AI" title="Interconnects AI" type="rss" xmlUrl="https://interconnects.ai/feed" />
+      <outline text="Jam with AI" title="Jam with AI" type="rss" xmlUrl="https://jamwithai.substack.com/feed" />
+      <outline text="John’s Substack (It All Started With AI)" title="John’s Substack (It All Started With AI)" type="rss" xmlUrl="https://itallstartedwithaidea.substack.com/feed" />
+      <outline text="karpathy" title="karpathy" type="rss" xmlUrl="https://karpathy.bearblog.dev/feed/" />
+      <outline text="KDnuggets" title="KDnuggets" type="rss" xmlUrl="https://www.kdnuggets.com/feed" />
+      <outline text="Kilo Blog" title="Kilo Blog" type="rss" xmlUrl="https://blog.kilo.ai/feed" />
+      <outline text="LangChain Blog" title="LangChain Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/langchain-blog" />
+      <outline text="Last Week in AI" title="Last Week in AI" type="rss" xmlUrl="https://lastweekin.ai/feed" />
+      <outline text="Latent.Space" title="Latent.Space" type="rss" xmlUrl="https://www.latent.space/feed" />
+      <outline text="LeRobot Releases" title="LeRobot Releases" type="rss" xmlUrl="https://github.com/huggingface/lerobot/releases.atom" />
+      <outline text="LLM 101" title="LLM 101" type="rss" xmlUrl="https://llm101.ai/rss/" />
+      <outline text="LLM Watch" title="LLM Watch" type="rss" xmlUrl="https://www.llmwatch.com/feed" />
+      <outline text="LLMrefs Blog" title="LLMrefs Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/llmrefs-blog" />
+      <outline text="LMCache Ascend Releases" title="LMCache Ascend Releases" type="rss" xmlUrl="https://github.com/LMCache/LMCache-Ascend/releases.atom" />
+      <outline text="LMCache Releases" title="LMCache Releases" type="rss" xmlUrl="https://github.com/LMCache/LMCache/releases.atom" />
+      <outline text="LMSYS Blog" title="LMSYS Blog" type="rss" xmlUrl="https://api.bestblogs.dev/feed/lmsys-blog" />
+      <outline text="Luiza's Newsletter" title="Luiza's Newsletter" type="rss" xmlUrl="https://www.luizasnewsletter.com/feed" />
+      <outline text="Machine Learning (Theory)" title="Machine Learning (Theory)" type="rss" xmlUrl="https://hunch.net/?feed=rss2" />
+      <outline text="Machine Learning Mastery" title="Machine Learning Mastery" type="rss" xmlUrl="https://machinelearningmastery.com/feed/" />
+      <outline text="Machine Learning Pills" title="Machine Learning Pills" type="rss" xmlUrl="https://mlpills.substack.com/feed" />
+      <outline text="Making AI Accessible with Louis-François" title="Making AI Accessible with Louis-François" type="rss" xmlUrl="https://louisbouchard.substack.com/feed" />
+      <outline text="Marcus on AI" title="Marcus on AI" type="rss" xmlUrl="https://garymarcus.substack.com/feed" />
+      <outline text="MarkTechPost" title="MarkTechPost" type="rss" xmlUrl="https://www.marktechpost.com/feed/" />
+      <outline text="Martin Alderson" title="Martin Alderson" type="rss" xmlUrl="https://martinalderson.com/feed.xml" />
+      <outline text="Max Woolf's Blog" title="Max Woolf's Blog" type="rss" xmlUrl="https://minimaxir.com/index.xml" />
+      <outline text="Metaculus" title="Metaculus" type="rss" xmlUrl="https://metaculus.substack.com/feed" />
+      <outline text="METR" title="METR" type="rss" xmlUrl="https://metr.substack.com/feed" />
+      <outline text="Microsoft Research Blog" title="Microsoft Research Blog" type="rss" xmlUrl="http://research.microsoft.com/rss/news.xml" />
+      <outline text="MLCommons" title="MLCommons" type="rss" xmlUrl="https://mlcommons.org/feed/" />
+      <outline text="MLWhiz: Recs|ML|GenAI" title="MLWhiz: Recs|ML|GenAI" type="rss" xmlUrl="https://www.mlwhiz.com/feed" />
+      <outline text="Modal Blog" title="Modal Blog" type="rss" xmlUrl="https://modal.com/blog/atom.xml" />
+      <outline text="NewsHub 精选" title="NewsHub 精选" type="rss" xmlUrl="https://wqu.guru/rss.xml" />
+      <outline text="Niharika Batra" title="Niharika Batra" type="rss" xmlUrl="https://niharikabatra.substack.com/feed" />
+      <outline text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" type="rss" xmlUrl="https://developer.nvidia.com/blog/feed" />
+      <outline text="OpenAI Agents Python Releases" title="OpenAI Agents Python Releases" type="rss" xmlUrl="https://github.com/openai/openai-agents-python/releases.atom" />
+      <outline text="OpenAI Deployment Safety Hub" title="OpenAI Deployment Safety Hub" type="rss" xmlUrl="https://deploymentsafety.openai.com/rss.xml" />
+      <outline text="OpenAI Developers" title="OpenAI Developers" type="rss" xmlUrl="https://developers.openai.com/rss.xml" />
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" />
+      <outline text="OpenClaw Blog" title="OpenClaw Blog" type="rss" xmlUrl="https://openclaw.ai/rss.xml" />
+      <outline text="Outcome School Newsletter" title="Outcome School Newsletter" type="rss" xmlUrl="https://outcomeschool.substack.com/feed" />
+      <outline text="Partnership on AI" title="Partnership on AI" type="rss" xmlUrl="https://partnershiponai.org/feed/" />
+      <outline text="Peec AI Blog" title="Peec AI Blog" type="rss" xmlUrl="https://peec.ai/blog/rss.xml" />
+      <outline text="Polynom Research" title="Polynom Research" type="rss" xmlUrl="https://research.polynom.io/rss/" />
+      <outline text="Practical AI" title="Practical AI" type="rss" xmlUrl="https://changelog.com/practicalai/feed" />
+      <outline text="Programmable Mutter" title="Programmable Mutter" type="rss" xmlUrl="https://www.programmablemutter.com/feed" />
+      <outline text="Project AIRI Releases" title="Project AIRI Releases" type="rss" xmlUrl="https://github.com/moeru-ai/airi/releases.atom" />
+      <outline text="Prompt Guy" title="Prompt Guy" type="rss" xmlUrl="https://promptguy1.substack.com/feed" />
+      <outline text="PyTorch" title="PyTorch" type="rss" xmlUrl="https://pytorch.org/feed/" />
+      <outline text="Qdrant - Vector Search Engine" title="Qdrant - Vector Search Engine" type="rss" xmlUrl="https://qdrant.tech/index.xml" />
+      <outline text="Raven AI 週報" title="Raven AI 週報" type="rss" xmlUrl="https://newsletters.raven.tw/feed" />
+      <outline text="Redwood Research blog" title="Redwood Research blog" type="rss" xmlUrl="https://blog.redwoodresearch.org/feed" />
+      <outline text="Roboflow Blog" title="Roboflow Blog" type="rss" xmlUrl="https://roboflow.com/blog/rss" />
+      <outline text="Robohub" title="Robohub" type="rss" xmlUrl="https://robohub.org/feed/" />
+      <outline text="ROCm AITER Releases" title="ROCm AITER Releases" type="rss" xmlUrl="https://github.com/ROCm/aiter/releases.atom" />
+      <outline text="Ryo’s Journal" title="Ryo’s Journal" type="rss" xmlUrl="https://ryo.lu/journal/rss.xml" />
+      <outline text="Sam Altman" title="Sam Altman" type="rss" xmlUrl="https://blog.samaltman.com/posts.atom" />
+      <outline text="Sebastian Raschka, PhD" title="Sebastian Raschka, PhD" type="rss" xmlUrl="https://sebastianraschka.com/rss_feed.xml" />
+      <outline text="SGL Kernel NPU Releases" title="SGL Kernel NPU Releases" type="rss" xmlUrl="https://github.com/sgl-project/sgl-kernel-npu/releases.atom" />
+      <outline text="SGL Kernel NPU 主线提交" title="SGL Kernel NPU 主线提交" type="rss" xmlUrl="https://github.com/sgl-project/sgl-kernel-npu/commits/main.atom" />
+      <outline text="SGLang Releases" title="SGLang Releases" type="rss" xmlUrl="https://github.com/sgl-project/sglang/releases.atom" />
+      <outline text="sglang · Open PRs" title="sglang · Open PRs" type="rss" xmlUrl="https://rsshub.bestblogs.dev/github/pull/sgl-project/sglang" />
+      <outline text="SGLang 主线提交" title="SGLang 主线提交" type="rss" xmlUrl="https://github.com/sgl-project/sglang/commits/main.atom" />
+      <outline text="SillyTavern Releases" title="SillyTavern Releases" type="rss" xmlUrl="https://github.com/SillyTavern/SillyTavern/releases.atom" />
+      <outline text="Simon Willison's Weblog" title="Simon Willison's Weblog" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" />
+      <outline text="Slow AI" title="Slow AI" type="rss" xmlUrl="https://theslowai.substack.com/feed" />
+      <outline text="Stencil" title="Stencil" type="rss" xmlUrl="https://stencil.so/rss.xml" />
+      <outline text="Supercompanies" title="Supercompanies" type="rss" xmlUrl="https://supercompanies.substack.com/feed" />
+      <outline text="Taiwan AILabs" title="Taiwan AILabs" type="rss" xmlUrl="https://ailabs.tw/feed/" />
+      <outline text="Technically" title="Technically" type="rss" xmlUrl="https://read.technically.dev/feed" />
+      <outline text="TechTalks" title="TechTalks" type="rss" xmlUrl="https://bdtechtalks.substack.com/feed" />
+      <outline text="TensorRT-LLM Releases" title="TensorRT-LLM Releases" type="rss" xmlUrl="https://github.com/NVIDIA/TensorRT-LLM/releases.atom" />
+      <outline text="The AI Architect" title="The AI Architect" type="rss" xmlUrl="https://tylerfolkman.substack.com/feed" />
+      <outline text="The AI Break" title="The AI Break" type="rss" xmlUrl="https://theaibreak.substack.com/feed" />
+      <outline text="The AI Ethics Brief" title="The AI Ethics Brief" type="rss" xmlUrl="https://brief.montrealethics.ai/feed" />
+      <outline text="The AI Merge" title="The AI Merge" type="rss" xmlUrl="https://read.theaimerge.com/feed" />
+      <outline text="The AI Network Engineer" title="The AI Network Engineer" type="rss" xmlUrl="https://theainetworkengineer.substack.com/feed" />
+      <outline text="The AiEdge Newsletter" title="The AiEdge Newsletter" type="rss" xmlUrl="https://newsletter.theaiedge.io/feed" />
+      <outline text="The Batch | DeepLearning.AI" title="The Batch | DeepLearning.AI" type="rss" xmlUrl="https://rsshub.bestblogs.dev/deeplearning/the-batch" />
+      <outline text="The Berkeley Artificial Intelligence Research Blog" title="The Berkeley Artificial Intelligence Research Blog" type="rss" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" />
+      <outline text="The Edge AI Blog — Edge Impulse" title="The Edge AI Blog — Edge Impulse" type="rss" xmlUrl="https://www.edgeimpulse.com/blog/category/all/rss/" />
+      <outline text="The Keyword (blog.google)" title="The Keyword (blog.google)" type="rss" xmlUrl="https://blog.google/rss" />
+      <outline text="The Neural Maze" title="The Neural Maze" type="rss" xmlUrl="https://www.theneuralmaze.com/feed" />
+      <outline text="The Robot Report" title="The Robot Report" type="rss" xmlUrl="https://www.therobotreport.com/feed/" />
+      <outline text="The Rundown AI" title="The Rundown AI" type="rss" xmlUrl="https://api.bestblogs.dev/feed/therundown-ai" />
+      <outline text="the singularity is nearer" title="the singularity is nearer" type="rss" xmlUrl="https://geohot.github.io/blog/feed.xml" />
+      <outline text="The Unblocked Blog" title="The Unblocked Blog" type="rss" xmlUrl="https://getunblocked.com/blog/rss.xml" />
+      <outline text="TheNextGenTechInsider" title="TheNextGenTechInsider" type="rss" xmlUrl="https://www.thenextgentechinsider.com/feed.xml" />
+      <outline text="Think Stack 101" title="Think Stack 101" type="rss" xmlUrl="https://thinkstack101.substack.com/feed" />
+      <outline text="Thinking in Public" title="Thinking in Public" type="rss" xmlUrl="https://thinking-in-public.ghost.io/rss/" />
+      <outline text="ThinkML" title="ThinkML" type="rss" xmlUrl="https://thinkml.ai/rss/" />
+      <outline text="This Week in AI" title="This Week in AI" type="rss" xmlUrl="https://thisweekinaiclub.substack.com/feed" />
+      <outline text="Threading the Needle" title="Threading the Needle" type="rss" xmlUrl="https://writing.antonleicht.me/feed" />
+      <outline text="Thursday Thoughts on AI" title="Thursday Thoughts on AI" type="rss" xmlUrl="https://blog.jaclynkonzelmann.com/feed" />
+      <outline text="To Data &amp; Beyond" title="To Data &amp; Beyond" type="rss" xmlUrl="https://todatabeyond.substack.com/feed" />
+      <outline text="Together AI 官方博客" title="Together AI 官方博客" type="rss" xmlUrl="https://www.together.ai/blog/rss.xml" />
+      <outline text="Towards AI Newsletter" title="Towards AI Newsletter" type="rss" xmlUrl="https://newsletter.towardsai.net/feed" />
+      <outline text="Towards Data Science" title="Towards Data Science" type="rss" xmlUrl="https://towardsdatascience.com/feed" />
+      <outline text="Transformer Circuits Thread" title="Transformer Circuits Thread" type="rss" xmlUrl="https://transformer-circuits.pub/feed.xml" />
+      <outline text="Transformers Releases" title="Transformers Releases" type="rss" xmlUrl="https://github.com/huggingface/transformers/releases.atom" />
+      <outline text="Turing Post" title="Turing Post" type="rss" xmlUrl="https://rss.beehiiv.com/feeds/UJIoBuf5BX.xml" />
+      <outline text="Understanding Robots" title="Understanding Robots" type="rss" xmlUrl="https://www.understandingrobots.org/feed" />
+      <outline text="Unite.AI" title="Unite.AI" type="rss" xmlUrl="https://www.unite.ai/feed" />
+      <outline text="Unitlab AI" title="Unitlab AI" type="rss" xmlUrl="https://blog.unitlab.ai/rss/" />
+      <outline text="Vanja Petreski" title="Vanja Petreski" type="rss" xmlUrl="https://vanja.io/rss/" />
+      <outline text="vLLM Ascend Releases" title="vLLM Ascend Releases" type="rss" xmlUrl="https://github.com/vllm-project/vllm-ascend/releases.atom" />
+      <outline text="vLLM Blog" title="vLLM Blog" type="rss" xmlUrl="https://vllm.ai/blog/atom.xml" />
+      <outline text="vLLM Releases" title="vLLM Releases" type="rss" xmlUrl="https://github.com/vllm-project/vllm/releases.atom" />
+      <outline text="vllm · Open PRs" title="vllm · Open PRs" type="rss" xmlUrl="https://rsshub.bestblogs.dev/github/pull/vllm-project/vllm" />
+      <outline text="vLLM 主线提交" title="vLLM 主线提交" type="rss" xmlUrl="https://github.com/vllm-project/vllm/commits/main.atom" />
+      <outline text="vllm-ascend · Open PRs" title="vllm-ascend · Open PRs" type="rss" xmlUrl="https://rsshub.bestblogs.dev/github/pull/vllm-project/vllm-ascend" />
+      <outline text="we all are robots" title="we all are robots" type="rss" xmlUrl="https://ziegler.substack.com/feed" />
+      <outline text="XBSTACK Insights" title="XBSTACK Insights" type="rss" xmlUrl="https://www.xbstack.com/rss.xml" />
+      <outline text="創作/資產" title="創作/資產" type="rss" xmlUrl="https://denghao.substack.com/feed" />
+      <outline text="台灣人工智慧學校" title="台灣人工智慧學校" type="rss" xmlUrl="https://aiacademy.tw/feed/" />
+      <outline text="天行GEO·李哲" title="天行GEO·李哲" type="rss" xmlUrl="https://aigeo.games/rss.xml" />
+      <outline text="宝玉的分享" title="宝玉的分享" type="rss" xmlUrl="https://baoyu.io/feed.xml" />
+      <outline text="小互 · AI 解读站" title="小互 · AI 解读站" type="rss" xmlUrl="https://xiaohu.ai/rss.xml" />
+      <outline text="智源社区 · 官网" title="智源社区 · 官网" type="rss" xmlUrl="https://rsshub.bestblogs.dev/baai/hub" />
+      <outline text="母本·GEO图书馆" title="母本·GEO图书馆" type="rss" xmlUrl="https://api.bestblogs.dev/feed/muben-geo-library" />
+      <outline text="深度AI研究所" title="深度AI研究所" type="rss" xmlUrl="https://thedeepailab.substack.com/feed" />
+      <outline text="知識工作者的 AI 應用週報" title="知識工作者的 AI 應用週報" type="rss" xmlUrl="https://afuai.substack.com/feed" />
+      <outline text="硅基斥候S01" title="硅基斥候S01" type="rss" xmlUrl="https://www.yuzhimin.com/feed.xml" />
+      <outline text="科技旗刊" title="科技旗刊" type="rss" xmlUrl="https://flagnewsletter.substack.com/feed" />
+      <outline text="范凯说AI" title="范凯说AI" type="rss" xmlUrl="https://fankai.me/feed" />
+      <outline text="量子位" title="量子位" type="rss" xmlUrl="https://www.qbitai.com/feed" />
+      <outline text="阿男说" title="阿男说" type="rss" xmlUrl="https://www.real-tech.online/blog/rss.xml" />
+      <outline text="非正式寫作" title="非正式寫作" type="rss" xmlUrl="https://www.informalwriting.cc/feed" />
+      <outline text="黛玉的AI日记·GEO日报" title="黛玉的AI日记·GEO日报" type="rss" xmlUrl="https://api.bestblogs.dev/feed/daiynote-geo-daily" />
+    </outline>
+    <outline text="在用公众号 / Active WeChat accounts" title="在用公众号 / Active WeChat accounts">
+      <outline text="77的技术美术实战" title="77的技术美术实战" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/54661edab38120131a96cbf57c3ce74b74d71ec7.xml" />
+      <outline text="ACT 工业AI" title="ACT 工业AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/36a67b2840c1fde9be71a666bd5fb0f58c023ce1.xml" />
+      <outline text="AgenticHub" title="AgenticHub" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/295123e559ee81b8a2dae9fef3d0189e5284886e.xml" />
+      <outline text="AGENT橘" title="AGENT橘" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6cef434b771dd75a91864b2e699a622cb4e3eb33.xml" />
+      <outline text="AIBase基地" title="AIBase基地" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/27b06b577fc8f39566b7653621a376479ef3e3a8.xml" />
+      <outline text="AINLP" title="AINLP" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/875df1d1a991bf9250ba9813e3148f58ef2240d4.xml" />
+      <outline text="AI产品阿颖" title="AI产品阿颖" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5000fe62390006b10eef8a737d89c478611994a7.xml" />
+      <outline text="AI产品黄叔" title="AI产品黄叔" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1f1030491e15e5349aae42367513d6b3f70a8f8b.xml" />
+      <outline text="AI信息Gap" title="AI信息Gap" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/962946b8d6a674760af19543f06281c6895d4b21.xml" />
+      <outline text="AI前线" title="AI前线" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/25185b01482da0f485418ecb92e208b4416712fb.xml" />
+      <outline text="AI大模型应用实践" title="AI大模型应用实践" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ab58feca07412e57049e5d8561439c3fb35783c2.xml" />
+      <outline text="AI寒武纪" title="AI寒武纪" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5903009f48a5e4aa44d8ac941a54fe3aafc3e03c.xml" />
+      <outline text="AI工程化" title="AI工程化" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9843d9caf61cc21fb86ea7bfbd732f3c404be003.xml" />
+      <outline text="AI异类弗兰克" title="AI异类弗兰克" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e0415653cbf6f41e25fa266d010b3238b91a65e3.xml" />
+      <outline text="AI测试团子" title="AI测试团子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/de8f13e95370aa91f8917baff111ba3b4ae297d9.xml" />
+      <outline text="AI炼金术" title="AI炼金术" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4915f3747653bbb9c7975323c11b768d2b9cd6c9.xml" />
+      <outline text="AI科技大本营" title="AI科技大本营" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/dfd3b5e742e32d8032a445832373191957202bf3.xml" />
+      <outline text="AI科技评论" title="AI科技评论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/789e5fefb9cc2646ba7b680cb7a88378a34eb7a4.xml" />
+      <outline text="CV51" title="CV51" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ac3c02edab6c9c6e1ae40b372f61fd7dc74f5db0.xml" />
+      <outline text="Datawhale" title="Datawhale" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ea0dd8bddfe4fbfb32eaa81a1e1b628d45e97a80.xml" />
+      <outline text="DeepSeek" title="DeepSeek" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml" />
+      <outline text="DeepSeek Harness 团队" title="DeepSeek Harness 团队" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a3175cedba3cfe2c04baf2ecaa2d4797e15a195b.xml" />
+      <outline text="Dify" title="Dify" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e46c03a4cb65509e22ab9a8507888a2096319d65.xml" />
+      <outline text="Draco正在VibeCoding" title="Draco正在VibeCoding" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/54dd1b1511fd066dfea2b4acde3e62787e8a687b.xml" />
+      <outline text="Driftwood Log 浮木日志" title="Driftwood Log 浮木日志" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1f23f65785ebe416ec1087485d69824d470c72b9.xml" />
+      <outline text="elsewhere别处发生" title="elsewhere别处发生" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6ef6642246e0614f6db52b06b5443f2c782d4ab2.xml" />
+      <outline text="GiantPandaLLM" title="GiantPandaLLM" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/419feef2270758124d1ca65752d9e5b99caf8796.xml" />
+      <outline text="Jina AI" title="Jina AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ff2c5468828ebe7236afd6c1d128e219774487c2.xml" />
+      <outline text="MiniMax 稀宇科技" title="MiniMax 稀宇科技" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/00306b171f754d463b28cf83f3ba086ad009b430.xml" />
+      <outline text="Notebookekee" title="Notebookekee" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/dc9616a61e1102c002f54f07dbe2c8853efc8acc.xml" />
+      <outline text="PaperAgent" title="PaperAgent" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/54001ca616dbc4b55d2b25d79d68a70191a0ddf4.xml" />
+      <outline text="PaperWeekly" title="PaperWeekly" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0120e999fc95e098c74bd5482a2a4c8407c42c38.xml" />
+      <outline text="Xiaomi MiMo" title="Xiaomi MiMo" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/19c2af88005704d49ea397c203dcb45339532946.xml" />
+      <outline text="zartbot" title="zartbot" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/12557a2985e797b6cf8dc5079016dbb58bc8664d.xml" />
+      <outline text="Zilliz" title="Zilliz" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/cdbb7e6ebe521f0dff520b9d46b6851f88e9a111.xml" />
+      <outline text="一泽Eze" title="一泽Eze" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e0f763bed9b986b261814acd3f0afa0200db4645.xml" />
+      <outline text="傅盛" title="傅盛" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9b8c176d3011a039b8b34d793984ffb3d9b444df.xml" />
+      <outline text="划小船" title="划小船" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/08713fbf1bb4a434b11b350d2e1666ca999b0e0d.xml" />
+      <outline text="刘小排r" title="刘小排r" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/484d4199ae6c0b72ea01e7e0597a1f74933dfb62.xml" />
+      <outline text="刷屏AI" title="刷屏AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ff4f4a33415fd138c6726efa562edcd7b3885d82.xml" />
+      <outline text="十字路口Crossing" title="十字路口Crossing" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/20492a5f2d3637c178c01ab0bab7ed86a4a0995b.xml" />
+      <outline text="千问AI平台开发者" title="千问AI平台开发者" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4ebee6222ae08705b8aabc9116f0defbcb6b17c6.xml" />
+      <outline text="千问大模型" title="千问大模型" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fb2d3caa80ee27ca310b2f6af9e0094b0a723670.xml" />
+      <outline text="卡尔的AI沃茨" title="卡尔的AI沃茨" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml" />
+      <outline text="向阳乔木推荐看" title="向阳乔木推荐看" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3e50f11753a7c5ed689565fbf5abf96cb4541c57.xml" />
+      <outline text="土猛的员外" title="土猛的员外" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3ee671d065adc460bc20bbd269115987098c54a0.xml" />
+      <outline text="壹拾贰画生" title="壹拾贰画生" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/659d44745d68c1834de92fe6e301ec79b58abde7.xml" />
+      <outline text="夕小瑶科技说" title="夕小瑶科技说" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/64b57d666259aee6bd097e76164e4a8371f0ad04.xml" />
+      <outline text="大模型AI之旅" title="大模型AI之旅" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1c2079f0efead4156fc6f40698937891d6fa0408.xml" />
+      <outline text="大模型智能" title="大模型智能" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/bfc6440c1a2443fab9a6bf607137d41db5cd5c93.xml" />
+      <outline text="大语言模型论文跟踪" title="大语言模型论文跟踪" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a05f779288bd4471d3f531828afbf77da643dee4.xml" />
+      <outline text="娜璋AI安全之家" title="娜璋AI安全之家" type="rss" xmlUrl="https://wechat2rss.xlab.app/feed/ac86a71f04b6d10cc5a87ec9ecc8c94fff5d80d1.xml" />
+      <outline text="字节跳动Seed" title="字节跳动Seed" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6efd40bb335d2037f365d284cb5e00f0843e737e.xml" />
+      <outline text="安全学术圈" title="安全学术圈" type="rss" xmlUrl="https://wechat2rss.xlab.app/feed/8c5d5f0004e7231abeb01dac49cac5da4ec6933d.xml" />
+      <outline text="小互AI" title="小互AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d87570ae13ab1ce240cd538181c131a8baebce4b.xml" />
+      <outline text="山行AI" title="山行AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/98bc16b6f53902a2ab511b4faa3499e0a1c78eb1.xml" />
+      <outline text="我爱计算机视觉" title="我爱计算机视觉" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c7fc9014e812bcb6559d14ad2b0f8bd51e0298b8.xml" />
+      <outline text="数字生命卡兹克" title="数字生命卡兹克" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml" />
+      <outline text="新智元" title="新智元" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e531a18b21c34cf787b83ab444eef659d7a980de.xml" />
+      <outline text="新皮层NewNewThing" title="新皮层NewNewThing" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f0e8dc78ebbaf085b3fe77d769c68bd5b0ef8072.xml" />
+      <outline text="晚点AI" title="晚点AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/316def62ee3a6d499bf3981ffe22a09bf7256265.xml" />
+      <outline text="智东西" title="智东西" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/cfd52b4245ca6119b2fda4ef934832c689028927.xml" />
+      <outline text="智能涌现" title="智能涌现" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/049f4d78f94b31ab6afda95b1a65f0e562c8d5c2.xml" />
+      <outline text="智谱" title="智谱" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/433d2134dca54d80804daf32e8be546155be3300.xml" />
+      <outline text="月之暗面 Kimi" title="月之暗面 Kimi" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c5c43d4bc17bae656763859ed0903bb6314ec6fe.xml" />
+      <outline text="机器之心" title="机器之心" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8d97af31b0de9e48da74558af128a4673d78c9a3.xml" />
+      <outline text="机器之心SOTA模型" title="机器之心SOTA模型" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2f520471856d56c7b3a95cd09eb777149b32828a.xml" />
+      <outline text="李继刚" title="李继刚" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9645a69180041ff935c458753174fa8bc2061295.xml" />
+      <outline text="栗噔噔" title="栗噔噔" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4786e1048c4db4ba7e3d41b2665c662dd6fb239f.xml" />
+      <outline text="歸藏的AI工具箱" title="歸藏的AI工具箱" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1c3e3571b1627d23ee9c64521a0b0a41d3fe2987.xml" />
+      <outline text="水木人工智能学堂" title="水木人工智能学堂" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/87c921eb79326f3c51b4bc6a1704e8dc0420807e.xml" />
+      <outline text="沃垠AI" title="沃垠AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/339818dbd5154cecdf5f4161f3391c7038a72bae.xml" />
+      <outline text="浮之静" title="浮之静" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/abb0de0c0cb8f684a1606a4b20121b245547adce.xml" />
+      <outline text="深思圈" title="深思圈" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3e6fcb56a39b2e18f1036113655d4ff8fe726b62.xml" />
+      <outline text="清熙" title="清熙" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/969532c5e012849730b6918ff07c300b680e1ff0.xml" />
+      <outline text="狄奥尼索斯之歌" title="狄奥尼索斯之歌" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8dd8fba9bfad926b73cef4a3f353be938a8aa981.xml" />
+      <outline text="玄姐聊AGI" title="玄姐聊AGI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/112727efc6e3cb87716e13ad64d96a7dea0148b3.xml" />
+      <outline text="王吉伟" title="王吉伟" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9ebca45070e74a337b19ca8ff87490194a2b4060.xml" />
+      <outline text="百度文心" title="百度文心" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d0767d885e6ba213344fb0c0408c51331e23a994.xml" />
+      <outline text="硅基观察Pro" title="硅基观察Pro" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f21c3e34df9b5fecfda57e2e53512864255ed4cd.xml" />
+      <outline text="秋芝2046" title="秋芝2046" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d1a81ccce98b8faae6018498fa743eaca5db68c0.xml" />
+      <outline text="符号矩阵Lab" title="符号矩阵Lab" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/367be76a4606e3f8d517fb76155469d77ca1893c.xml" />
+      <outline text="罗西的思考" title="罗西的思考" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/7dbc05b457a855d5cdee726ee78730b6e3a103f4.xml" />
+      <outline text="老刘说NLP" title="老刘说NLP" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b849a753cdbf4f2ae37334f6919128c23667fc59.xml" />
+      <outline text="腾讯WorkBuddy" title="腾讯WorkBuddy" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4a2d2bd3607df51281485e8dce075adb51a22e99.xml" />
+      <outline text="腾讯混元" title="腾讯混元" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/306ce19a1ca590c9c2df781789e828d1acfa1356.xml" />
+      <outline text="花叔" title="花叔" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ed3e181242a4622709081439d802523ecf7b78f2.xml" />
+      <outline text="苍何" title="苍何" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0983601d38720c7bcb49825498e9b7b20b45f1f8.xml" />
+      <outline text="葬AI" title="葬AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1246d10fc107e600ae8897ec3dcb9be31cda79d7.xml" />
+      <outline text="袋鼠帝AI客栈" title="袋鼠帝AI客栈" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/24d0930cc9f4f0c708182dc1c087d41e1f4cbd33.xml" />
+      <outline text="视觉语言导航" title="视觉语言导航" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f4f5edb94e58bf73d6c3f06816124b00b070d748.xml" />
+      <outline text="计算机视觉研究院" title="计算机视觉研究院" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/af062c7dd986c87e0f49aaf9a113c0e55c5bb341.xml" />
+      <outline text="豆包" title="豆包" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/bf1c7509aaa835f9026a17e04b345fc7037b66c1.xml" />
+      <outline text="赛博禅心" title="赛博禅心" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/752c31ca0446b837339463fc5440539e20267d2f.xml" />
+      <outline text="趣谈AI" title="趣谈AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e4cda265a7512be21192b2b17a90f1e2b8c5108c.xml" />
+      <outline text="路飞 AI 研究员" title="路飞 AI 研究员" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/9959401883d98b5ccd6b96ed3409cae6c71865db.xml" />
+      <outline text="通往AGI之路" title="通往AGI之路" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ddc8d4d93c8ab3faa82675c2797aed5069cbc6f0.xml" />
+      <outline text="郭震AI" title="郭震AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6b1ae880c6b096c9801b8af6ffefb21300c85b9f.xml" />
+      <outline text="阶跃星辰" title="阶跃星辰" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3e2714d06aa36142e8ed6b3f4e5cf9090a069dd2.xml" />
+      <outline text="阿真Irene" title="阿真Irene" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml" />
+      <outline text="青稞AI" title="青稞AI" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b22be100fcd702f02cd6574b5aecb8a08d48438f.xml" />
+      <outline text="非凡产研" title="非凡产研" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fb99bd76d9b9a99155d2f9e03868d29eb43ea3fb.xml" />
+      <outline text="魔搭ModelScope社区" title="魔搭ModelScope社区" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d993a885260f96057b9a4c96212cb2c95bb5054b.xml" />
+    </outline>
+    <outline text="X / Twitter" title="X / Twitter">
+      <outline text="0xSammy(@S4mmyEth)" title="0xSammy(@S4mmyEth)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/861d5241e75c4d6099213fc82ff3c164" />
+      <outline text="Aadit Sheth(@aaditsh)" title="Aadit Sheth(@aaditsh)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/179bcc4b8e5d4274b6e9e935f9fd4434" />
+      <outline text="Adam D'Angelo(@adamdangelo)" title="Adam D'Angelo(@adamdangelo)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3042b6f912b24f64982cc23f7bd59681" />
+      <outline text="Ado(@adocomplete)" title="Ado(@adocomplete)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5a6249f44fc541ac8260eb9016a12792" />
+      <outline text="AI at Meta(@AIatMeta)" title="AI at Meta(@AIatMeta)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ef7c70f9568d45f4915169fef4ce90b4" />
+      <outline text="AI Breakfast(@AiBreakfast)" title="AI Breakfast(@AiBreakfast)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0e3ebaf288014c45b0d24b71fe37312b" />
+      <outline text="AI SDK(@aisdk)" title="AI SDK(@aisdk)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/22af005b21ec45b1a4503acca777b7f0" />
+      <outline text="AI Will(@FinanceYF5)" title="AI Will(@FinanceYF5)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/aa74321087f9405a872fd9a76b743bf8" />
+      <outline text="AI.Engineer(@AIE)" title="AI.Engineer(@AIE)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7d19a619a1cc4a9896129211269d2c85" />
+      <outline text="Aidan Gomez(@aidangomez)" title="Aidan Gomez(@aidangomez)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a36d9061f1d547e6aa8d111e80827337" />
+      <outline text="AIGCLINK(@aigclink)" title="AIGCLINK(@aigclink)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a15e479c8ce340158778c180b9d6317e" />
+      <outline text="AI产品黄叔(@PMbackttfuture)" title="AI产品黄叔(@PMbackttfuture)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5b632b7fba274f62928cdcc9d3db4c5e" />
+      <outline text="AK(@_akhaliq)" title="AK(@_akhaliq)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/341f7b9f8d9b477e8bb200caa7f32c6e" />
+      <outline text="Akshay 🚀(@akshay_pachaar)" title="Akshay 🚀(@akshay_pachaar)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c4e0667494f04dfbb34704acb05f65de" />
+      <outline text="Alex Albert(@alexalbert__)" title="Alex Albert(@alexalbert__)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/524525de0d69407b80f0a7d891fdc8df" />
+      <outline text="Alex Finn(@AlexFinnX)" title="Alex Finn(@AlexFinnX)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9d730979ee964995aa122d0ff7fed5e2" />
+      <outline text="Alex Prompter(@godofprompt)" title="Alex Prompter(@godofprompt)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a662e42d145940a899dbc5c909524a46" />
+      <outline text="Alexandr Wang(@alexandr_wang)" title="Alexandr Wang(@alexandr_wang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/edde9fdfb72b45cb852321962d0d5f57" />
+      <outline text="Aman Sanger(@amanrsanger)" title="Aman Sanger(@amanrsanger)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a02496979a0e4d86baf2b72c24db52a4" />
+      <outline text="Amjad Masad(@amasad)" title="Amjad Masad(@amasad)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5fb1814c610c4af2911caa98c5c5ef82" />
+      <outline text="Andrej Karpathy(@karpathy)" title="Andrej Karpathy(@karpathy)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/edf707b5c0b248579085f66d7a3c5524" />
+      <outline text="Andrew Ng(@AndrewYNg)" title="Andrew Ng(@AndrewYNg)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/08b5488b20bc437c8bfc317a52e5c26d" />
+      <outline text="Anthropic(@AnthropicAI)" title="Anthropic(@AnthropicAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fc28a211471b496682feff329ec616e5" />
+      <outline text="Anton Osika(@antonosika)" title="Anton Osika(@antonosika)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5f13b32b124a41cfb659f903a84032b1" />
+      <outline text="Aravind Srinivas(@AravSrinivas)" title="Aravind Srinivas(@AravSrinivas)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/59e6b63ae9684d11be0ae13d9e7420f2" />
+      <outline text="Arena.ai(@arena)" title="Arena.ai(@arena)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f01b088d5a39473e854b07143df77ec5" />
+      <outline text="Arthur Mensch(@arthurmensch)" title="Arthur Mensch(@arthurmensch)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d8121d969fb34c7daad2dd2aac4ba270" />
+      <outline text="Artificial Analysis(@ArtificialAnlys)" title="Artificial Analysis(@ArtificialAnlys)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9db2470bcbee4dc2a5d39d82c08e4fda" />
+      <outline text="Augment Code by Harness(@augmentcode)" title="Augment Code by Harness(@augmentcode)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e153fdd077df458b8298d975c060dcc3" />
+      <outline text="Ben Lang(@benln)" title="Ben Lang(@benln)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0bf65b607c4c4d1d9fc042db03534be2" />
+      <outline text="Berkeley AI Research(@berkeley_ai)" title="Berkeley AI Research(@berkeley_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6bbf31cac345443585c3280320ba9009" />
+      <outline text="Berryxia.AI(@berryxia)" title="Berryxia.AI(@berryxia)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/18e51259aadd41ed872f29abc37b5aa6" />
+      <outline text="Binyuan Hui(@huybery)" title="Binyuan Hui(@huybery)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f54b2b40185943ce8f48a880110b7bc2" />
+      <outline text="bolt.new(@boltdotnew)" title="bolt.new(@boltdotnew)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/760ab7cd9708452c9ce1f9144b92a430" />
+      <outline text="Boris Cherny(@bcherny)" title="Boris Cherny(@bcherny)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ee8646fd533343e09bb210a47e4afbb5" />
+      <outline text="Browser Use(@browser_use)" title="Browser Use(@browser_use)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b8d7530f0b294405825013bbc1cc198f" />
+      <outline text="cat(@_catwu)" title="cat(@_catwu)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/66a6b39ddcfa42e39621e0ab293c1bdd" />
+      <outline text="Character.ai(@character_ai)" title="Character.ai(@character_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3877c31cdb554cffb750b3b683c98c4d" />
+      <outline text="ChatGPT(@ChatGPT)" title="ChatGPT(@ChatGPT)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f7992687b8d74b14bf2341eb3a0a5ec4" />
+      <outline text="Chelsea Finn(@chelseabfinn)" title="Chelsea Finn(@chelseabfinn)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ab36c7de23e646ca8cb854e57664ecad" />
+      <outline text="Chubby♨️(@kimmonismus)" title="Chubby♨️(@kimmonismus)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2f52e41e730040bd91ac8bf1301461d8" />
+      <outline text="Claude(@claudeai)" title="Claude(@claudeai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/01f60d63a61b44d692cc35c7feb0b4a4" />
+      <outline text="ClaudeDevs(@ClaudeDevs)" title="ClaudeDevs(@ClaudeDevs)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/497f86848ae84b5e965b830468d588fd" />
+      <outline text="clem 🤗(@ClementDelangue)" title="clem 🤗(@ClementDelangue)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5dbd038a8f5140938d0877511571797b" />
+      <outline text="Cognition(@cognition)" title="Cognition(@cognition)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4cc14cbd15c74e189d537c415369e1a7" />
+      <outline text="Cohere(@cohere)" title="Cohere(@cohere)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/462aa134ed914f98b3491680ad9b36ed" />
+      <outline text="ComfyUI(@ComfyUI)" title="ComfyUI(@ComfyUI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/425e8d16053b4cd3926f00c7584732b4" />
+      <outline text="corbin(@corbin_braun)" title="corbin(@corbin_braun)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/05bc0920a32e4058ab472102e2213da9" />
+      <outline text="DAIR.AI(@dair_ai)" title="DAIR.AI(@dair_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f952c3b123d14ed5ae9b6694379fdb92" />
+      <outline text="Dan Shipper(@danshipper)" title="Dan Shipper(@danshipper)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/bd6da39a9bcf4a1797c7d7adfbf6a292" />
+      <outline text="Dario Amodei(@DarioAmodei)" title="Dario Amodei(@DarioAmodei)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/49666ce6fe3e4cb786c6574684542ec5" />
+      <outline text="David Hendrickson(@TeksEdge)" title="David Hendrickson(@TeksEdge)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/662b8ac195444a78ac885fe801b1e0ba" />
+      <outline text="Deedy(@deedydas)" title="Deedy(@deedydas)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/864154f182574a91a289257a5b99179e" />
+      <outline text="DeepLearning.AI(@DeepLearningAI)" title="DeepLearning.AI(@DeepLearningAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/42e6b4901b97498eab2ab64c07d56177" />
+      <outline text="DeepSeek(@deepseek_ai)" title="DeepSeek(@deepseek_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/68b610deb24b47ae9a236811563cda86" />
+      <outline text="Demis Hassabis(@demishassabis)" title="Demis Hassabis(@demishassabis)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4a884d5e2f3740c5a26c9c093de6388a" />
+      <outline text="Devin Developers(@devindevelopers)" title="Devin Developers(@devindevelopers)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4a8273800ed34a069eecdb6c5c1b9ccf" />
+      <outline text="Dia(@diabrowser)" title="Dia(@diabrowser)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6384ee3c656c48fea5e8b3cdacece4d0" />
+      <outline text="Dify(@dify_ai)" title="Dify(@dify_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0be252fedbe84ad7bea21be44b18da89" />
+      <outline text="Dongxi 东锡 NLP(@dongxi_nlp)" title="Dongxi 东锡 NLP(@dongxi_nlp)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/94f06e2ab51544ef8c3fef471d90b71b" />
+      <outline text="Dylan Patel(@dylan522p)" title="Dylan Patel(@dylan522p)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1fdd0dd5725c4a13a0bc1e33fb10e867" />
+      <outline text="ElevenLabs(@ElevenLabs)" title="ElevenLabs(@ElevenLabs)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1897eed387064dfab443764d6da50bc6" />
+      <outline text="elvis(@omarsar0)" title="elvis(@omarsar0)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/931d6e88e067496cac6bf23f69d60f33" />
+      <outline text="Emad(@EMostaque)" title="Emad(@EMostaque)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c22519045def4b45aba4df8936af4715" />
+      <outline text="Eric Jing(@ericjing_ai)" title="Eric Jing(@ericjing_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ddfdcdd4e390495c942f0b5da62af0fb" />
+      <outline text="eric zakariasson(@ericzakariasson)" title="eric zakariasson(@ericzakariasson)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/65f321be670b4ffba7f40d0afd38c94d" />
+      <outline text="Ethan Mollick(@emollick)" title="Ethan Mollick(@emollick)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/319dc11ef056431c89e089f03cbf18ea" />
+      <outline text="Fei-Fei Li(@drfeifei)" title="Fei-Fei Li(@drfeifei)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a4bfe44bfc0d4c949da21ebd3f5f42a5" />
+      <outline text="Fere AI♠️(@fere_ai)" title="Fere AI♠️(@fere_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ad80207957c042f4a6978382ac456296" />
+      <outline text="Firecrawl(@firecrawl)" title="Firecrawl(@firecrawl)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c04abb206bbf4f91b22795024d6c0614" />
+      <outline text="Fireworks(@FireworksAI_HQ)" title="Fireworks(@FireworksAI_HQ)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9f35c76341554bd78c2b9e63dc4fa5d8" />
+      <outline text="Fish Audio(@FishAudio)" title="Fish Audio(@FishAudio)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4900b3dcd592424687582ff9e0f148ea" />
+      <outline text="François Chollet(@fchollet)" title="François Chollet(@fchollet)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d30dc0966af642c3942da7a5184df653" />
+      <outline text="Gary Marcus(@GaryMarcus)" title="Gary Marcus(@GaryMarcus)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/35a38c5646d946fb894d8c30c1d9629e" />
+      <outline text="Gemini Notebook(@Gemini_Notebook)" title="Gemini Notebook(@Gemini_Notebook)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/221a88341acb475db221a12fed8208d0" />
+      <outline text="Genspark(@genspark_ai)" title="Genspark(@genspark_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/71ffd342cb5d478185ef7d55bdfca011" />
+      <outline text="Geoffrey Hinton(@geoffreyhinton)" title="Geoffrey Hinton(@geoffreyhinton)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/cb6169815e2e447e8e6148a4af3f9686" />
+      <outline text="Google AI Developers(@googleaidevs)" title="Google AI Developers(@googleaidevs)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/69d925d4a8d44221b03eecbe07bd0f74" />
+      <outline text="Google AI Studio(@googleaistudio)" title="Google AI Studio(@googleaistudio)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2005faff57bf4ad3818e2e009e73d7af" />
+      <outline text="Google AI(@GoogleAI)" title="Google AI(@GoogleAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7" />
+      <outline text="Google Antigravity(@antigravity)" title="Google Antigravity(@antigravity)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/193efc3cceb14e318b0aee80059fba1b" />
+      <outline text="Google DeepMind(@GoogleDeepMind)" title="Google DeepMind(@GoogleDeepMind)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a99538443a484fcc846bdcc8f50745ec" />
+      <outline text="Google Gemini(@GeminiApp)" title="Google Gemini(@GeminiApp)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d" />
+      <outline text="Google Labs(@GoogleLabs)" title="Google Labs(@GoogleLabs)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/de38ea3149d64e12bdf48703ae4628f4" />
+      <outline text="Gorden Sun(@Gorden_Sun)" title="Gorden Sun(@Gorden_Sun)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/760db95a8f8a44d79a253108a1ce957b" />
+      <outline text="Greg Brockman(@gdb)" title="Greg Brockman(@gdb)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/af19d054e26a49129f23abfa82d9e268" />
+      <outline text="Grok Build(@cursor_ai)" title="Grok Build(@cursor_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5287b4e0e13a4ab7ab7b1d56f9d88960" />
+      <outline text="Grok(@grok)" title="Grok(@grok)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b80a0573f3e64abe8f0dd1cdade85720" />
+      <outline text="Groq(@GroqLLC)" title="Groq(@GroqLLC)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/771b32075fe54a83bdb6966de9647b4f" />
+      <outline text="hardmaru(@hardmaru)" title="hardmaru(@hardmaru)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1d57d1acd1a547f9bf03eccc759b495f" />
+      <outline text="Harrison Chase(@hwchase17)" title="Harrison Chase(@hwchase17)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f299207df53745bca04a03db8d11c5aa" />
+      <outline text="HaruhI凉宫(@CommunismHaruh1)" title="HaruhI凉宫(@CommunismHaruh1)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a88221d4d77a450cb31d068403d5cce8" />
+      <outline text="HeyGen(@HeyGen)" title="HeyGen(@HeyGen)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a9aff6b016c143ed8728dd86eb70d7db" />
+      <outline text="hidecloud(@hidecloud)" title="hidecloud(@hidecloud)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/23d41992b29340788aa3d09d8364c5f5" />
+      <outline text="howie.serious(@howie_serious)" title="howie.serious(@howie_serious)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/423dbfd2f9ff4238a4816f945af0f279" />
+      <outline text="Hugging Face(@huggingface)" title="Hugging Face(@huggingface)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fc16750ce50741f1b1f05ea1fb29436f" />
+      <outline text="Hung-yi Lee (李宏毅)(@HungyiLee2)" title="Hung-yi Lee (李宏毅)(@HungyiLee2)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0232ae36691d42a1a0dbec9f8024d989" />
+      <outline text="Ian Goodfellow(@goodfellow_ian)" title="Ian Goodfellow(@goodfellow_ian)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/57831559d22440debbfb2f2528e4ba84" />
+      <outline text="Ideogram(@ideogram_ai)" title="Ideogram(@ideogram_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a719880fe66e4156a111187f50dae91b" />
+      <outline text="idoubi(@idoubicc)" title="idoubi(@idoubicc)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3d72acd51d21414ea39871fc01982a65" />
+      <outline text="Ilya Sutskever(@ilyasut)" title="Ilya Sutskever(@ilyasut)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ad9a043033cd4f31a11554ad8ec70776" />
+      <outline text="Inferact(@inferact)" title="Inferact(@inferact)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2ac4ca2ebeb546ccb1bf54af2d91701f" />
+      <outline text="Jan Leike(@janleike)" title="Jan Leike(@janleike)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/dceb5cd131b34c72a8376cba8ea5d864" />
+      <outline text="jason(@jxnlco)" title="jason(@jxnlco)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/31b1874e596f4712b06d046b2e55c143" />
+      <outline text="Jeff Dean(@JeffDean)" title="Jeff Dean(@JeffDean)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b1013166769c49f8aa3fbdc222867054" />
+      <outline text="Jeremy Howard(@jeremyphoward)" title="Jeremy Howard(@jeremyphoward)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/853a4cfc565a49f18b193069b82d8752" />
+      <outline text="Jerry Liu(@jerryjliu0)" title="Jerry Liu(@jerryjliu0)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b3d904c0d7c446558ef3a1e7f2eb362b" />
+      <outline text="Jiayuan (JY) Zhang(@tisoga)" title="Jiayuan (JY) Zhang(@tisoga)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/61f433a35eff4e6899c586227e891cbd" />
+      <outline text="Jim Fan(@DrJimFan)" title="Jim Fan(@DrJimFan)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c6cfe7c0d6b74849997073233fdea840" />
+      <outline text="Jimmy Ba(@jimmybajimmyba)" title="Jimmy Ba(@jimmybajimmyba)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ccc0904fe1974a96846806ecb8f54d80" />
+      <outline text="Jina AI(@JinaAI_)" title="Jina AI(@JinaAI_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f510f6e7eecf456ca7e2895a46752888" />
+      <outline text="Julien Chaumond(@julien_c)" title="Julien Chaumond(@julien_c)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/44d9fa384087448a94d3c8595f8d535e" />
+      <outline text="Junyang Lin(@JustinLin610)" title="Junyang Lin(@JustinLin610)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/082097117b4543e9a741cd2580f936d3" />
+      <outline text="Justine Moore(@venturetwins)" title="Justine Moore(@venturetwins)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c61046471f174d86bc0eb76cb44a21c3" />
+      <outline text="Keon 聊 AI(@kewangx)" title="Keon 聊 AI(@kewangx)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0eaf9b73601348169f4fecfaeec03fd7" />
+      <outline text="Kevin Weil 🇺🇸(@kevinweil)" title="Kevin Weil 🇺🇸(@kevinweil)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3ca3c7698fd04611a0e7d14fae93c84c" />
+      <outline text="Kimi.ai(@Kimi_Moonshot)" title="Kimi.ai(@Kimi_Moonshot)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e496956e2492424989ddb14f6860f90b" />
+      <outline text="Kira(@Kiiiiira777)" title="Kira(@Kiiiiira777)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/cc1933b2493043c088a3d03d57d06a05" />
+      <outline text="Kling AI(@Kling_ai)" title="Kling AI(@Kling_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/564237c3de274d58a04f064920817888" />
+      <outline text="koji(@Yuancheng)" title="koji(@Yuancheng)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4d9ddf8e2e8f4f57a748bdb1cd0a56a9" />
+      <outline text="LangChain(@LangChain)" title="LangChain(@LangChain)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/862fee50a745423c87e2633b274caf1d" />
+      <outline text="Latent.Space(@LatentSpace)" title="Latent.Space(@LatentSpace)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a7be8b61a1264ea7984abfaea3eff686" />
+      <outline text="Lee Robinson(@leerob)" title="Lee Robinson(@leerob)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/dc2426bc8348495189b45451d1707a1c" />
+      <outline text="lencx(@lencx_)" title="lencx(@lencx_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e75b6501c67b452694b59b79a559ed47" />
+      <outline text="Lex Fridman(@lexfridman)" title="Lex Fridman(@lexfridman)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/adf65931519340f795e2336910b4cd15" />
+      <outline text="Lilian Weng(@lilianweng)" title="Lilian Weng(@lilianweng)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a8f7e2238039461cbc8bf55f5f194498" />
+      <outline text="LlamaIndex 🦙(@llama_index)" title="LlamaIndex 🦙(@llama_index)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/67e259bd5be544ce84bbc867eace54c2" />
+      <outline text="lllyasviel(@lvminzhang)" title="lllyasviel(@lvminzhang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/527b21f202fe46dc89d7d65a4978660a" />
+      <outline text="LMCache Lab(@lmcache)" title="LMCache Lab(@lmcache)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/135705a304324d62adc5422806f37669" />
+      <outline text="LMSYS Org(@lmsysorg)" title="LMSYS Org(@lmsysorg)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e230aacde3504d2888beea3a9ae17fa2" />
+      <outline text="Logan Kilpatrick(@OfficialLoganK)" title="Logan Kilpatrick(@OfficialLoganK)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4f63d960de644aeebd0aa97e4994dafe" />
+      <outline text="Lovable(@Lovable)" title="Lovable(@Lovable)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/639cd13d44284e10ac89fbd1c5399767" />
+      <outline text="Lovart AI(@lovart_ai)" title="Lovart AI(@lovart_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/db648e4d4eae4822aa0d34f0faef7ad2" />
+      <outline text="Luma(@LumaLabsAI)" title="Luma(@LumaLabsAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/cd5defc1ce6947c694c90a0076a70773" />
+      <outline text="lumxss(@bkdgiffug)" title="lumxss(@bkdgiffug)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a59968790d6b4990860957c1d5f7b700" />
+      <outline text="Luyu Zhang(@goocarlos)" title="Luyu Zhang(@goocarlos)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/bc52f83045964e3cb0ed93f495d58c36" />
+      <outline text="Machina(@EXM7777)" title="Machina(@EXM7777)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/441ac7cecd4744b7ab8d9b7f7ae141f6" />
+      <outline text="Manus(@ManusAI)" title="Manus(@ManusAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/320181c4651a41a08015946b55f704ab" />
+      <outline text="Mark Zuckerberg(@finkd)" title="Mark Zuckerberg(@finkd)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0a821d873276437191e342472cf6d3f0" />
+      <outline text="Matt Shumer(@mattshumer_)" title="Matt Shumer(@mattshumer_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/257fed2789af454fac2520b5a456d43c" />
+      <outline text="Matthew Berman(@MatthewBerman)" title="Matthew Berman(@MatthewBerman)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/93449b91dbbf4734bfad79ccca94ec5b" />
+      <outline text="mem0(@mem0ai)" title="mem0(@mem0ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/94bb691baeff461686326af619beb116" />
+      <outline text="meng shao(@shao__meng)" title="meng shao(@shao__meng)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/48aae530e0bf413aa7d44380f418e2e3" />
+      <outline text="meow(@meow2149)" title="meow(@meow2149)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/215e0b5122554133be66faa39cf081b4" />
+      <outline text="Meta Alchemist(@meta_alchemist)" title="Meta Alchemist(@meta_alchemist)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/07f931d750ad46f48cc3191127ffacd4" />
+      <outline text="Michael Goin(@mgoin_)" title="Michael Goin(@mgoin_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/983f0cd690c64535bfdf3a77f7ee9249" />
+      <outline text="Michael Lee(@MichaelLee009)" title="Michael Lee(@MichaelLee009)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b62fbc39473b43729577a4251881586e" />
+      <outline text="Michael Truell(@mntruell)" title="Michael Truell(@mntruell)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7f30b06ba5bf4841919bd159f68e6484" />
+      <outline text="Michele Catasta(@pirroh)" title="Michele Catasta(@pirroh)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9fe56a581d234726b1e0913108cc984c" />
+      <outline text="Microsoft Research(@MSFTResearch)" title="Microsoft Research(@MSFTResearch)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/61f4b78554fb4b8fa5653ec5d924d15a" />
+      <outline text="Midjourney(@midjourney)" title="Midjourney(@midjourney)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/72dd496bfd9d44c5a5761a974630376d" />
+      <outline text="Mike Krieger(@mikeyk)" title="Mike Krieger(@mikeyk)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/78d7b99318b04b309b04000f7e24da29" />
+      <outline text="Milvus(@milvusio)" title="Milvus(@milvusio)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/424e67b19eed4500b7a440976bbd2ade" />
+      <outline text="Min Choi(@minchoi)" title="Min Choi(@minchoi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/eb74a41f77b34cae958ecee45636bfe8" />
+      <outline text="MiniMax (official)(@MiniMax__AI)" title="MiniMax (official)(@MiniMax__AI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7cb8494309cf4e74a469caf398c17952" />
+      <outline text="MiniMax Design (H3)(@Hailuo_AI)" title="MiniMax Design (H3)(@Hailuo_AI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e65b5e59fcb544918c1ba17f5758f0f8" />
+      <outline text="Mira Murati(@miramurati)" title="Mira Murati(@miramurati)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d78b4f19e6b54484b6286eafdf0e805a" />
+      <outline text="Mistral(@MistralAI)" title="Mistral(@MistralAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8d2d03aea8af49818096da4ea00409d1" />
+      <outline text="Mustafa Suleyman(@mustafasuleyman)" title="Mustafa Suleyman(@mustafasuleyman)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/394acfaff8c44e09936f5bc0b8504f2c" />
+      <outline text="Nano Banana 2 Lite(@NanoBanana)" title="Nano Banana 2 Lite(@NanoBanana)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/02431ffb78124808a0e7abb5f983084a" />
+      <outline text="Nav Toor(@heynavtoor)" title="Nav Toor(@heynavtoor)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d79cbf47e2154e33ac8805ce7b296e77" />
+      <outline text="Noam Brown(@polynoamial)" title="Noam Brown(@polynoamial)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a24a9045e83c40ecb85f8911f4f8d6e0" />
+      <outline text="NVIDIA AI(@NVIDIAAI)" title="NVIDIA AI(@NVIDIAAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/05f1492e43514dc3862a076d3697c390" />
+      <outline text="NVIDIA GTC(@NVIDIAGTC)" title="NVIDIA GTC(@NVIDIAGTC)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1d2e315aee9f494e8e3a87ca0901b3eb" />
+      <outline text="NVIDIA Robotics(@NVIDIARobotics)" title="NVIDIA Robotics(@NVIDIARobotics)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e4e2b73ba82a46cda8184a80d3f04a5b" />
+      <outline text="NVIDIA(@nvidia)" title="NVIDIA(@nvidia)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/18f6b7099d624ec68d22beffe96e3d7d" />
+      <outline text="ollama(@ollama)" title="ollama(@ollama)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6326c63a2dfa445bbde88bea0c3112c2" />
+      <outline text="OpenAI Developers(@OpenAIDevs)" title="OpenAI Developers(@OpenAIDevs)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/971dc1fc90da449bac23e5fad8a33d55" />
+      <outline text="OpenAI(@OpenAI)" title="OpenAI(@OpenAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049" />
+      <outline text="OpenClaw🦞(@moltbot)" title="OpenClaw🦞(@moltbot)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a9d3ca9c5fef4c6480a982e8a117b7c4" />
+      <outline text="OpenRouter(@OpenRouter)" title="OpenRouter(@OpenRouter)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e503a90c035c4b1d8f8dd34907d15bf4" />
+      <outline text="Orange AI(@oran_ge)" title="Orange AI(@oran_ge)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0277b0bbefd54df7bc6b7880122da8f7" />
+      <outline text="Ostris(@ostrisai)" title="Ostris(@ostrisai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e03c5b58eddf4b768bae5aa47c68171c" />
+      <outline text="Patrick Loeber(@patloeber)" title="Patrick Loeber(@patloeber)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c65c68f3713747bba863f92d6b5e996f" />
+      <outline text="Paul Couvert(@itsPaulAi)" title="Paul Couvert(@itsPaulAi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b9912ac9a29042cf8c834419dc44cb1f" />
+      <outline text="Pei(@XiaotiaoWang)" title="Pei(@XiaotiaoWang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6240c5635dd541fbaebf21668c0ec95a" />
+      <outline text="Perplexity(@perplexity_ai)" title="Perplexity(@perplexity_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fdd601ea751949e7bec9e4cdad7c8e6c" />
+      <outline text="Peter Steinberger 🦞(@steipete)" title="Peter Steinberger 🦞(@steipete)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9c3391b9f51a4d3392893d979d624697" />
+      <outline text="Peter Yang(@petergyang)" title="Peter Yang(@petergyang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8aca47ab813841bb82211e3a4f203acb" />
+      <outline text="Philipp Schmid(@_philschmid)" title="Philipp Schmid(@_philschmid)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ce352bbf72e44033985bc756db2ee0e2" />
+      <outline text="Physical Intelligence(@physical_int)" title="Physical Intelligence(@physical_int)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c97b61c256ca4e5692da7b9d52893e70" />
+      <outline text="Pika(@pika_labs)" title="Pika(@pika_labs)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3306d8b253ec4e03aca3c2e9967e7119" />
+      <outline text="Poe(@poe_platform)" title="Poe(@poe_platform)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/17687b1051204b2dbaed4ea4c9178f28" />
+      <outline text="Qdrant(@qdrant_engine)" title="Qdrant(@qdrant_engine)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a55f6e33dd224235aabaabaaf9d58a06" />
+      <outline text="Qwen(@Alibaba_Qwen)" title="Qwen(@Alibaba_Qwen)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/80032d016d654eb4afe741ff34b7643d" />
+      <outline text="Recraft(@recraftai)" title="Recraft(@recraftai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/acc648327c614d9b985b9fc3d737165b" />
+      <outline text="Replicate(@replicate)" title="Replicate(@replicate)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/12eba9c3db4940c5ab2a72bd00f9ff2c" />
+      <outline text="Replit ⠕(@Replit)" title="Replit ⠕(@Replit)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/613f859e4bc440c5a28f40732840f5cf" />
+      <outline text="Richard Socher(@RichardSocher)" title="Richard Socher(@RichardSocher)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4d2d4165a7524217a08d3f57f27fa190" />
+      <outline text="Riley Brown(@rileybrown_ai)" title="Riley Brown(@rileybrown_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/df2b8923960f457fa005b0696c35943a" />
+      <outline text="Riley Goodside(@goodside)" title="Riley Goodside(@goodside)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2584e2b1562342b39e1ec0cec33a2fa2" />
+      <outline text="Rohan Paul(@rohanpaul_ai)" title="Rohan Paul(@rohanpaul_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6c2a205633814b389846b70e8393bb52" />
+      <outline text="Rowan Cheung(@rowancheung)" title="Rowan Cheung(@rowancheung)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a636de3cbda0495daabd15b9fd298614" />
+      <outline text="Runway(@runwayml)" title="Runway(@runwayml)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e6bb4f612dd24db5bc1a6811e6dd5820" />
+      <outline text="Ryo Lu(@ryolu_)" title="Ryo Lu(@ryolu_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/98cf45d5af9c4a6c9b0c26c7df5e737c" />
+      <outline text="Sam Altman(@sama)" title="Sam Altman(@sama)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e30d4cd223f44bed9d404807105c8927" />
+      <outline text="Sanabi(@0xSanabi)" title="Sanabi(@0xSanabi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6ba41a717ccc4db8ae6c0be6193cae5c" />
+      <outline text="Scott Wu(@ScottWu46)" title="Scott Wu(@ScottWu46)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5fca8ccd87344d388bc863304ed6fd86" />
+      <outline text="Sebastian Raschka(@rasbt)" title="Sebastian Raschka(@rasbt)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6c4b60fd23be40fc96198eba51389db5" />
+      <outline text="SemiAnalysis(@SemiAnalysis_)" title="SemiAnalysis(@SemiAnalysis_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d930de52f289423aa6e5b68f6d66dfd8" />
+      <outline text="SGLang(@sgl_project)" title="SGLang(@sgl_project)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2c86abf175e34c1b892781938f99e3a7" />
+      <outline text="Shubham Saboo(@Saboo_Shubham_)" title="Shubham Saboo(@Saboo_Shubham_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e2ed278491f1428e923e0f74c8fc6959" />
+      <outline text="Simon Mo(@simon_mo_)" title="Simon Mo(@simon_mo_)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/58373f6c09e84e91b7cdf034ef812579" />
+      <outline text="Simon Willison(@simonw)" title="Simon Willison(@simonw)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/30ad80be93c84e44acc37d5ddf31db57" />
+      <outline text="Skywork(@Skywork_ai)" title="Skywork(@Skywork_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6d7d398dd80b48d79669c92745d32cf6" />
+      <outline text="SOP | AI Agent Builder(@Sonofpeace0001)" title="SOP | AI Agent Builder(@Sonofpeace0001)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1891e56bd4e44a6c8d62c439d1858d60" />
+      <outline text="SpaceX Super Intelligence(@SpaceXSI)" title="SpaceX Super Intelligence(@SpaceXSI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3953aa71e87a422eb9d7bf6ff1c7c43e" />
+      <outline text="Stability AI(@StabilityAI)" title="Stability AI(@StabilityAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a0ea2442a0e4402c9178941c66a2a111" />
+      <outline text="Stanford AI Lab(@StanfordAILab)" title="Stanford AI Lab(@StanfordAILab)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d5fc365556e641cba2278f501e8c6f92" />
+      <outline text="Stanford HAI(@StanfordHAI)" title="Stanford HAI(@StanfordHAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/882f03b750be4a3fa39a21bf1eb4f731" />
+      <outline text="Sualeh Asif(@sualehasif996)" title="Sualeh Asif(@sualehasif996)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fafa6df3c67644b1a367a177240e0173" />
+      <outline text="Suhail(@Suhail)" title="Suhail(@Suhail)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c961547e08df4396b3ab69367a07a1cd" />
+      <outline text="Susan STEM(@feltanimalworld)" title="Susan STEM(@feltanimalworld)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/02cb4bc135fc4ac2b6abbbbf6229f8f7" />
+      <outline text="Tao Wang(@Tao100086)" title="Tao Wang(@Tao100086)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/926bb5df98714ffb87d0a37444973a74" />
+      <outline text="Taranjeet(@taranjeetio)" title="Taranjeet(@taranjeetio)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2de92402f4a24c90bb27e7580b93a878" />
+      <outline text="TechVerser(@realfxw)" title="TechVerser(@realfxw)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/dd8571a215154eb4952858d320c8007d" />
+      <outline text="Tencent Hy(@TencentHunyuan)" title="Tencent Hy(@TencentHunyuan)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6e8e7b42cb434818810f87bcf77d86fb" />
+      <outline text="Thariq(@trq212)" title="Thariq(@trq212)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6d9d2fb8ded74b92a464ed209b72b0ce" />
+      <outline text="The Rundown AI(@TheRundownAI)" title="The Rundown AI(@TheRundownAI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/83b1ea38940b4a1d81ea57d1ffb12ad7" />
+      <outline text="Thomas Wolf(@Thom_Wolf)" title="Thomas Wolf(@Thom_Wolf)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4918efb13c47459b8dcaa79cfdf72d09" />
+      <outline text="Tibo(@thsottiaux)" title="Tibo(@thsottiaux)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e83985829f644903a32c33cf253cbfec" />
+      <outline text="Tri Dao(@tri_dao)" title="Tri Dao(@tri_dao)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f03f1671e7764600b46843fabeeeed7c" />
+      <outline text="TypeSafe AI(@typesafeai)" title="TypeSafe AI(@typesafeai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/54d0f6edb2ad42f994eb21161963dfba" />
+      <outline text="Unitree(@UnitreeRobotics)" title="Unitree(@UnitreeRobotics)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b0bcb2546e294c618d3835e0c9924d76" />
+      <outline text="v0(@v0)" title="v0(@v0)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/dbf37973e6fc4eae91d4be9669a78fc7" />
+      <outline text="Varun Mohan(@_mohansolo)" title="Varun Mohan(@_mohansolo)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7794c4268a504019a94af1778857a703" />
+      <outline text="vLLM(@vllm_project)" title="vLLM(@vllm_project)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/10c150f263bd4551a6adafa926effd58" />
+      <outline text="Weaviate AI Database(@weaviate_io)" title="Weaviate AI Database(@weaviate_io)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2f1035ec6b28475987af06b600e1d04c" />
+      <outline text="Woosuk Kwon(@woosuk_k)" title="Woosuk Kwon(@woosuk_k)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a280a2e5afa64a798e31928f43db7640" />
+      <outline text="Xiaomi MiMo(@XiaomiMiMo)" title="Xiaomi MiMo(@XiaomiMiMo)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e6a9b175e36641c4a26271b99fb68849" />
+      <outline text="yan5xu(@yan5xu)" title="yan5xu(@yan5xu)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8008824b7c5d4816a4d61f9c24af82b8" />
+      <outline text="Yann LeCun(@ylecun)" title="Yann LeCun(@ylecun)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f5f4f928dede472ea55053672ad27ab6" />
+      <outline text="Ying Sheng(@ying11231)" title="Ying Sheng(@ying11231)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a7bb1205c9fc457ca7a4cd15cde15de9" />
+      <outline text="Yume_X(@yume_arasaki)" title="Yume_X(@yume_arasaki)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/44785f8bae4f4ebe9bdf0e389336559d" />
+      <outline text="Z.ai(@ChatGLM)" title="Z.ai(@ChatGLM)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4c644714dc744fd78ff5b486baea7203" />
+      <outline text="Zara Zhang(@zarazhangrui)" title="Zara Zhang(@zarazhangrui)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5db2db649cb44ba8a964bed0f6e91222" />
+      <outline text="ℏεsam(@Hesamation)" title="ℏεsam(@Hesamation)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c95cc354867e4ed4940467a06d177cac" />
+      <outline text="傅盛(@FuSheng_0306)" title="傅盛(@FuSheng_0306)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/32e92127f6b24822b5d7693251162ffd" />
+      <outline text="凡人小北(@frxiaobei)" title="凡人小北(@frxiaobei)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a8e66d9b321c408a8a10b937093a0bc7" />
+      <outline text="向阳乔木(@vista8)" title="向阳乔木(@vista8)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9de19c78f7454ad08c956c1a00d237fe" />
+      <outline text="喵总研究所(@Maxdkhye)" title="喵总研究所(@Maxdkhye)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2df6343ce5f74d5881c1175507e06158" />
+      <outline text="姚金刚(@yaojingang)" title="姚金刚(@yaojingang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/eb48227d744f4d1e82df6eed65f6588a" />
+      <outline text="孙小画(@huagechen)" title="孙小画(@huagechen)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b0d411be6c3d4f00b020da3fe80280a5" />
+      <outline text="宝玉(@dotey)" title="宝玉(@dotey)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/97f1484ae48c430fbbf3438099743674" />
+      <outline text="小互(@xiaohu)" title="小互(@xiaohu)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/74e542992cf7441390c708f5601071d4" />
+      <outline text="山景城小路(@Zen_with_AI)" title="山景城小路(@Zen_with_AI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a6885249a511494e8365a0c2047f3213" />
+      <outline text="弱智吧太守(@IntimacyLabX)" title="弱智吧太守(@IntimacyLabX)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f01465bcdff341a7a6a29dce361f4a1f" />
+      <outline text="数字生命卡兹克(@Khazix0918)" title="数字生命卡兹克(@Khazix0918)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7a9955909da04c628fd0ee21203dcab5" />
+      <outline text="曾哥聊 AI商业(@zengge1984)" title="曾哥聊 AI商业(@zengge1984)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/abd58f91f290407789069139bd1fc347" />
+      <outline text="月无关 | 0xKyne(@0xkyne)" title="月无关 | 0xKyne(@0xkyne)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/729d43708ada4d0fbd39f49f947da45e" />
+      <outline text="李继刚(@lijigang)" title="李继刚(@lijigang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ca2fa444b6ea4b8b974fe148056e497a" />
+      <outline text="林亦LYi(@linyiLYi)" title="林亦LYi(@linyiLYi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/92c3452d7991425593680f13adb22b90" />
+      <outline text="歸藏(guizang.ai)(@op7418)" title="歸藏(guizang.ai)(@op7418)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9" />
+      <outline text="泊舟(@bozhou_ai)" title="泊舟(@bozhou_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5f0c63aba1754ccb91934b73a778a046" />
+      <outline text="秀儿哥(@LiuGuang710820)" title="秀儿哥(@LiuGuang710820)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/40aabc36be4046a5880251336abf0729" />
+      <outline text="花叔(@AlchainHust)" title="花叔(@AlchainHust)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fd7d3d8318984e158caa7e34c00234a1" />
+      <outline text="苍何(@canghecode)" title="苍何(@canghecode)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8242cca0a368489984c4e2aefa0477e9" />
+      <outline text="陈芊芊(@ruyi3699)" title="陈芊芊(@ruyi3699)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/7f6f6e6a46f74696a110778d94afe24b" />
+      <outline text="🚨 AI News | TestingCatalog(@testingcatalog)" title="🚨 AI News | TestingCatalog(@testingcatalog)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5ceeadad8dde456e9d2664856310c0a3" />
+    </outline>
+    <outline text="YouTube" title="YouTube">
+      <outline text="Aakash Gupta" title="Aakash Gupta" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsHBhXybRz2CCfpU0hWp7ow" />
+      <outline text="AI Engineer" title="AI Engineer" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA" />
+      <outline text="AI Explained" title="AI Explained" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw" />
+      <outline text="AI Master" title="AI Master" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC0yHbz4OxdQFwmVX2BBQqLg" />
+      <outline text="AI Search" title="AI Search" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCIgnGlGkVRhd4qNFcEwLL4A" />
+      <outline text="AI Systems Decoded" title="AI Systems Decoded" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCoX2uxEyTbxF9G4K29qoHBA" />
+      <outline text="AICodeKing" title="AICodeKing" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw" />
+      <outline text="AI学长小林" title="AI学长小林" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXYvWkR9LAOsOZjYhghDiXw" />
+      <outline text="AI老腊肉" title="AI老腊肉" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC1mtEyiz6XTac5KHvUifIWQ" />
+      <outline text="Anthropic" title="Anthropic" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA" />
+      <outline text="Asianometry" title="Asianometry" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC1LpsuAUaKoMzzJSEt5WImw" />
+      <outline text="AssemblyAI" title="AssemblyAI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCtatfZMf-8EkIwASXM4ts0A" />
+      <outline text="Better Stack" title="Better Stack" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCkVfrGwV-iG9bSsgCbrNPxQ" />
+      <outline text="Blender Studio" title="Blender Studio" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCz75RVbH8q2jdBJ4SnwuZZQ" />
+      <outline text="Claude" title="Claude" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg" />
+      <outline text="Cognitive Revolution" title="Cognitive Revolution" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCjNRVMBVI30Sak_p6HRWhIA" />
+      <outline text="Dwarkesh Patel" title="Dwarkesh Patel" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA" />
+      <outline text="Every" title="Every" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCjIMtrzxYc0lblGhmOgC_CA" />
+      <outline text="Futurepedia" title="Futurepedia" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC_RovKmk0OCbuZjA8f08opw" />
+      <outline text="Google DeepMind" title="Google DeepMind" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A" />
+      <outline text="How I AI" title="How I AI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCRYY7IEbkHLH_ScJCu9eWDQ" />
+      <outline text="Hugging Face" title="Hugging Face" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w" />
+      <outline text="Hung-yi Lee" title="Hung-yi Lee" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC2ggjtuuWvxrHHHiaDH1dlQ" />
+      <outline text="Joe Lonsdale" title="Joe Lonsdale" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJEDniyP_YtcsXikBELqicw" />
+      <outline text="LangChain" title="LangChain" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCC-lyoTfSrcJzA1ab3APAgw" />
+      <outline text="Last Week in AI" title="Last Week in AI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCKARTq-t5SPMzwtft8FWwnA" />
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCxBcwypKK-W3GHd_RZ9FZrQ" />
+      <outline text="leerob" title="leerob" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZMli3czZnd1uoc1ShTouQw" />
+      <outline text="Lex Clips" title="Lex Clips" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJIfeSCssxSC_Dhc5s7woww" />
+      <outline text="Liam Ottley" title="Liam Ottley" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCui4jxDaMb53Gdh-AZUTPAg" />
+      <outline text="Machine Learning Street Talk" title="Machine Learning Street Talk" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ" />
+      <outline text="Matt Wolfe" title="Matt Wolfe" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g" />
+      <outline text="Matthew Berman" title="Matthew Berman" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA" />
+      <outline text="MLCommons 视频" title="MLCommons 视频" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC5NIxMcPJin241ZZKxQwGkQ" />
+      <outline text="Nick Saraev" title="Nick Saraev" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA" />
+      <outline text="No Priors" title="No Priors" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCSI7h9hydQ40K5MJHnCrQvw" />
+      <outline text="NVIDIA Developer" title="NVIDIA Developer" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw" />
+      <outline text="OpenAI" title="OpenAI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A" />
+      <outline text="OtterlyAI · YouTube" title="OtterlyAI · YouTube" type="rss" xmlUrl="https://rsshub.bestblogs.dev/youtube/channel/UCI1Mpg5-lQV3ClFVTCMXcIQ" />
+      <outline text="Palisade Research" title="Palisade Research" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCVQ5XHD6CFcCT13xNhlZRmg" />
+      <outline text="Prompt Engineering" title="Prompt Engineering" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCDq7SjbgRKty5TgGafW8Clg" />
+      <outline text="PyTorch" title="PyTorch" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWXI5YeOsh03QvJ59PMaXFw" />
+      <outline text="Riley Brown" title="Riley Brown" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMcoud_ZW7cfxeIugBflSBw" />
+      <outline text="Search Engine Land · YouTube" title="Search Engine Land · YouTube" type="rss" xmlUrl="https://rsshub.bestblogs.dev/youtube/channel/UC0qff1AEZqSogEm3JZSMPOQ" />
+      <outline text="Siraj Raval" title="Siraj Raval" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWN3xxRkmTPmbKwht9FuE5A" />
+      <outline text="Stanford HAI" title="Stanford HAI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChugFTK0KyrES9terTid8vA" />
+      <outline text="StatQuest with Josh Starmer" title="StatQuest with Josh Starmer" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCtYLUTtgS3k1Fg4y5tAhLbw" />
+      <outline text="Tech With Tim" title="Tech With Tim" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4JX40jDee_tINbkjycV4Sg" />
+      <outline text="The AI Advantage" title="The AI Advantage" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ" />
+      <outline text="The Stack" title="The Stack" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCjete_rlEo4zKvkzJNCMzsA" />
+      <outline text="Tina Huang" title="Tina Huang" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC2UXDak6o7rBm23k3Vv5dww" />
+      <outline text="Two Minute Papers" title="Two Minute Papers" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg" />
+      <outline text="Unsupervised Learning: Redpoint's AI Podcast" title="Unsupervised Learning: Redpoint's AI Podcast" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCUl-s_Vp-Kkk_XVyDylNwLA" />
+      <outline text="Wes Roth" title="Wes Roth" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCqcbQf6yw5KzRoDDcZ_wBSw" />
+      <outline text="Yannic Kilcher" title="Yannic Kilcher" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZHmQk67mSJgfCCTn7xBfew" />
+      <outline text="晓辉博士" title="晓辉博士" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCIFQugnADjlmYuOn9PkcB2A" />
+      <outline text="智用AI" title="智用AI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXVtrUdrtCNn9uVu6RNYtjQ" />
+      <outline text="最佳拍档" title="最佳拍档" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCGWYKICLOE8Wxy7q3eYXmPA" />
+      <outline text="畅的科技工坊" title="畅的科技工坊" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCqSM1n2m0HJrqpvaG64SiuA" />
+      <outline text="课代表立正" title="课代表立正" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC_5lJHgnMP_lb_VpIiXV0hQ" />
+      <outline text="跟李沐学AI" title="跟李沐学AI" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC8WCW6C3BWLKSZ5cMzD8Gyw" />
+    </outline>
+    <outline text="B 站 / Bilibili" title="B 站 / Bilibili">
+      <outline text="Agent黄叔" title="Agent黄叔" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/25591280/0" />
+      <outline text="二次元的Datawhale" title="二次元的Datawhale" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/431850986/0" />
+      <outline text="千问大模型" title="千问大模型" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/3546791320488658/0" />
+      <outline text="古月居GYH" title="古月居GYH" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/386919562/0" />
+      <outline text="同济子豪兄" title="同济子豪兄" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1900783/0" />
+      <outline text="图灵的猫" title="图灵的猫" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/371846699/0" />
+      <outline text="数字生命卡兹克" title="数字生命卡兹克" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/313468110/0" />
+      <outline text="昇腾小AI" title="昇腾小AI" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1793440981/0" />
+      <outline text="李自然说" title="李自然说" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/39089748/0" />
+      <outline text="歸藏的AI工具箱" title="歸藏的AI工具箱" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1741797/0" />
+      <outline text="秋葉aaaki" title="秋葉aaaki" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/12566101/0" />
+      <outline text="稚晖君" title="稚晖君" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/20259914/0" />
+    </outline>
+    <outline text="小宇宙 / Xiaoyuzhou" title="小宇宙 / Xiaoyuzhou">
+      <outline text="AI炼金术" title="AI炼金术" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/63e9ef4de99bdef7d39944c8" />
+      <outline text="Next Token | 词元之外" title="Next Token | 词元之外" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6a9956fafbb9512fc83ddbb5" />
+      <outline text="人民公园说AI" title="人民公园说AI" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/65257ff6e8ce9deaf70a65e9" />
+      <outline text="十字路口Crossing" title="十字路口Crossing" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/60502e253c92d4f62c2a9577" />
+      <outline text="技术有下文" title="技术有下文" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6adaced9892538bc3826cc39" />
+      <outline text="白杨SEO的播客" title="白杨SEO的播客" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6468e0c10d48e8346a3f07c1" />
+    </outline>
+  </body>
+</opml>

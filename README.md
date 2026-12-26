@@ -3,11 +3,9 @@
 > **Discover content truly worth your time.**  
 > 发现真正适合你的高质量内容 —— BestBlogs 是 AI 驱动的私人阅读助手。
 
-BestBlogs 专注高质量内容的采集、精选与个人阅读，帮你发现值得读的文章、播客和视频，并持续开放面向开发者的能力（RSS / OpenAPI / CLI / Skills）；[读见](https://dujian.net/about)是 BestBlogs 出品的兴趣阅读平台，把你关心的话题持续整理成专栏。
+BestBlogs 帮你从 RSS、Newsletter、X、YouTube 和播客中发现值得读的中英文内容。你可以关注来源、定制早报，也可以通过 [RSS 订阅包](./opml/README.md)、OpenAPI、CLI 和 Skills 把内容接入自己的工具。
 
-你可以先读《BestBlogs AI 早报》和《BestBlogs 精选周刊》的往期，喜欢再订阅。使用读见 Pro 还可以定制私人专栏，试读样刊后再启用。两站共用账号和 Pro 权益，需分别登录。
-
-BestBlogs 支持 RSS、Newsletter、Twitter、YouTube 和播客，提供中英文内容。
+想长期跟进一个话题？在 BestBlogs 出品的 **[读见网（dujian.net）](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-intro)**，你可以免费读公开专栏，或用 Pro 把自己的阅读偏好写成一份定期更新的私人专栏。
 
 <p align="center">
   <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 打开 BestBlogs →</b></a> &nbsp;·&nbsp;
@@ -17,7 +15,7 @@ BestBlogs 支持 RSS、Newsletter、Twitter、YouTube 和播客，提供中英�
   <a href="./README.en.md"><b>English</b></a>
 </p>
 
-![首页](./images/homepage.png)
+![BestBlogs 首页](./images/homepage.png)
 
 ---
 
@@ -74,42 +72,25 @@ BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端�
 | **沉浸式翻译** | 中英双向 + 文章 / 推文 / 播客 / 视频全类型支持 |
 | **可解释画像** | 兴趣偏好由显式行为驱动（关注 / 阅读 / Domain 自定义篇数），不开放手动调权 |
 
-### 产品截图
-
-**公共策展层**
-
-![BestBlogs AI 早报](./images/public_daily_brief.png)
-
-![内容广场](./images/explore_contents.png)
-
-![主题解读](./images/topics.png)
-
-**我的空间（Pro）**
-
-![我的早报](./images/my_daily_brief.png)
-
-![我的关注](./images/my_following.png)
-
 ---
 
-## 3. 读见（dujian.net）：BestBlogs 出品的兴趣阅读平台
+## 3. 读见网（dujian.net）让你持续跟进一个话题
 
-> **读你关心的，见识新的世界。**  
-> 读见是一个**兴趣阅读平台**，用 AI 按主题持续选编内容。读者可以订阅公开专栏，也可以按自己的喜好定制私人专栏。
+> 读你关心的，见识新的世界。
 
-2026 年 10 月，我们上线了面向专栏阅读的新产品 **[读见（dujian.net）](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-section)**（微信服务号「读见网」）。把两个产品放在一起看，分工清晰互补：
+在 [读见](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-section)，一份专栏可以围绕一个具体问题持续选文。比如，你想了解开发团队怎样在真实项目里使用 AI，可以从首页的「AI 编程实践参考」开始，写下这样的偏好。
 
-| 产品 | 定位与职责 | 核心形态 |
-|---|---|---|
-| **BestBlogs**（[bestblogs.dev](https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-bb)） | **AI 驱动的私人阅读助手**——专注高质量内容的采集与精选、跨语言阅读理解与个人早报，并持续开放面向开发者的能力 | 公共策展、我的空间、AI 伴读与沉浸式翻译、RSS / OpenAPI / CLI / Skills |
-| **读见**（[dujian.net](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dual-site-dujian)） | **兴趣阅读平台**——把你关心的话题做成持续更新的专栏，让认真阅读与分享的人相遇 | 公开专栏（日报 / 周刊 / 月刊）、私人专栏（读见 Pro）、主理人工作台与订阅更新 |
+> 我想看工程师在项目中用 AI 写代码、做评审和补测试的经验。优先选有代码示例和失败复盘的文章，少看产品发布消息。
 
-### 在读见能做什么
+读见会根据你的偏好整理一份样刊。读过之后，你可以调整方向和来源，满意再启用。
 
-- **订阅公开专栏（免费）**：读见协助整理候选，不同领域的主理人审稿把关。无需订阅即可先读往期，喜欢再订阅。《BestBlogs AI 早报》与《BestBlogs 精选周刊》也已同步入驻读见专栏。→ [浏览公开专栏](https://dujian.net/columns?utm_source=github&utm_medium=readme&utm_campaign=dujian-columns)
-- **定制私人专栏（读见 Pro）**：写下你长期关心的主题、想多读的内容与偏好的来源，先试读样刊、满意再启用。后续按你的阅读和反馈持续选编更新。→ [了解读见](https://dujian.net/about?utm_source=github&utm_medium=readme&utm_campaign=dujian-about)
-- **成为专栏主理人**：无论大众议题还是小众热爱，你都可以围绕自己喜欢的话题办一份专栏——AI 按期整理备稿，每期由你挑文定序再发布，找到志同道合的读者。→ [阅读《做 BestBlogs 的第三年，想给你写封信》](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=reader-letter)
-- **账号与 Pro 权益互通**：直接使用原有 BestBlogs 账号即可登录读见，无需重复注册；有效 Pro 权益在两站通用，各自维护登录态。
+[![读见网首页，展示私人专栏选题示例和免费公开专栏](./images/dujian-home.png)](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-homepage)
+
+- **先读公开专栏**。到[发现专栏](https://dujian.net/columns?utm_source=github&utm_medium=readme&utm_campaign=dujian-columns)翻看《BestBlogs AI 早报》《BestBlogs 精选周刊》等往期内容，喜欢就免费订阅。
+- **定制私人专栏**。用[读见 Pro](https://dujian.net/membership?utm_source=github&utm_medium=readme&utm_campaign=dujian-pro)选择主题和偏好的来源，按自己的阅读节奏收取新一期。
+- **成为主理人**。私人专栏可以申请公开。通过审核并确认公开后，AI 协助备稿，每期由你挑选、排序和发布。[了解读见的由来](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=reader-letter)
+
+BestBlogs 和读见共用账号和 Pro 权益，在两站分别登录即可。也可以在微信搜索服务号「读见网」。
 
 ---
 
@@ -163,8 +144,6 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 每周五发送 **BestBlogs 精选周刊（BestBlogs Weekly）**，由 AI 初评 + 编辑精审形成本周高质量内容合集，覆盖图文、邮件、图文精读、播客四种形态 → [浏览往期](https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=newsletter-section)
 
-![BestBlogs 精选周刊](./images/newsletters.png)
-
 ---
 
 ## 7. RSS 订阅
@@ -185,15 +164,20 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 ### RSS 订阅下载
 
-清单更新于 2026 年 12 月 22 日。打开下表中的文件，点击 **Download raw file**，即可导入 RSS 阅读器。各清单包含部分相同地址，按需选择一份导入，或使用阅读器的去重功能。
+2026 年 12 月 26 日更新。第一次使用可以先导入 [36 个精选来源](./opml/bestblogs_starter.opml)，也可以下载[完整订阅包（3,257 个来源）](./opml/bestblogs_public_rss.opml)，或[按主题、平台、内容类型和语言挑选](./opml/README.md)。
 
-| 文件 | 数量 | 收录范围 |
-|---|---:|---|
-| [微信公众号全量 OPML](./opml/bestblogs_wechat2rss_opml_all.opml) | 660 | Wechat2RSS 当前提供的全部公众号 |
-| [BestBlogs 网站公开 RSS](./opml/bestblogs_public_rss.opml) | 2305 | 可导出的已启用公开源，按文章、播客、视频和 X / Twitter 分组 |
-| [小宇宙播客](./opml/bestblogs_podcast_opml_all.opml) | 80 | BestBlogs 上的小宇宙订阅源 |
-| [YouTube 频道](./opml/bestblogs_youtube_opml_all.opml) | 173 | BestBlogs 上的 YouTube 订阅源 |
-| [B 站频道](./opml/bestblogs_bilibili_opml_all.opml) | 60 | 核对时能直接读取 RSS 的 B 站投稿频道 |
+打开文件后点击 **Download raw file**，再将 OPML 导入 RSS 阅读器。完整订阅包已包含下表各平台的来源。
+
+| 来源 | 数量 |
+|---|---:|
+| [网站与独立播客](./opml/platforms/web.opml) | 1,563 |
+| [在用公众号](./opml/platforms/wechat.opml) | 671 |
+| [X / Twitter](./opml/platforms/x.opml) | 530 |
+| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 |
+| [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
+| [小宇宙](./opml/bestblogs_podcast_opml_all.opml) | 106 |
+
+另存 [Wechat2RSS 上游原始清单](./opml/bestblogs_wechat2rss_opml_all.opml)，含 2026 年 12 月 22 日的 660 个公众号，与在用公众号清单有重叠。
 
 ### 早期精选订阅清单
 

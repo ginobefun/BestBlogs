@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>BestBlogs · Korean</title>
+  </head>
+  <body>
+    <outline text="벤처스퀘어" title="벤처스퀘어" type="rss" xmlUrl="https://www.venturesquare.net/feed" />
+  </body>
+</opml>

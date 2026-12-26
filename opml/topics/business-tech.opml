@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>BestBlogs · Business &amp; Technology</title>
+  </head>
+  <body>
+    <outline text="网站与独立播客 / Web &amp; independent podcasts" title="网站与独立播客 / Web &amp; independent podcasts">
+      <outline text="100 Founders" title="100 Founders" type="rss" xmlUrl="https://www.100founders.ai/feed" />
+      <outline text="36氪" title="36氪" type="rss" xmlUrl="https://rsshub.bestblogs.dev/36kr/hot-list" />
+      <outline text="3:16" title="3:16" type="rss" xmlUrl="https://www.3-16am.co.uk/rss.xml" />
+      <outline text="[Inside] Jobs" title="[Inside] Jobs" type="rss" xmlUrl="https://bryanzaslow.substack.com/feed" />
+      <outline text="a16z Frontier" title="a16z Frontier" type="rss" xmlUrl="https://a16zfrontier.substack.com/feed" />
+      <outline text="About Amazon" title="About Amazon" type="rss" xmlUrl="https://www.aboutamazon.com/rss/feed.rss" />
+      <outline text="Accidental Tech Podcast" title="Accidental Tech Podcast" type="rss" xmlUrl="https://atp.fm/rss" />
+      <outline text="Analog(ue)" title="Analog(ue)" type="rss" xmlUrl="https://www.relay.fm/analogue/feed" />
+      <outline text="Andrew Lu on global semis and techs" title="Andrew Lu on global semis and techs" type="rss" xmlUrl="https://andrewhclu.substack.com/feed" />
+      <outline text="Andrew Yeung's Newsletter" title="Andrew Yeung's Newsletter" type="rss" xmlUrl="https://www.andrew.today/feed" />
+      <outline text="Anil Dash" title="Anil Dash" type="rss" xmlUrl="https://www.anildash.com/feed.xml" />
+      <outline text="Antoine Buteau" title="Antoine Buteau" type="rss" xmlUrl="https://www.antoinebuteau.com/rss/" />
+      <outline text="artivio.eu" title="artivio.eu" type="rss" xmlUrl="https://artivio.eu/feed" />
+      <outline text="BetaNews" title="BetaNews" type="rss" xmlUrl="https://betanews.com/feed" />
+      <outline text="Big Think Business" title="Big Think Business" type="rss" xmlUrl="https://bigthinkbusiness.substack.com/feed" />
+      <outline text="Blog - Under30CEO" title="Blog - Under30CEO" type="rss" xmlUrl="https://www.under30ceo.com/category/blog/feed/" />
+      <outline text="Blog Posts - SaaS Capital" title="Blog Posts - SaaS Capital" type="rss" xmlUrl="https://www.saas-capital.com/blog-posts/feed/" />
+      <outline text="Blog – Hackaday" title="Blog – Hackaday" type="rss" xmlUrl="http://www.hackaday.com/rss.xml" />
+      <outline text="Brand &amp; Capture" title="Brand &amp; Capture" type="rss" xmlUrl="https://www.kunocreative.com/blog/rss.xml" />
+      <outline text="Brand Tribe" title="Brand Tribe" type="rss" xmlUrl="https://brandtribe.club/feed" />
+      <outline text="CIO" title="CIO" type="rss" xmlUrl="https://www.cio.com/feed/" />
+      <outline text="Clockwise" title="Clockwise" type="rss" xmlUrl="https://www.relay.fm/clockwise/feed" />
+      <outline text="Construction Physics" title="Construction Physics" type="rss" xmlUrl="https://www.construction-physics.com/feed" />
+      <outline text="Contrary Research" title="Contrary Research" type="rss" xmlUrl="https://contraryresearch.substack.com/feed" />
+      <outline text="Crawling Mondays · 播客" title="Crawling Mondays · 播客" type="rss" xmlUrl="https://anchor.fm/s/216cdab0/podcast/rss" />
+      <outline text="David Teten" title="David Teten" type="rss" xmlUrl="https://teten.com/feed/" />
+      <outline text="Derek Thompson" title="Derek Thompson" type="rss" xmlUrl="https://www.derekthompson.org/feed" />
+      <outline text="E-Commerce Innovator’s Journal" title="E-Commerce Innovator’s Journal" type="rss" xmlUrl="https://ecommerceinnovators.substack.com/feed" />
+      <outline text="e27" title="e27" type="rss" xmlUrl="https://e27.co/index_wp.php/feed/" />
+      <outline text="Ecom Circle" title="Ecom Circle" type="rss" xmlUrl="https://ecommercecircle.substack.com/feed" />
+      <outline text="Ed Zitron" title="Ed Zitron" type="rss" xmlUrl="https://www.wheresyoured.at/rss" />
+      <outline text="Elad Blog" title="Elad Blog" type="rss" xmlUrl="https://blog.eladgil.com/feed" />
+      <outline text="Entrepreneur Resources" title="Entrepreneur Resources" type="rss" xmlUrl="https://feeds.feedburner.com/EntrepreneurResourcesSmallBusinessBlog" />
+      <outline text="Eric Migicovsky's Blog" title="Eric Migicovsky's Blog" type="rss" xmlUrl="https://ericmigi.com/rss.xml" />
+      <outline text="Euro SaaS Edge" title="Euro SaaS Edge" type="rss" xmlUrl="https://www.eurosaasedge.com/feed" />
+      <outline text="Everywhere VC" title="Everywhere VC" type="rss" xmlUrl="https://ideas.everywhere.vc/feed" />
+      <outline text="Feld Thoughts" title="Feld Thoughts" type="rss" xmlUrl="https://feld.com/feed" />
+      <outline text="Filter Coffee" title="Filter Coffee" type="rss" xmlUrl="https://filtercoffee.substack.com/feed" />
+      <outline text="First Round Review" title="First Round Review" type="rss" xmlUrl="https://review.firstround.com/articles/rss/" />
+      <outline text="Founder Fridays" title="Founder Fridays" type="rss" xmlUrl="https://www.founderfridays.co/feed" />
+      <outline text="FreightWaves" title="FreightWaves" type="rss" xmlUrl="https://www.freightwaves.com/feed" />
+      <outline text="Gizmodo" title="Gizmodo" type="rss" xmlUrl="https://gizmodo.com/rss" />
+      <outline text="Google Search Status Dashboard" title="Google Search Status Dashboard" type="rss" xmlUrl="https://status.search.google.com/en/feed.atom" />
+      <outline text="Growth Memo" title="Growth Memo" type="rss" xmlUrl="https://www.growth-memo.com/feed" />
+      <outline text="Growth Unhinged" title="Growth Unhinged" type="rss" xmlUrl="https://www.growthunhinged.com/feed" />
+      <outline text="GSQi · Glenn Gabe" title="GSQi · Glenn Gabe" type="rss" xmlUrl="https://www.gsqi.com/marketing-blog/feed/" />
+      <outline text="GTM Insights by Syntra" title="GTM Insights by Syntra" type="rss" xmlUrl="https://insights.syntra.swiss/feed" />
+      <outline text="HRV4Training's Substack" title="HRV4Training's Substack" type="rss" xmlUrl="https://hrv4training.substack.com/feed" />
+      <outline text="Humble Beginning Stories" title="Humble Beginning Stories" type="rss" xmlUrl="https://www.hbsblog.ca/blog-feed.xml" />
+      <outline text="Hunter Walk" title="Hunter Walk" type="rss" xmlUrl="https://hunterwalk.com/feed/" />
+      <outline text="iAFRICA" title="iAFRICA" type="rss" xmlUrl="https://iafrica.substack.com/feed" />
+      <outline text="Implications" title="Implications" type="rss" xmlUrl="https://www.implications.com/feed" />
+      <outline text="Inc.com" title="Inc.com" type="rss" xmlUrl="https://www.inc.com/rss/" />
+      <outline text="Inc42 Media" title="Inc42 Media" type="rss" xmlUrl="https://inc42.com/feed/" />
+      <outline text="Influencer Marketing Blog | CreatorIQ" title="Influencer Marketing Blog | CreatorIQ" type="rss" xmlUrl="https://www.creatoriq.com/blog/rss.xml" />
+      <outline text="Inside Sales Experts Blog" title="Inside Sales Experts Blog" type="rss" xmlUrl="https://blog.bridgegroupinc.com/rss.xml" />
+      <outline text="iPullRank Blog" title="iPullRank Blog" type="rss" xmlUrl="https://ipullrank.com/feed/" />
+      <outline text="IT Brief New Zealand" title="IT Brief New Zealand" type="rss" xmlUrl="https://itbrief.co.nz/feed" />
+      <outline text="Jared Franklin" title="Jared Franklin" type="rss" xmlUrl="https://www.jaredfranklin.com/rss/" />
+      <outline text="Keygen Blog" title="Keygen Blog" type="rss" xmlUrl="https://keygen.sh/blog/feed.xml" />
+      <outline text="koukyo." title="koukyo." type="rss" xmlUrl="https://koukyo.site/rss.xml" />
+      <outline text="Leo's 兩分錢" title="Leo's 兩分錢" type="rss" xmlUrl="https://leointech.substack.com/feed" />
+      <outline text="Letters from The Fort" title="Letters from The Fort" type="rss" xmlUrl="https://lettersfromthefort.substack.com/feed" />
+      <outline text="Madrona" title="Madrona" type="rss" xmlUrl="https://www.madrona.com/feed" />
+      <outline text="Marie Haynes Blog" title="Marie Haynes Blog" type="rss" xmlUrl="https://www.mariehaynes.com/feed/" />
+      <outline text="Mediabistro" title="Mediabistro" type="rss" xmlUrl="https://mediabistro.substack.com/feed" />
+      <outline text="MIT Sloan Management Review" title="MIT Sloan Management Review" type="rss" xmlUrl="https://sloanreview.mit.edu/feed/" />
+      <outline text="MIT Technology Review" title="MIT Technology Review" type="rss" xmlUrl="https://www.technologyreview.com/feed/" />
+      <outline text="MyWifeQuitHerJob.com" title="MyWifeQuitHerJob.com" type="rss" xmlUrl="https://mywifequitherjob.com/feed/" />
+      <outline text="National Venture Capital Association – NVCA" title="National Venture Capital Association – NVCA" type="rss" xmlUrl="https://nvca.org/feed/" />
+      <outline text="Nature" title="Nature" type="rss" xmlUrl="https://www.nature.com/nature.rss" />
+      <outline text="Neuron" title="Neuron" type="rss" xmlUrl="http://www.cell.com/neuron/inpress.rss" />
+      <outline text="Not Another CEO" title="Not Another CEO" type="rss" xmlUrl="https://notanotherceo.substack.com/feed" />
+      <outline text="Not Boring" title="Not Boring" type="rss" xmlUrl="https://www.notboring.co/feed" />
+      <outline text="Off the Grid by Planoly" title="Off the Grid by Planoly" type="rss" xmlUrl="https://planoly.substack.com/feed" />
+      <outline text="Override Newsletter" title="Override Newsletter" type="rss" xmlUrl="https://newsletter.ovr.vc/feed" />
+      <outline text="Paul Graham - Essays" title="Paul Graham - Essays" type="rss" xmlUrl="https://rsshub.bestblogs.dev/paulgraham" />
+      <outline text="PetaPixel" title="PetaPixel" type="rss" xmlUrl="https://petapixel.com/feed/" />
+      <outline text="Pluralistic · Cory Doctorow" title="Pluralistic · Cory Doctorow" type="rss" xmlUrl="https://pluralistic.net/feed/" />
+      <outline text="Popular Science" title="Popular Science" type="rss" xmlUrl="https://www.popsci.com/arcio/rss/" />
+      <outline text="PPC Land" title="PPC Land" type="rss" xmlUrl="https://ppc.land/rss/" />
+      <outline text="Quanta Magazine" title="Quanta Magazine" type="rss" xmlUrl="http://www.quantamagazine.org/feed/" />
+      <outline text="ReadWrite" title="ReadWrite" type="rss" xmlUrl="https://readwrite.com/feed/" />
+      <outline text="Research &amp; Development World" title="Research &amp; Development World" type="rss" xmlUrl="https://www.rdworldonline.com/feed/" />
+      <outline text="SaaS Mag" title="SaaS Mag" type="rss" xmlUrl="https://www.saasmag.com/feed/" />
+      <outline text="Science Magazine · Scienmag" title="Science Magazine · Scienmag" type="rss" xmlUrl="https://scienmag.com/feed/" />
+      <outline text="Scientific Inquirer" title="Scientific Inquirer" type="rss" xmlUrl="https://scientificinquirer.com/feed/" />
+      <outline text="SciTechDaily" title="SciTechDaily" type="rss" xmlUrl="https://scitechdaily.com/feed/" />
+      <outline text="Search Engine Journal · SEO" title="Search Engine Journal · SEO" type="rss" xmlUrl="https://www.searchenginejournal.com/category/seo/feed/atom/" />
+      <outline text="Search Engine Roundtable" title="Search Engine Roundtable" type="rss" xmlUrl="https://www.seroundtable.com/index.xml" />
+      <outline text="Search Off the Record" title="Search Off the Record" type="rss" xmlUrl="https://search-off-the-record.libsyn.com/rss" />
+      <outline text="Search with Candour" title="Search with Candour" type="rss" xmlUrl="https://anchor.fm/s/9bf6644/podcast/rss" />
+      <outline text="SEMIVISION @_@" title="SEMIVISION @_@" type="rss" xmlUrl="https://tspasemiconductor.substack.com/feed" />
+      <outline text="Sequoia Capital" title="Sequoia Capital" type="rss" xmlUrl="https://sequoiacap.com/feed/" />
+      <outline text="Seth's Blog" title="Seth's Blog" type="rss" xmlUrl="https://seths.blog/feed/" />
+      <outline text="SiliconANGLE" title="SiliconANGLE" type="rss" xmlUrl="https://siliconangle.com/feed/" />
+      <outline text="SISTRIX Blog" title="SISTRIX Blog" type="rss" xmlUrl="https://www.sistrix.com/feed/" />
+      <outline text="Six Colors" title="Six Colors" type="rss" xmlUrl="http://feedpress.me/sixcolors" />
+      <outline text="Slashdot" title="Slashdot" type="rss" xmlUrl="https://rss.slashdot.org/Slashdot/slashdotMain" />
+      <outline text="Smart Passive Income Podcast" title="Smart Passive Income Podcast" type="rss" xmlUrl="https://rss.art19.com/smart-passive-income-podcast" />
+      <outline text="Space Ambition" title="Space Ambition" type="rss" xmlUrl="https://spaceambition.substack.com/feed" />
+      <outline text="Space.com" title="Space.com" type="rss" xmlUrl="https://www.space.com/feeds/all" />
+      <outline text="StartUp 101" title="StartUp 101" type="rss" xmlUrl="https://startup101.com/feed/" />
+      <outline text="Startup Stories - Mixergy" title="Startup Stories - Mixergy" type="rss" xmlUrl="https://feeds.feedburner.com/Mixergy-main-podcast" />
+      <outline text="Stay SaaSy" title="Stay SaaSy" type="rss" xmlUrl="https://blog.staysaasy.com/feed" />
+      <outline text="Steph The Founder" title="Steph The Founder" type="rss" xmlUrl="https://stephmui.substack.com/feed" />
+      <outline text="Steve Blank" title="Steve Blank" type="rss" xmlUrl="https://steveblank.com/feed" />
+      <outline text="Stripe Blog" title="Stripe Blog" type="rss" xmlUrl="https://stripe.com/blog/feed.rss" />
+      <outline text="SuperAngel.Fund" title="SuperAngel.Fund" type="rss" xmlUrl="https://www.superangel.blog/feed" />
+      <outline text="Supply Chain Dive" title="Supply Chain Dive" type="rss" xmlUrl="https://www.supplychaindive.com/feeds/news/" />
+      <outline text="Tanveer Naseer" title="Tanveer Naseer" type="rss" xmlUrl="http://feeds.feedburner.com/TanveerNaseer" />
+      <outline text="TBPN" title="TBPN" type="rss" xmlUrl="https://tbpn.substack.com/feed" />
+      <outline text="Tech.eu" title="Tech.eu" type="rss" xmlUrl="https://tech.eu/feed/" />
+      <outline text="TechCabal" title="TechCabal" type="rss" xmlUrl="https://techcabal.com/feed/" />
+      <outline text="Techstrong TV" title="Techstrong TV" type="rss" xmlUrl="https://techstrong.tv/feed.xml" />
+      <outline text="TechTarget" title="TechTarget" type="rss" xmlUrl="https://www.techtarget.com/feeds/news/" />
+      <outline text="The Art of Asking Questions" title="The Art of Asking Questions" type="rss" xmlUrl="https://www.theartofaskingquestions.com/feed" />
+      <outline text="The Big Byte" title="The Big Byte" type="rss" xmlUrl="https://thebigbyte.substack.com/feed" />
+      <outline text="The Diff" title="The Diff" type="rss" xmlUrl="https://www.thediff.co/archive/rss/" />
+      <outline text="The Duct Tape Marketing Podcast" title="The Duct Tape Marketing Podcast" type="rss" xmlUrl="https://ducttape.libsyn.com/rss" />
+      <outline text="The Founders Corner®" title="The Founders Corner®" type="rss" xmlUrl="https://www.the-founders-corner.com/feed" />
+      <outline text="The Future Does Not Fit In The Containers Of The Past" title="The Future Does Not Fit In The Containers Of The Past" type="rss" xmlUrl="https://rishad.substack.com/feed" />
+      <outline text="The GTMnow Newsletter (by GTMfund)" title="The GTMnow Newsletter (by GTMfund)" type="rss" xmlUrl="https://thegtmnewsletter.substack.com/feed" />
+      <outline text="The Ken" title="The Ken" type="rss" xmlUrl="https://the-ken.com/feed/" />
+      <outline text="The Next Billion" title="The Next Billion" type="rss" xmlUrl="https://www.mynextbillion.com/feed" />
+      <outline text="The Observation Deck" title="The Observation Deck" type="rss" xmlUrl="https://bcantrill.dtrace.org/index.xml" />
+      <outline text="The Realistic Optimist" title="The Realistic Optimist" type="rss" xmlUrl="https://www.realisticoptimist.io/rss/" />
+      <outline text="The Roots of Progress" title="The Roots of Progress" type="rss" xmlUrl="https://newsletter.rootsofprogress.org/feed" />
+      <outline text="The Side Hustle Show" title="The Side Hustle Show" type="rss" xmlUrl="https://www.sidehustlenation.com/feed/podcast/" />
+      <outline text="The Stanza" title="The Stanza" type="rss" xmlUrl="https://www.thestanzamedia.com/feed" />
+      <outline text="The Startup Junkies Podcast" title="The Startup Junkies Podcast" type="rss" xmlUrl="https://startupjunkie.libsyn.com/rss" />
+      <outline text="The Total Entrepreneurs" title="The Total Entrepreneurs" type="rss" xmlUrl="https://thetotalentrepreneurs.com/feed/" />
+      <outline text="The VC Corner" title="The VC Corner" type="rss" xmlUrl="https://www.thevccorner.com/feed" />
+      <outline text="The Vergecast" title="The Vergecast" type="rss" xmlUrl="https://feeds.megaphone.fm/vergecast" />
+      <outline text="The Weekly" title="The Weekly" type="rss" xmlUrl="https://theweeklyfromshieldadvisory.substack.com/feed" />
+      <outline text="This Week in Tech" title="This Week in Tech" type="rss" xmlUrl="https://feeds.twit.tv/twit.xml" />
+      <outline text="Underpriced Actions" title="Underpriced Actions" type="rss" xmlUrl="https://garyvee.substack.com/feed" />
+      <outline text="Venture Curator" title="Venture Curator" type="rss" xmlUrl="https://www.venturecurator.com/feed" />
+      <outline text="Vincent’s Substack" title="Vincent’s Substack" type="rss" xmlUrl="https://vincentcwyu.substack.com/feed" />
+      <outline text="VK 科技閱讀時間" title="VK 科技閱讀時間" type="rss" xmlUrl="https://vickyho.substack.com/feed" />
+      <outline text="Wavect Blog" title="Wavect Blog" type="rss" xmlUrl="https://wavect.io/blog/index.xml" />
+      <outline text="WeShine" title="WeShine" type="rss" xmlUrl="https://weshine.substack.com/feed" />
+      <outline text="What's new" title="What's new" type="rss" xmlUrl="https://terrytao.wordpress.com/feed" />
+      <outline text="Where Tech Meets Bio" title="Where Tech Meets Bio" type="rss" xmlUrl="https://www.techlifesci.com/feed" />
+      <outline text="WIRED" title="WIRED" type="rss" xmlUrl="https://www.wired.com/feed/rss" />
+      <outline text="Y Combinator Blog" title="Y Combinator Blog" type="rss" xmlUrl="https://www.ycombinator.com/blog/rss/" />
+      <outline text="Young Upstarts" title="Young Upstarts" type="rss" xmlUrl="https://www.youngupstarts.com/feed/" />
+      <outline text="YourStory" title="YourStory" type="rss" xmlUrl="https://yourstory.com/feed" />
+      <outline text="ZME Science" title="ZME Science" type="rss" xmlUrl="https://www.zmescience.com/feed/" />
+      <outline text="产学研" title="产学研" type="rss" xmlUrl="https://jscxyp.cn/feed.php" />
+      <outline text="企服科学" title="企服科学" type="rss" xmlUrl="https://qifukexue.com/feed/" />
+      <outline text="品玩 · 实时要闻" title="品玩 · 实时要闻" type="rss" xmlUrl="https://rsshub.bestblogs.dev/pingwest/status" />
+      <outline text="安東尼閱讀（超譯）筆記" title="安東尼閱讀（超譯）筆記" type="rss" xmlUrl="https://antonyreading.substack.com/feed" />
+      <outline text="少数派" title="少数派" type="rss" xmlUrl="https://sspai.com/feed" />
+      <outline text="知識倉鼠" title="知識倉鼠" type="rss" xmlUrl="https://circleghost.substack.com/feed" />
+      <outline text="經理人 Managertoday" title="經理人 Managertoday" type="rss" xmlUrl="https://rss.bnextmedia.com.tw:443/feed/managertoday/" />
+      <outline text="艾瑞网" title="艾瑞网" type="rss" xmlUrl="https://rss.aishort.top/iresearch.xml" />
+      <outline text="行銷裡的路人甲｜行銷與商業觀察" title="行銷裡的路人甲｜行銷與商業觀察" type="rss" xmlUrl="https://billy4select.substack.com/feed" />
+      <outline text="趣科技" title="趣科技" type="rss" xmlUrl="https://www.coolkeji.com/feed" />
+      <outline text="风口雷达 · 每日洞察" title="风口雷达 · 每日洞察" type="rss" xmlUrl="https://radar.huy4ng.com/rss.xml" />
+      <outline text="벤처스퀘어" title="벤처스퀘어" type="rss" xmlUrl="https://www.venturesquare.net/feed" />
+    </outline>
+    <outline text="在用公众号 / Active WeChat accounts" title="在用公众号 / Active WeChat accounts">
+      <outline text="36氪" title="36氪" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c68b58fb17ac7ae4b23c2af276cdd61c9eca1a48.xml" />
+      <outline text="36氪Pro" title="36氪Pro" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ba644d4b9fa2d3482735b9e2f838183760545a4b.xml" />
+      <outline text="42章经" title="42章经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f6694726ced4ba3d7c7cd65c6edf2160c5978387.xml" />
+      <outline text="APPSO" title="APPSO" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4ae111e5b509609a5ee96c9894f1868fbafd793e.xml" />
+      <outline text="CAST Legal国际贸易与进出口合规" title="CAST Legal国际贸易与进出口合规" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/cdb66c6cb9e012b6084abe937647682d72a1f78d.xml" />
+      <outline text="DeepTech深科技" title="DeepTech深科技" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/7229d3e3e0c59e13fb0b8b3626881488bab76156.xml" />
+      <outline text="Founder Park" title="Founder Park" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f940695505f2be1399d23cc98182297cadf6f90d.xml" />
+      <outline text="GPU那些事儿" title="GPU那些事儿" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/229b00011a7babc90b44dd766e82133bc1d97741.xml" />
+      <outline text="IPRdaily" title="IPRdaily" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c6ecba0c3cb1c05c04cd9324f8222d2dd631c46a.xml" />
+      <outline text="MacTalk" title="MacTalk" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a657b0a3a865418b8ed7c619214cd4b8c7a28218.xml" />
+      <outline text="MEMS" title="MEMS" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2fbd7050c95a55865d15c5a97db65df67b8cbf94.xml" />
+      <outline text="NE电气" title="NE电气" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/58b60e22c50c0aacc5e4252a9d10fb4e0b25f27f.xml" />
+      <outline text="PM圈子" title="PM圈子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/bf07a12ef2909114f17c6734d6c7ad166221c5e7.xml" />
+      <outline text="PriceTag发现好应用" title="PriceTag发现好应用" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/06ce06c7735de89c7c29df15c64328a034f7c25b.xml" />
+      <outline text="QTNEA世界量子科技产业集群" title="QTNEA世界量子科技产业集群" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e5c22f6df54b4241ca183ad48f00538c8107ae89.xml" />
+      <outline text="SaaS白夜行" title="SaaS白夜行" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a0f20f6277c356668a2567632a67e15b0413f395.xml" />
+      <outline text="TOSUN同星" title="TOSUN同星" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a07890cd063b58f7ac93bdcf0d45fb5ce7c94dc4.xml" />
+      <outline text="Web3天空之城" title="Web3天空之城" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6aac3cc6d4c6df6fb3f77dea4ea4ba4a2053d6e7.xml" />
+      <outline text="Z Potentials" title="Z Potentials" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c47f4bc00ea912c37b6e23b22b146db0e85b3e19.xml" />
+      <outline text="三思派" title="三思派" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6cafd8f0def3abcf9349990cf16d7ad143e74613.xml" />
+      <outline text="世界海运" title="世界海运" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ba0da0398608a503eb0c99b08c0e22bd9df03e73.xml" />
+      <outline text="中国物理学会期刊网" title="中国物理学会期刊网" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/787d5cc6dc37fb27fed941a0fbed5a0ea6531a8a.xml" />
+      <outline text="中国航务周刊" title="中国航务周刊" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ce3547292d051f209b0ca62cc3ec903064a92f6e.xml" />
+      <outline text="中国远洋海运报" title="中国远洋海运报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fbdbeb1794684e7f54a714252b2e84c8555e4cba.xml" />
+      <outline text="中电信量子" title="中电信量子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f52fa020027424152b961b5cc7461e4f70163e8f.xml" />
+      <outline text="中科院物理所" title="中科院物理所" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ac81c77745a3add18aaaae0bc5832b2f3fb81ccc.xml" />
+      <outline text="中移智库" title="中移智库" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b62a77ad982b2e3a0b5bc43764411323936ffd85.xml" />
+      <outline text="中酒传媒" title="中酒传媒" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d1bb4cdfb48da22464307dcc25b3b2f3c6748fbc.xml" />
+      <outline text="乱翻书" title="乱翻书" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/43e3aa5cabe4ae49ec50410ecefc859d4501aedf.xml" />
+      <outline text="互联网怪盗团" title="互联网怪盗团" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/59d988bead1c70401df2a3a11544e2c5d4df6dc3.xml" />
+      <outline text="亚非商务中心" title="亚非商务中心" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c8da53ae8d3dde6dc07745b07d86a956716997bc.xml" />
+      <outline text="京东零售技术" title="京东零售技术" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2be75d878b31f2f209d87e570c9e344092760d59.xml" />
+      <outline text="全国量子技术标委会" title="全国量子技术标委会" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/55918dadafe1ba4675fa8c75fd941b8c3a8f5ec9.xml" />
+      <outline text="全球技术地图" title="全球技术地图" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/36d2d4365a2c13654fc43a6ad681617be8702d7c.xml" />
+      <outline text="出口管制合规研究" title="出口管制合规研究" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b4115ab220c3a510dd2ab2c16b8c7fb75720f286.xml" />
+      <outline text="创业邦" title="创业邦" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f5e0d8e342d9e2ec5b2942f08522cfaec17acc8d.xml" />
+      <outline text="吴鲁加" title="吴鲁加" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/657f15577e56c95966cd81e48129ff9abf33ab97.xml" />
+      <outline text="哈佛商业评论" title="哈佛商业评论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/205f074dd6b962e0f4de876e9ebfe70a33bd8f66.xml" />
+      <outline text="喔家ArchiSelf" title="喔家ArchiSelf" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a68a06d7c803848f0b6fb9604fd68b3ba65e148f.xml" />
+      <outline text="国盾量子" title="国盾量子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fd75a9f6fdd733665f4cb09c236fbc19be2bb8c3.xml" />
+      <outline text="国际贸易合规观察" title="国际贸易合规观察" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/dcedc855ec8cefc1fc134dbd849cc860b2c02c17.xml" />
+      <outline text="圣邦微电子" title="圣邦微电子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/db7f0fa99b47542d8b25a3acbdea649863cfd5be.xml" />
+      <outline text="天翼智库" title="天翼智库" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/71103bf7f4d1a5b93f1368d5955933adbfe62197.xml" />
+      <outline text="奇赞" title="奇赞" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d0349da2cceb9af94b4cc64bfb1c31a33669d616.xml" />
+      <outline text="好望观察" title="好望观察" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/842c66777ac47afbd3b5d2127a9a380d6b570e08.xml" />
+      <outline text="安徽省科技厅" title="安徽省科技厅" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/05a19aa0af6929d4ba5344de4bd8cd69241738ca.xml" />
+      <outline text="小众消息" title="小众消息" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/317e436475d34a5cfdfa094e1b2cc7085413903d.xml" />
+      <outline text="少数派" title="少数派" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f0e37a7d597231efed4bf6dd05b5d904de6dbcc1.xml" />
+      <outline text="工信微报" title="工信微报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/feb71722fb0e7b8b616734953bf147e3fff5588c.xml" />
+      <outline text="巨视安防" title="巨视安防" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0430d3e95511b2acd53cda1ee0a64f2b9d91c095.xml" />
+      <outline text="差评" title="差评" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4d7f6a52a54a59a374c6710652d74aa15ee261ea.xml" />
+      <outline text="建筑科技BIMBOX" title="建筑科技BIMBOX" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5dd7dab6a13f22754d83aaf165732ed247be7551.xml" />
+      <outline text="快刀青衣" title="快刀青衣" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b528adeff7b27026e7a69163ad77f262d99b33a4.xml" />
+      <outline text="战略前沿技术" title="战略前沿技术" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c3174fe243d9a2c6f4bf8a334debc39fac1c4aee.xml" />
+      <outline text="抗量子迁移社区" title="抗量子迁移社区" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0723b2e3ddd76fd0b6de5b4394212d5fbea32ce8.xml" />
+      <outline text="数世咨询" title="数世咨询" type="rss" xmlUrl="https://wechat2rss.xlab.app/feed/9da87fba8130d0c2dc52cc45b844f045227e06a7.xml" />
+      <outline text="斯坦福社会创新评论" title="斯坦福社会创新评论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/176467712d648b3d629e9a5c229630883cd16eb7.xml" />
+      <outline text="晚点LatePost" title="晚点LatePost" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c442206ec9957f3c52f2f40300ca532079538b31.xml" />
+      <outline text="晚点再听LaterCast" title="晚点再听LaterCast" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1193affe8f8ed7a64281054cb022a7176054fa38.xml" />
+      <outline text="暗涌Waves" title="暗涌Waves" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/bd586c1499b56aaec02dfefa87126232d234b010.xml" />
+      <outline text="有新Newin" title="有新Newin" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/74554dcb3da8982083426b871bc8c314a9de9729.xml" />
+      <outline text="极客公园" title="极客公园" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/11ea7163fbea99e2ab9fa2812ac3d179574886cc.xml" />
+      <outline text="梦里研言" title="梦里研言" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/22a0e3fea89faede1099a22e6eaf1e6b8e2fd1c2.xml" />
+      <outline text="正和岛" title="正和岛" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1c03ed468f442bd1c16633c05cc39225884f468a.xml" />
+      <outline text="海外独角兽" title="海外独角兽" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/7200d3a5e976d231deb1e40ad33745c0e649b029.xml" />
+      <outline text="海贸视界" title="海贸视界" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/97d6dccd9c7f2ae7f85c679019b0e09252489374.xml" />
+      <outline text="海运圈聚焦" title="海运圈聚焦" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/10f74e3d6ad549dd3c63f67b0c525c7743cac70f.xml" />
+      <outline text="海运网" title="海运网" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ceeef3cd9bbdfe0396971be4bbfb7d6bc85c93ea.xml" />
+      <outline text="深网腾讯新闻" title="深网腾讯新闻" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/396591aa7d3ef15fa3b5b17ec4b1aa840ebde335.xml" />
+      <outline text="混沌学园" title="混沌学园" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/320f3eb9bb5d025eff72a56c920e1a85a6418363.xml" />
+      <outline text="游戏研究社" title="游戏研究社" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c522d602bc999594b7d99aa1199593b8540e4c5c.xml" />
+      <outline text="游戏葡萄" title="游戏葡萄" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6aadbb03d02c59093f48afa5723fa2c44d1a81dc.xml" />
+      <outline text="爱光学" title="爱光学" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/12469aa08bdba38d14c9899839c4a660b1a1f172.xml" />
+      <outline text="爱范儿" title="爱范儿" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/418380d1c5bb69d938c17f283eb0604e10c9aab1.xml" />
+      <outline text="版面之外" title="版面之外" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d7eea775e01d6815cafe641812db090a077692de.xml" />
+      <outline text="物流技术与应用融媒" title="物流技术与应用融媒" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/794625a20f1bbdfa5c0d8a3df03ed6feebbee249.xml" />
+      <outline text="玄辰量子" title="玄辰量子" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/480ee579fa601632dd755748a90289064476fb5d.xml" />
+      <outline text="甲子光年" title="甲子光年" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1c4008936645d5c17239d99bba91522cf2bdfa26.xml" />
+      <outline text="白鲸出海" title="白鲸出海" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2b8f03a73a0f2ac92a8ca69c124e5be6f442dbdc.xml" />
+      <outline text="睡前消息编辑部" title="睡前消息编辑部" type="rss" xmlUrl="https://wechat2rss.xlab.app/feed/d585e7872bbd41021e5042b4cac039082cc7ab50.xml" />
+      <outline text="砺石商业评论" title="砺石商业评论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5cdd765d3973322da7992e0c919a99246fbcd0fc.xml" />
+      <outline text="硅星人Pro" title="硅星人Pro" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c62ceda9eed269d851802bdbc5f33c4fabbf7462.xml" />
+      <outline text="硅谷101" title="硅谷101" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8f8fe34034f6123b168ed7847c51d50ff47cd7ee.xml" />
+      <outline text="硅谷科技评论" title="硅谷科技评论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4515ee058133ff68570ad586abdd81f54f2b6ee3.xml" />
+      <outline text="科情智库" title="科情智库" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8bff0615be07270bfcafbe124b8bac105090bb1b.xml" />
+      <outline text="科技导报" title="科技导报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e0c20ca9e342a7324f3ea669e68b715fca46124e.xml" />
+      <outline text="科技每日推送" title="科技每日推送" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fe92541fd43d18dba3672242aef04f24dd3e6eea.xml" />
+      <outline text="科技美学" title="科技美学" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/72a33b2505db2ae3feebe81d72508f1915b96f3d.xml" />
+      <outline text="程前朋友圈" title="程前朋友圈" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fecc762839186cbe3dde9b193ef1a6be8df3b086.xml" />
+      <outline text="窄播" title="窄播" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/61bdf2799e5208df45c8bbbd96ba81dd088d2483.xml" />
+      <outline text="第一财经YiMagazine" title="第一财经YiMagazine" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fa27abf2943fe7bd10d283a78d22ef7b0e68de0c.xml" />
+      <outline text="网易科技" title="网易科技" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/028fbc21062e744c7b606880ebca01e22cb4b7b7.xml" />
+      <outline text="老俞闲话" title="老俞闲话" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3af3c0ee7e1a66619e1ca08c56c2147b790102b7.xml" />
+      <outline text="胡泳" title="胡泳" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/583099211d57b197a5bead9761979405e7248dc9.xml" />
+      <outline text="脑极体" title="脑极体" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5044161439fe8773e9d906a04d6df8f711e770ea.xml" />
+      <outline text="腾讯研究院" title="腾讯研究院" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6152301e0978bffb0a8284cab339262b9764dcfb.xml" />
+      <outline text="腾讯科技" title="腾讯科技" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a81bdfcbb9eefe870d285e81510ffa1af26e4520.xml" />
+      <outline text="航运新视界" title="航运新视界" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/c43ccab4c729e227fefc20be9cc60b32a6dca33a.xml" />
+      <outline text="见实" title="见实" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/194b072227430108e54f40a67c9a514aff599a2f.xml" />
+      <outline text="语言即世界language is world" title="语言即世界language is world" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e1ed0d3edd93f90aef602105eb7ca51b35b7060a.xml" />
+      <outline text="请辩" title="请辩" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/876236bd548ca92b2ec64fc8b969f0a9882766d8.xml" />
+      <outline text="谷雨实验室" title="谷雨实验室" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/32a2be6b236d2d781cc673bfb7dc2e4ad90916b3.xml" />
+      <outline text="赛先生" title="赛先生" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/3b99760bfce6500bff6568d8eadd43bb270fce70.xml" />
+      <outline text="赛迪智库" title="赛迪智库" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/cac0d9fcb38c5b286e128c70f810d28e4c56e072.xml" />
+      <outline text="运筹优化与智慧物流" title="运筹优化与智慧物流" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2c4b3db304dc3daaafa7dea25768b2f56695cf8d.xml" />
+      <outline text="远川科技评论" title="远川科技评论" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6f55c12a2f2a7c29b7fcf29f39a1015e67084a1f.xml" />
+      <outline text="量子洞察" title="量子洞察" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/979196200cb2fd0646d56a1c06c0c1ea6a8bab27.xml" />
+      <outline text="量子阵" title="量子阵" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1dc83ccd890e6c8d38276f5cd8fa232e50bb24f4.xml" />
+      <outline text="阑夕" title="阑夕" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/fe0fc82458663820d6e91f6331dea05f3db223d4.xml" />
+      <outline text="阿里研究院" title="阿里研究院" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/e2f1190c120f7f3d74b630bfcfe9e58296bd535c.xml" />
+      <outline text="随机小分队" title="随机小分队" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/115e814e7b12d373a55459cb2aea3223152f2af2.xml" />
+      <outline text="集智俱乐部" title="集智俱乐部" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/bb50f406adb7c85720fcbf0882dc84887f81b67a.xml" />
+      <outline text="麦肯锡" title="麦肯锡" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6e3fe51cfebc623cfe8ac3cd8b4eed63c851c777.xml" />
+      <outline text="麻省理工科技评论APP" title="麻省理工科技评论APP" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b776c2d89a99c852e9eb17d0d46f7f6d79febde4.xml" />
+      <outline text="鼎晖百孚平台" title="鼎晖百孚平台" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/63c854e146c1e6ed58509c8a3ba865a5a61276e7.xml" />
+    </outline>
+    <outline text="X / Twitter" title="X / Twitter">
+      <outline text="9to5Mac(@9to5mac)" title="9to5Mac(@9to5mac)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0bd2313f578f4278997aee649f51a40b" />
+      <outline text="@levelsio(@levelsio)" title="@levelsio(@levelsio)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b7381c67c32c4193b7ce561edf48c0cf" />
+      <outline text="a16z(@a16z)" title="a16z(@a16z)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f3fedf817599470dbf8d8d11f0872475" />
+      <outline text="Aleyda Solis 🕊️(@aleyda)" title="Aleyda Solis 🕊️(@aleyda)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c18a236d48c94db8bf86b1804535c83c" />
+      <outline text="andrew chen(@andrewchen)" title="andrew chen(@andrewchen)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a3eb6beb2d894da3a9b7ab6d2e46790e" />
+      <outline text="Ann Smarty(@seosmarty)" title="Ann Smarty(@seosmarty)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/52d1169f4d014cf8a9110fb58ef80bfb" />
+      <outline text="Ash Hart(@ashxhart)" title="Ash Hart(@ashxhart)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b8a5dd91333a4ed0ba7143e35ea07084" />
+      <outline text="Atoms Not Bits(@AtomsNotBits)" title="Atoms Not Bits(@AtomsNotBits)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f010693c30184ebdaf868f7fd3967fa8" />
+      <outline text="Barry Schwartz(@rustybrick)" title="Barry Schwartz(@rustybrick)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/76ed9404da2149a8a3cc447ce15f06c3" />
+      <outline text="Ben Tossell(@bentossell)" title="Ben Tossell(@bentossell)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/14cce8f74b4a4836ab3faeb0acd11f16" />
+      <outline text="BOOTOSHI 👑(@KingBootoshi)" title="BOOTOSHI 👑(@KingBootoshi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/eef6e5caa4d34c67be09e583be52956c" />
+      <outline text="Cevenif(@0x8888)" title="Cevenif(@0x8888)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1a5a8312eb29412ab597c967070a069e" />
+      <outline text="Chris Williamson(@ChrisWillx)" title="Chris Williamson(@ChrisWillx)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e349c79c9b0643e4b1138454de981268" />
+      <outline text="Cloris 🌱(@ClorisSignal)" title="Cloris 🌱(@ClorisSignal)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ced2257a947741d9ac9f0ed47b245c82" />
+      <outline text="David Perell(@david_perell)" title="David Perell(@david_perell)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/352dc13e47cb44edb03b7c49a8e37bc5" />
+      <outline text="Dean(@DeanHeoi)" title="Dean(@DeanHeoi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b146e8c784f8494e957b894c1b725578" />
+      <outline text="DEJAN(@dejanseo)" title="DEJAN(@dejanseo)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ee5785acd84c49cca05475c28e16e43d" />
+      <outline text="dharmesh(@dharmesh)" title="dharmesh(@dharmesh)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a7f05147ddbd454eaaa3a61a5c57868d" />
+      <outline text="dontbesilent(@dontbesilent12)" title="dontbesilent(@dontbesilent12)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/faf8b74fe7544b94b6e2e3da392a20d2" />
+      <outline text="Elon Musk(@elonmusk)" title="Elon Musk(@elonmusk)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/58ae4fec4fff4779a7fc8cf396e61c7e" />
+      <outline text="Erik Torenberg(@eriktorenberg)" title="Erik Torenberg(@eriktorenberg)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f302c618602b4576b2d2785b94ce43ad" />
+      <outline text="Fini.Yang(@FiniYang)" title="Fini.Yang(@FiniYang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/79f221476b344b9097878bcffc9fb988" />
+      <outline text="Frank Wang 玉伯(@lifesinger)" title="Frank Wang 玉伯(@lifesinger)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/66b90d7ae5d5425e95470e8e57cee46e" />
+      <outline text="Gabe(@fishjar)" title="Gabe(@fishjar)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fe6f93b20f464b00929fe96275163d95" />
+      <outline text="Garry Tan(@garrytan)" title="Garry Tan(@garrytan)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/481aab8161cb4a2485998e3c574439f4" />
+      <outline text="Glenn Gabe(@glenngabe)" title="Glenn Gabe(@glenngabe)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d3deaeb5417a418dad3e7714e1450c39" />
+      <outline text="Google Search Central(@googlesearchc)" title="Google Search Central(@googlesearchc)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a03699c0c9ba47f2a5b9bfd2ab3cddb2" />
+      <outline text="Google(@Google)" title="Google(@Google)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/584820669f764843a683d30e91eec7c3" />
+      <outline text="Grant Lee(@thisisgrantlee)" title="Grant Lee(@thisisgrantlee)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d8c5840226114dc98c98c3673e1a7f3f" />
+      <outline text="GREG ISENBERG(@gregisenberg)" title="GREG ISENBERG(@gregisenberg)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e4c725ba721f47d4bbfbe42eb6c3a3f9" />
+      <outline text="Hardy Chen(@Chchenhao0129)" title="Hardy Chen(@Chchenhao0129)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ec0aa120bf2d4f378683a09e9045475c" />
+      <outline text="Hitesh Choudhary(@Hiteshdotcom)" title="Hitesh Choudhary(@Hiteshdotcom)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8ec86b0dbac7432fb649097285dbc560" />
+      <outline text="jack friks(@jackfriks)" title="jack friks(@jackfriks)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c48703e54057472f92c8de8907fab96e" />
+      <outline text="Julian(@tyay2015)" title="Julian(@tyay2015)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/cbbbca85a40843e3b30c106eb1ffe4b3" />
+      <outline text="Kevin_Indig(@Kevin_Indig)" title="Kevin_Indig(@Kevin_Indig)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fbb160453bbe4c868d36666d787bab79" />
+      <outline text="LanfAI(@Huahuazo)" title="LanfAI(@Huahuazo)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/d62d8a3ce5814caeb8d16a44e90a7362" />
+      <outline text="Lily Ray 😏(@lilyraynyc)" title="Lily Ray 😏(@lilyraynyc)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/4ecfc5418ba64448821a29faf3bd9f97" />
+      <outline text="Machine Learning Street Talk(@MLStreetTalk)" title="Machine Learning Street Talk(@MLStreetTalk)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/80d49a460e884ab8bf3b75cf82f0847d" />
+      <outline text="Malte Landwehr(@MalteLandwehr)" title="Malte Landwehr(@MalteLandwehr)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/71fa5e17112d475288fbe1f0cca41d52" />
+      <outline text="Marc Andreessen 🇺🇸(@pmarca)" title="Marc Andreessen 🇺🇸(@pmarca)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/63316630d94543f5a6480f230f483008" />
+      <outline text="Marc Lou(@marclou)" title="Marc Lou(@marclou)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c574e377ea754ecdb56dcad29a6c3d6d" />
+      <outline text="Marie Haynes(@Marie_Haynes)" title="Marie Haynes(@Marie_Haynes)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ac4d54884cda45ecb8c624677fc9d1a8" />
+      <outline text="Morgan Housel(@morganhousel)" title="Morgan Housel(@morganhousel)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/59d531694d1d4da294456a66aae26e18" />
+      <outline text="Mr Panda(@mrpanda88888888)" title="Mr Panda(@mrpanda88888888)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/60418940feb949caaef6162fcf311ee4" />
+      <outline text="Naval(@naval)" title="Naval(@naval)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b43bc203409e4c5a9c3ae86fe1ac00c9" />
+      <outline text="Packy McCormick(@packyM)" title="Packy McCormick(@packyM)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/5a0cfce1d50942ccba8b5b7ceea4461c" />
+      <outline text="Patrick Collison(@patrickc)" title="Patrick Collison(@patrickc)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/0bb091c7758a420898efcf15e4cb949e" />
+      <outline text="Paul Graham(@paulg)" title="Paul Graham(@paulg)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/900549ddadf04e839d3f7a17ebaba3fc" />
+      <outline text="PixelAIGC(@PixelAigc)" title="PixelAIGC(@PixelAigc)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/6279e36566fb4a1cacb53bde269d9b3a" />
+      <outline text="Polymarket(@Polymarket)" title="Polymarket(@Polymarket)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/09ac29c665c14f72baaf963a7b053098" />
+      <outline text="porco(@SeanchenZ)" title="porco(@SeanchenZ)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e9057cbf03034bc0b7c796e4955ac6d4" />
+      <outline text="Rand Fishkin (follow @randderuiter on Threads)(@randfish)" title="Rand Fishkin (follow @randderuiter on Threads)(@randfish)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1bf285b74d1d4d6fb2da3b04500ac600" />
+      <outline text="ruanyf(@ruanyf)" title="ruanyf(@ruanyf)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/dfba2bfcd2014cfe95689e21173057e2" />
+      <outline text="Ryan Holiday(@RyanHoliday)" title="Ryan Holiday(@RyanHoliday)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/1ef65f76ccbc45809cf09d3c6826f954" />
+      <outline text="Ryan Peterman(@ryanlpeterman)" title="Ryan Peterman(@ryanlpeterman)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/89a988029f73494084d98f9f858336e7" />
+      <outline text="Sahil Bloom(@SahilBloom)" title="Sahil Bloom(@SahilBloom)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/dff260f81c824281a782e4d933da4ef0" />
+      <outline text="Sahil Lavingia(@shl)" title="Sahil Lavingia(@shl)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/baad3713defe4182844d2756b4c2c9ed" />
+      <outline text="Satya Nadella(@satyanadella)" title="Satya Nadella(@satyanadella)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/baa68dbd9a9e461a96fd9b2e3f35dcbf" />
+      <outline text="Search Engine Land(@sengineland)" title="Search Engine Land(@sengineland)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/fe6de9f50ce84f9f9fc3bce9e0980581" />
+      <outline text="Sequoia Capital(@sequoia)" title="Sequoia Capital(@sequoia)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/2f59ffa61b504420a686eb641404fdc4" />
+      <outline text="signüll(@signulll)" title="signüll(@signulll)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/c0f54dc845094f609c3cc1b622cc34ac" />
+      <outline text="SKS(@sallubroz)" title="SKS(@sallubroz)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/3eb006dacfd5495bbd4ce47bbe312b30" />
+      <outline text="Sridhar Vembu(@svembu)" title="Sridhar Vembu(@svembu)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/9f4b8d5e9c85463dbb9a01057486e776" />
+      <outline text="Sundar Pichai(@sundarpichai)" title="Sundar Pichai(@sundarpichai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/8324d65a63dc42c584a8c08cc8323c9f" />
+      <outline text="Tim Cook(@tim_cook)" title="Tim Cook(@tim_cook)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/712b25db13df4374a902eee98faf717f" />
+      <outline text="Tim Ferriss(@tferriss)" title="Tim Ferriss(@tferriss)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a99cd74a9b314b6fb10fddd964173138" />
+      <outline text="Tomasz Tunguz(@ttunguz)" title="Tomasz Tunguz(@ttunguz)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/e8df5aad006f484bb3e350f505316718" />
+      <outline text="Y Combinator(@ycombinator)" title="Y Combinator(@ycombinator)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b1ab109f6afd42ab8ea32e17a19a3a3e" />
+      <outline text="三个三(@3three_AI)" title="三个三(@3three_AI)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ddb5309686ae4db3a073040f167475c8" />
+      <outline text="产品经理老王霸(@laowangbabababa)" title="产品经理老王霸(@laowangbabababa)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/98a89afcad6b406faa0081b3f5a4f7be" />
+      <outline text="卫斯理(@imwsl90)" title="卫斯理(@imwsl90)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/ed6209bea7164e40a8f8e52ea44ef6fc" />
+      <outline text="咖啡奶爸(@XuiBTC)" title="咖啡奶爸(@XuiBTC)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/100febc4156646c49d5a3b6d8e6bd1cd" />
+      <outline text="池建强(@sagacity)" title="池建强(@sagacity)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b0bef239a0d74f32844ac09fbde310a7" />
+      <outline text="空格.space(@kongge_space)" title="空格.space(@kongge_space)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/f1830b9e7b4f417dbbf10bf42e03bc6e" />
+      <outline text="范师傅(@FanShifu)" title="范师傅(@FanShifu)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/a5787a33460046978a6fc02e1cfc51f2" />
+      <outline text="观默(@guanmo_ai)" title="观默(@guanmo_ai)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/239dce72b9e54fcbac31427b6bb6a599" />
+      <outline text="阿黄的碎碎念(@ahuangchat)" title="阿黄的碎碎念(@ahuangchat)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/b5ba0abc5597476cbaa0da27c99202e0" />
+      <outline text="陈大黄(@realchendahuang)" title="陈大黄(@realchendahuang)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/53eb64adeb8143da9a96d3f9a1fc39eb" />
+    </outline>
+    <outline text="YouTube" title="YouTube">
+      <outline text="80,000 Hours" title="80,000 Hours" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCafjal1QYJ3rb0Y9xZk1Ezg" />
+      <outline text="a16z" title="a16z" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC9cn0TuPq4dnbTY-CBsm8XA" />
+      <outline text="Acquired" title="Acquired" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCyFqFYfTW2VoIQKylJ04Rtw" />
+      <outline text="Ahrefs · YouTube" title="Ahrefs · YouTube" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWquNQV8Y0_defMKnGKrFOQ" />
+      <outline text="Alex Kantrowitz" title="Alex Kantrowitz" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCye1YedIypHffYb8k6Gp9wg" />
+      <outline text="All-In Podcast" title="All-In Podcast" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCESLZhusAkFfsNsApnjF_Cg" />
+      <outline text="Andreas Spiess" title="Andreas Spiess" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCu7_D0o48KbfhpEohoP7YSQ" />
+      <outline text="Applied Science" title="Applied Science" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCivA7_KLKWo43tFcCkFvydw" />
+      <outline text="Bloomberg Originals" title="Bloomberg Originals" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCUMZ7gohGI9HcU9VNsr2FJQ" />
+      <outline text="Bloomberg Podcasts" title="Bloomberg Podcasts" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChF5O40UBqAc82I7-i5ig6A" />
+      <outline text="Bloomberg Tech" title="Bloomberg Tech" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCrM7B7SL_g1edFOnmj-SDKg" />
+      <outline text="Closer To Truth" title="Closer To Truth" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCl9StMQ79LtEvlrskzjoYbQ" />
+      <outline text="Core Memory Podcast" title="Core Memory Podcast" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC2ohDbbkpfngjaeV7TBHRcg" />
+      <outline text="Crawling Mondays · YouTube" title="Crawling Mondays · YouTube" type="rss" xmlUrl="https://rsshub.bestblogs.dev/youtube/channel/UCOOJMCKqwalD1HEKAObvMpA" />
+      <outline text="CXOTalk" title="CXOTalk" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCGeqHuR3eUU5tnmgjkqZazw" />
+      <outline text="David Senra" title="David Senra" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCy2FPslt0LLPsIV0iukvHpQ" />
+      <outline text="EO" title="EO" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UClWTCPVi-AU9TeCN6FkGARg" />
+      <outline text="Fermilab" title="Fermilab" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCD5B6VoXv41fJ-IW8Wrhz9A" />
+      <outline text="Founders, Inc." title="Founders, Inc." type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZFkT8Wht7b1sdzW7agAJDA" />
+      <outline text="GaryVee" title="GaryVee" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCctXZhXmG-kf3tlIXgVZUlw" />
+      <outline text="Google" title="Google" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCK8sQmJBp8GCxrOtXWBpyEA" />
+      <outline text="Greg Isenberg" title="Greg Isenberg" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCPjNBjflYl0-HQtUvOx0Ibw" />
+      <outline text="iPullRank · YouTube" title="iPullRank · YouTube" type="rss" xmlUrl="https://rsshub.bestblogs.dev/youtube/channel/UCttOymj_FLE8d7xA7rEbsTw" />
+      <outline text="Kleiner Perkins" title="Kleiner Perkins" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCkNsANayKfsdXFXHpBm8LQg" />
+      <outline text="Lex Fridman" title="Lex Fridman" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCSHZKyawb77ixDdsGog4iWA" />
+      <outline text="Lightspeed Venture Partners" title="Lightspeed Venture Partners" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCwBTFE_6Bsb_EtmXlW2aTlg" />
+      <outline text="Linus Tech Tips" title="Linus Tech Tips" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXuqSBlHAE6Xw-yeJA0Tunw" />
+      <outline text="Marques Brownlee" title="Marques Brownlee" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ" />
+      <outline text="Modal" title="Modal" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC477UdoLR2Js3RHhRWSXsQA" />
+      <outline text="Moz · YouTube" title="Moz · YouTube" type="rss" xmlUrl="https://rsshub.bestblogs.dev/youtube/channel/UCs26XZBwrSZLiTEH8wcoVXw" />
+      <outline text="My First Million" title="My First Million" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCyaN6mg5u8Cjy2ZI4ikWaug" />
+      <outline text="NASA Goddard" title="NASA Goddard" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCAY-SMFNfynqz1bdoaV8BeQ" />
+      <outline text="Naval" title="Naval" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCh_dVD10YuSghle8g6yjePg" />
+      <outline text="New SciTech 新科技" title="New SciTech 新科技" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMTL4hhnjYNncfmHfjm09rw" />
+      <outline text="Newcomer" title="Newcomer" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCga450aodxNOxMEF3a_EmBQ" />
+      <outline text="Nikhil Kamath" title="Nikhil Kamath" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCnC8SAZzQiBGYVSKZ_S3y4Q" />
+      <outline text="Practical Engineering" title="Practical Engineering" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMOqf8ab-42UUQIdVoKwjlQ" />
+      <outline text="Sabin Civil Engineering" title="Sabin Civil Engineering" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCqZQJ4600a9wIfMPbYc60OQ" />
+      <outline text="Search Engine Journal · YouTube" title="Search Engine Journal · YouTube" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHNGYLRYGKBZ9nv9zp7PoSw" />
+      <outline text="Search Engine Roundtable · YouTube" title="Search Engine Roundtable · YouTube" type="rss" xmlUrl="https://rsshub.bestblogs.dev/youtube/channel/UCp8Kv-cF9YfA-G33CRxv6SQ" />
+      <outline text="Sequoia Capital" title="Sequoia Capital" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWrF0oN6unbXrWsTN7RctTw" />
+      <outline text="Siege Media · YouTube" title="Siege Media · YouTube" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChWtFVFpJqaGd8E2zCI1HUA" />
+      <outline text="Silicon Valley Girl" title="Silicon Valley Girl" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCiq1FIgtEK7LRAOB1JXTPig" />
+      <outline text="SiliconANGLE theCUBE" title="SiliconANGLE theCUBE" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCu3Ri8DI1RQLdVtU12uIp1Q" />
+      <outline text="SpaceX" title="SpaceX" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCtI0Hodo5o5dUb67FeUjDeA" />
+      <outline text="Stripe" title="Stripe" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCM1guA1E-RHLO2OyfQPOkEQ" />
+      <outline text="Stuff Made Here" title="Stuff Made Here" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCj1VqrHhDte54oLgPG4xpuQ" />
+      <outline text="TechTechPotato" title="TechTechPotato" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC1r0DG-KEPyqOeW6o79PByw" />
+      <outline text="The Futur" title="The Futur" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC-b3c7kxa5vU-bnmaROgvog" />
+      <outline text="This Week in Startups" title="This Week in Startups" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCkkhmBWfS7pILYIk0izkc3A" />
+      <outline text="Unbox Therapy" title="Unbox Therapy" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsTcErHg8oDvUnTzoqsYeNw" />
+      <outline text="Walmart Global Tech" title="Walmart Global Tech" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC1gD4q5Srq9KJVIA8LH0HYQ" />
+      <outline text="Y Combinator" title="Y Combinator" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCcefcZRL2oaA_uBNeo5UOWg" />
+      <outline text="在硅谷看科技投资" title="在硅谷看科技投资" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCl-V5P-bwSjFVecJpjK71dg" />
+      <outline text="搞机零距离" title="搞机零距离" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC96OvMh0Mb_3NmuE8Dpu7Gg" />
+      <outline text="硅谷101播客" title="硅谷101播客" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UChnNjLyx_5rk_iDPQ2BQDQA" />
+    </outline>
+    <outline text="B 站 / Bilibili" title="B 站 / Bilibili">
+      <outline text="36氪" title="36氪" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/90183256/0" />
+      <outline text="Koji杨远骋at十字路口" title="Koji杨远骋at十字路口" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/505301413/0" />
+      <outline text="刀法研究所" title="刀法研究所" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1457800453/0" />
+      <outline text="刘润商学" title="刘润商学" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/607349980/0" />
+      <outline text="商业就是这样" title="商业就是这样" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/3546934918777630/0" />
+      <outline text="姜Dora在此" title="姜Dora在此" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/16385920/0" />
+      <outline text="差评君" title="差评君" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/19319172/0" />
+      <outline text="投资人黄海" title="投资人黄海" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1163425648/0" />
+      <outline text="晚点LatePost" title="晚点LatePost" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/478559884/0" />
+      <outline text="极客公园" title="极客公园" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/13260662/0" />
+      <outline text="极客湾Geekerwan" title="极客湾Geekerwan" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/25876945/0" />
+      <outline text="游戏葡萄君" title="游戏葡萄君" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/536066324/0" />
+      <outline text="硬核的半佛仙人" title="硬核的半佛仙人" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/37663924/0" />
+      <outline text="英伟达GeForce" title="英伟达GeForce" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/485703766/0" />
+      <outline text="饭统戴老板" title="饭统戴老板" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/253553776/0" />
+      <outline text="首席访谈" title="首席访谈" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/1141292992/0" />
+    </outline>
+    <outline text="小宇宙 / Xiaoyuzhou" title="小宇宙 / Xiaoyuzhou">
+      <outline text="42章经" title="42章经" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/648b0b641c48983391a63f98" />
+      <outline text="TIANYU2FM — 对谈未知领域" title="TIANYU2FM — 对谈未知领域" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5f22729f9504bbdb77253e46" />
+      <outline text="What's Next｜科技早知道" title="What's Next｜科技早知道" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e74b52c418a84a046ecaceb" />
+      <outline text="三五环" title="三五环" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e280fab418a84a0461faa3c" />
+      <outline text="乱翻书" title="乱翻书" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61358d971c5d56efe5bcb5d2" />
+      <outline text="保持偏见" title="保持偏见" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/663e3c95af1e22bb157dcee3" />
+      <outline text="信号与噪声" title="信号与噪声" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6819d5a7e37664602a344e0e" />
+      <outline text="出海合伙人" title="出海合伙人" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64006ad1cdb4839f633e14fe" />
+      <outline text="半拿铁 | 商业沉浮录" title="半拿铁 | 商业沉浮录" type="rss" xmlUrl="http://rsshub.bestblogs.dev/xiaoyuzhou/podcast/62382c1103bea1ebfffa1c00" />
+      <outline text="卫诗婕｜漫谈Light the Star" title="卫诗婕｜漫谈Light the Star" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6627fda4b56459544087d86a" />
+      <outline text="商业就是这样" title="商业就是这样" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6022a180ef5fdaddc30bb101" />
+      <outline text="声东击西" title="声东击西" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e2831ed418a84a046231c00" />
+      <outline text="声动早咖啡" title="声动早咖啡" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/60de7c003dd577b40d5a40f3" />
+      <outline text="大小马聊科技" title="大小马聊科技" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61dab969ab2c6dcf05d5ffdf" />
+      <outline text="小马宋商业观察" title="小马宋商业观察" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61ab6c4990006c9eb4823bf0" />
+      <outline text="屠龙之术" title="屠龙之术" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6507bc165c88d2412626b401" />
+      <outline text="开始连接 LinkStart" title="开始连接 LinkStart" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/63ff0da51b1faf8a0b70b337" />
+      <outline text="张小珺Jùn｜商业访谈录" title="张小珺Jùn｜商业访谈录" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/626b46ea9cbbf0451cf5a962" />
+      <outline text="摸鱼早报" title="摸鱼早报" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/66dddbf6bfd7110df42ba906" />
+      <outline text="晚点聊 LateTalk" title="晚点聊 LateTalk" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61933ace1b4320461e91fd55" />
+      <outline text="枫言枫语" title="枫言枫语" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e2864f5418a84a04628e249" />
+      <outline text="此话当真" title="此话当真" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/646f194853a5e5ea1408d97c" />
+      <outline text="疯投圈" title="疯投圈" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e280faf418a84a0461fbd39" />
+      <outline text="知本论" title="知本论" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/63abaed14ded9d81d0a11d46" />
+      <outline text="硅谷101" title="硅谷101" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e5c52c9418a84a04625e6cc" />
+      <outline text="科技乱炖" title="科技乱炖" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e4243cd418a84a0469573fb" />
+      <outline text="给女孩的商业第一课" title="给女孩的商业第一课" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6423e930179eec5331a2cd9b" />
+      <outline text="罗永浩的十字路口" title="罗永浩的十字路口" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/68981df29e7bcd326eb91d88" />
+      <outline text="贝望录" title="贝望录" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e285856418a84a04627b7be" />
+      <outline text="跨国串门儿计划" title="跨国串门儿计划" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/670f3da40d2f24f28978736f" />
+      <outline text="钱粮胡同FM" title="钱粮胡同FM" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e7cc056418a84a0469754be" />
+      <outline text="高能量" title="高能量" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/62c6ae08c4eaa82b112b9c84" />
+    </outline>
+  </body>
+</opml>
