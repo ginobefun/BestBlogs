@@ -168,23 +168,18 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 **3,257 个来源 · 9 个主题 · 6 个平台**　更新于 2026 年 12 月 26 日 · [查看完整目录](./opml/README.md)
 
-做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。感谢坚持写作的作者、分享订阅清单的读者和维护开源工具的开发者。这次，我们也把自己关注的来源整理成 22 份 OPML，分享给大家。
+做 BestBlogs 这几年，我们受益于开放的互联网和开源社区。这次也把自己关注的来源整理成 22 份 OPML，分享给大家。
 
-OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每个来源。只想读 BestBlogs 选出的内容，可以订阅[上一节的 RSS 地址](#7-订阅-bestblogs-的-rss)。
+- [精选入门包 · 36 个来源](./opml/bestblogs_starter.opml)　每个主题各选 2 个中文、2 个英文来源。
+- [完整订阅包 · 3,257 个来源](./opml/bestblogs_public_rss.opml)　按文章、播客、视频和 X 分组。
 
-| 我想…… | 推荐下载 | 导入后会看到什么 |
-|---|---|---|
-| 先试读 | [精选入门包](./opml/bestblogs_starter.opml) | 36 个来源，每个主题各 2 个中文、2 个英文 |
-| 关注一个主题 | [按主题选](#按主题选) | 例如人工智能、财经经济或体育，每个主题一份文件 |
-| 按平台订阅 | [按平台选](#按平台选) | 公众号、X、YouTube、B 站、小宇宙或独立网站 |
-| 只听播客或只读中文 | [按内容类型或语言选](#按内容类型或语言选) | 例如全部 182 个播客，或全部 1,141 个中文来源 |
-| 自己筛选全部来源 | [完整订阅包](./opml/bestblogs_public_rss.opml) | 3,257 个来源，按文章、播客、视频和 X 分组 |
+按需下载　[按主题](#按主题选) · [按平台](#按平台选) · [按内容类型或语言](#按内容类型或语言选)
 
-**导入方法**　点击订阅包名称，在 GitHub 文件页点 **Download raw file**，再到 RSS 阅读器选择「导入 OPML」。不同分组有重叠，先选一份即可。
+打开文件，点 **Download raw file**，再到阅读器选择「导入 OPML」。只想读精选内容，可以直接[订阅 BestBlogs 的 RSS](#7-订阅-bestblogs-的-rss)。
 
 ### 按主题选
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [人工智能](./opml/topics/ai.opml) | 676 | 机器之心 · Hugging Face |
 | [编程技术](./opml/topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
@@ -198,27 +193,27 @@ OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每
 
 ### 按平台选
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [网站与独立播客](./opml/platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [微信公众号](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点LatePost |
+| [微信公众号](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
 | [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 | [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 老师好我叫何同学 |
+| [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
 | [小宇宙](./opml/bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
 
 ### 按内容类型或语言选
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [全部文章](./opml/types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
 | [全部播客](./opml/types/podcasts.opml) | 182 | 面基 · Practical AI |
 | [全部视频](./opml/types/videos.opml) | 387 | 影视飓风 · Fireship |
 | [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 
-「全部播客」已包含小宇宙的 106 档节目。「全部视频」已包含 YouTube 和 B 站，无需重复导入。
+播客包包含小宇宙，视频包包含 YouTube 和 B 站，无需重复导入。
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [中文](./opml/languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
 | [英文](./opml/languages/en.opml) | 2,115 | Martin Fowler · Aeon |

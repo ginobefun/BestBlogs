@@ -170,17 +170,12 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 We found many of our favorite writers through the open web, shared reading lists and open-source tools. To give back, we’ve organized the feeds we follow into 22 OPML files you can import into your own reader.
 
-Import an OPML file to follow each source individually in your reader. To read a single stream curated by BestBlogs, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds) above.
+- [Starter pack · 36 feeds](./opml/bestblogs_starter.opml) — Two Chinese and two English sources for each of nine topics.
+- [Full collection · 3,257 feeds](./opml/bestblogs_public_rss.opml) — Grouped into articles, podcasts, videos and X.
 
-| I want to… | Start here | What I get |
-|---|---|---|
-| Sample the collection | [Starter pack](./opml/bestblogs_starter.opml) | 36 feeds, two in Chinese and two in English per topic |
-| Follow one subject | [Choose by topic](#choose-by-topic) | One file per subject, from AI to finance to sports |
-| Follow one platform | [Choose by platform](#choose-by-platform) | WeChat, X, YouTube, Bilibili, Xiaoyuzhou or independent sites |
-| Pick a format or language | [Choose by format or language](#choose-by-format-or-language) | For example, all 182 podcasts or all 1,141 Chinese feeds |
-| Build my own directory | [Full collection](./opml/bestblogs_public_rss.opml) | 3,257 feeds grouped into articles, podcasts, videos and X |
+Choose by [topic](#choose-by-topic) · [platform](#choose-by-platform) · [format or language](#choose-by-format-or-language)
 
-**Import**　Open a file on GitHub, click **Download raw file**, then choose **Import OPML** in your RSS reader. Pick one file to start. Collections overlap.
+Open a file and choose **Download raw file**, then **Import OPML** in your reader. To follow our editorial picks in one stream, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds).
 
 ### Choose by topic
 
@@ -201,10 +196,10 @@ Import an OPML file to follow each source individually in your reader. To read a
 | Collection | Feeds | Examples |
 |---|---:|---|
 | [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点LatePost |
+| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
 | [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 | [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 老师好我叫何同学 |
+| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
 | [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
 
 ### Choose by format or language

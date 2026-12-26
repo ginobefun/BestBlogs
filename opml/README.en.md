@@ -30,10 +30,10 @@ Updated December 26, 2026 · **3,257 unique feeds**
 | Collection | Feeds | Examples |
 |---|---:|---|
 | [Web & independent podcasts](platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [WeChat Official Accounts](platforms/wechat.opml) | 671 | 机器之心 · 晚点LatePost |
+| [WeChat Official Accounts](platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
 | [X / Twitter](platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 | [YouTube](bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [Bilibili](bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 老师好我叫何同学 |
+| [Bilibili](bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
 | [Xiaoyuzhou](bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
 
 ## By format or language

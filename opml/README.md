@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [返回 BestBlogs](../README.md)
 
-做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。感谢坚持写作的作者、分享订阅清单的读者和维护开源工具的开发者。这次，我们也把自己关注的来源整理成 22 份 OPML，分享给大家。
+做 BestBlogs 这几年，我们受益于开放的互联网和开源社区。这次也把自己关注的来源整理成 22 份 OPML，分享给大家。
 
 更新于 2026 年 12 月 26 日，共 **3,257 个订阅地址**。
 
@@ -13,7 +13,7 @@
 
 ## 按主题
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [人工智能](topics/ai.opml) | 676 | 机器之心 · Hugging Face |
 | [编程技术](topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
@@ -27,27 +27,27 @@
 
 ## 按平台
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [网站与独立播客](platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [微信公众号](platforms/wechat.opml) | 671 | 机器之心 · 晚点LatePost |
+| [微信公众号](platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
 | [X / Twitter](platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 | [YouTube](bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [B 站](bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 老师好我叫何同学 |
+| [B 站](bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
 | [小宇宙](bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
 
 ## 按内容类型或语言
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [全部文章](types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
 | [全部播客](types/podcasts.opml) | 182 | 面基 · Practical AI |
 | [全部视频](types/videos.opml) | 387 | 影视飓风 · Fireship |
 | [X / Twitter](platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 
-「全部播客」已包含小宇宙的 106 档节目。「全部视频」已包含 YouTube 和 B 站，无需重复导入。
+播客包包含小宇宙，视频包包含 YouTube 和 B 站，无需重复导入。
 
-| 订阅包 | 来源数 | 代表来源 |
+| 订阅包 | 数量 | 代表来源 |
 |---|---:|---|
 | [中文](languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
 | [英文](languages/en.opml) | 2,115 | Martin Fowler · Aeon |
