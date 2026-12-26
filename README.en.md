@@ -168,19 +168,19 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 **3,257 feeds · 9 topics · 6 platforms**　Updated December 26, 2026 · [Full directory](./opml/README.en.md)
 
-BestBlogs grew thanks to authors who publish on the open web, readers who share their subscriptions and developers who maintain open-source tools. We’ve checked for duplicate feeds and grouped the sources we follow into 23 OPML files so you can build your own reading list.
+We found many of our favorite writers through the open web, shared reading lists and open-source tools. To give back, we’ve organized the feeds we follow into 22 OPML files you can import into your own reader.
 
 Import an OPML file to follow each source individually in your reader. To read a single stream curated by BestBlogs, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds) above.
 
 | I want to… | Start here | What I get |
 |---|---|---|
-| Try a week of reading | [Starter pack](./opml/bestblogs_starter.opml) | 36 feeds, two in Chinese and two in English per topic |
+| Sample the collection | [Starter pack](./opml/bestblogs_starter.opml) | 36 feeds, two in Chinese and two in English per topic |
 | Follow one subject | [Choose by topic](#choose-by-topic) | One file per subject, from AI to finance to sports |
-| Bring a platform into my reader | [Choose by platform](#choose-by-platform) | WeChat, X, YouTube, Bilibili, Xiaoyuzhou or independent sites |
+| Follow one platform | [Choose by platform](#choose-by-platform) | WeChat, X, YouTube, Bilibili, Xiaoyuzhou or independent sites |
 | Pick a format or language | [Choose by format or language](#choose-by-format-or-language) | For example, all 182 podcasts or all 1,141 Chinese feeds |
 | Build my own directory | [Full collection](./opml/bestblogs_public_rss.opml) | 3,257 feeds grouped into articles, podcasts, videos and X |
 
-**How to import**　Open a file, choose **Download raw file** on GitHub, then import the OPML file in your RSS reader. Start with one file. The full collection includes all subsets. Importing several files may create duplicates.
+**Import**　Open a file on GitHub, click **Download raw file**, then choose **Import OPML** in your RSS reader. Pick one file to start. Collections overlap.
 
 ### Choose by topic
 
@@ -198,35 +198,38 @@ Import an OPML file to follow each source individually in your reader. To read a
 
 ### Choose by platform
 
-| Collection | Feeds |
-|---|---:|
-| [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 |
-| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 |
-| [X / Twitter](./opml/platforms/x.opml) | 530 |
-| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 |
-| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
-| [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 |
-
-Choose Xiaoyuzhou for those 106 shows alone. To include independent podcasts too, choose All podcasts below. It already includes Xiaoyuzhou.
+| Collection | Feeds | Examples |
+|---|---:|---|
+| [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
+| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点LatePost |
+| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
+| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
+| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 老师好我叫何同学 |
+| [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
 
 ### Choose by format or language
 
-| Collection | Feeds |
-|---|---:|
-| [All articles](./opml/types/articles.opml) | 2,158 |
-| [All podcasts](./opml/types/podcasts.opml) | 182 |
-| [All videos](./opml/types/videos.opml) | 387 |
-| [X / Twitter](./opml/platforms/x.opml) | 530 |
+| Collection | Feeds | Examples |
+|---|---:|---|
+| [All articles](./opml/types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
+| [All podcasts](./opml/types/podcasts.opml) | 182 | 面基 · Practical AI |
+| [All videos](./opml/types/videos.opml) | 387 | 影视飓风 · Fireship |
+| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 
-| Language | Feeds |
-|---|---:|
-| [Chinese](./opml/languages/zh.opml) | 1,141 |
-| [English](./opml/languages/en.opml) | 2,115 |
-| [Korean](./opml/languages/ko.opml) | 1 |
+The podcast collection includes all 106 Xiaoyuzhou shows. The video collection covers both YouTube and Bilibili.
 
-**Following a topic across sources?** You can [browse public columns on Dujian](https://dujian.net/columns) for free. With Pro, [create a private column](https://dujian.net/) around a question you care about, such as how engineering teams review AI-generated code. Tell Dujian what to prioritize and what to skip, then preview a sample issue before you subscribe.
+| Collection | Feeds | Examples |
+|---|---:|---|
+| [Chinese](./opml/languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
+| [English](./opml/languages/en.opml) | 2,115 | Martin Fowler · Aeon |
 
-Have a quality RSS source to recommend? [Open an Issue](https://github.com/ginobefun/BestBlogs/issues).
+WeChat, X, Xiaoyuzhou and Bilibili feeds use conversion services and may be delayed. Some video feeds only notify you of new uploads. [Report a broken feed or suggest a source](https://github.com/ginobefun/BestBlogs/issues).
+
+**How BestBlogs and Dujian use these feeds**
+
+[BestBlogs](https://www.bestblogs.dev/) summarizes individual pieces and highlights key points. With Pro, your daily brief highlights items based on the sources you follow and your reading preferences.
+
+To follow a question over time, [browse public columns on Dujian](https://dujian.net/columns) for free. With Pro, [create a private column](https://dujian.net/). Try “How do engineering teams review AI-generated code? Prioritize first-hand accounts and skip product announcements.” Preview a sample issue and refine your preferences before subscribing.
 
 ---
 

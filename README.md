@@ -168,23 +168,23 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 **3,257 个来源 · 9 个主题 · 6 个平台**　更新于 2026 年 12 月 26 日 · [查看完整目录](./opml/README.md)
 
-做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。有人坚持写博客、提供 RSS，有人分享自己的订阅清单，也有人长期维护开源工具。我们把平时关注的来源去重、分类，整理成 23 份 OPML，分享给大家自由选用。
+做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。感谢坚持写作的作者、分享订阅清单的读者和维护开源工具的开发者。这次，我们也把自己关注的来源整理成 22 份 OPML，分享给大家。
 
-OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每个来源。只想读 BestBlogs 选出的内容，可以用[上一节的 RSS 地址](#7-订阅-bestblogs-的-rss)。
+OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每个来源。只想读 BestBlogs 选出的内容，可以订阅[上一节的 RSS 地址](#7-订阅-bestblogs-的-rss)。
 
 | 我想…… | 推荐下载 | 导入后会看到什么 |
 |---|---|---|
-| 先试读一周 | [精选入门包](./opml/bestblogs_starter.opml) | 36 个来源，每个主题各 2 个中文、2 个英文 |
-| 只追一个方向 | [按主题选](#按主题选) | 例如人工智能、财经经济或体育，每个主题一份文件 |
-| 把常用平台放进阅读器 | [按平台选](#按平台选) | 公众号、X、YouTube、B 站、小宇宙或独立网站 |
-| 只听播客、看视频或读某种语言 | [按内容类型或语言选](#按内容类型或语言选) | 例如全部 182 个播客，或全部 1,141 个中文来源 |
-| 建自己的来源库 | [完整订阅包](./opml/bestblogs_public_rss.opml) | 3,257 个来源，按文章、播客、视频和 X 分组 |
+| 先试读 | [精选入门包](./opml/bestblogs_starter.opml) | 36 个来源，每个主题各 2 个中文、2 个英文 |
+| 关注一个主题 | [按主题选](#按主题选) | 例如人工智能、财经经济或体育，每个主题一份文件 |
+| 按平台订阅 | [按平台选](#按平台选) | 公众号、X、YouTube、B 站、小宇宙或独立网站 |
+| 只听播客或只读中文 | [按内容类型或语言选](#按内容类型或语言选) | 例如全部 182 个播客，或全部 1,141 个中文来源 |
+| 自己筛选全部来源 | [完整订阅包](./opml/bestblogs_public_rss.opml) | 3,257 个来源，按文章、播客、视频和 X 分组 |
 
-**下载与导入**　点击文件名，在 GitHub 文件页点击 **Download raw file**，再在 RSS 阅读器中选择「导入 OPML」。先选一份即可。总包已包含所有分包，跨组导入可能重复。
+**导入方法**　点击订阅包名称，在 GitHub 文件页点 **Download raw file**，再到 RSS 阅读器选择「导入 OPML」。不同分组有重叠，先选一份即可。
 
 ### 按主题选
 
-| 订阅包 | 来源数 | 来源举例 |
+| 订阅包 | 来源数 | 代表来源 |
 |---|---:|---|
 | [人工智能](./opml/topics/ai.opml) | 676 | 机器之心 · Hugging Face |
 | [编程技术](./opml/topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
@@ -198,35 +198,38 @@ OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每
 
 ### 按平台选
 
-| 订阅包 | 来源数 |
-|---|---:|
-| [网站与独立播客](./opml/platforms/web.opml) | 1,563 |
-| [微信公众号](./opml/platforms/wechat.opml) | 671 |
-| [X / Twitter](./opml/platforms/x.opml) | 530 |
-| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 |
-| [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
-| [小宇宙](./opml/bestblogs_podcast_opml_all.opml) | 106 |
-
-只想听小宇宙就选 106 个来源的小宇宙包。还想听独立播客，直接选下方的全部播客包，已包含小宇宙。
+| 订阅包 | 来源数 | 代表来源 |
+|---|---:|---|
+| [网站与独立播客](./opml/platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
+| [微信公众号](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点LatePost |
+| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
+| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
+| [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 老师好我叫何同学 |
+| [小宇宙](./opml/bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
 
 ### 按内容类型或语言选
 
-| 订阅包 | 来源数 |
-|---|---:|
-| [全部文章](./opml/types/articles.opml) | 2,158 |
-| [全部播客](./opml/types/podcasts.opml) | 182 |
-| [全部视频](./opml/types/videos.opml) | 387 |
-| [X / Twitter](./opml/platforms/x.opml) | 530 |
+| 订阅包 | 来源数 | 代表来源 |
+|---|---:|---|
+| [全部文章](./opml/types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
+| [全部播客](./opml/types/podcasts.opml) | 182 | 面基 · Practical AI |
+| [全部视频](./opml/types/videos.opml) | 387 | 影视飓风 · Fireship |
+| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
 
-| 主要语言 | 来源数 |
-|---|---:|
-| [中文](./opml/languages/zh.opml) | 1,141 |
-| [英文](./opml/languages/en.opml) | 2,115 |
-| [韩文](./opml/languages/ko.opml) | 1 |
+「全部播客」已包含小宇宙的 106 档节目。「全部视频」已包含 YouTube 和 B 站，无需重复导入。
 
-**想持续跟进一个话题？** 可以先免费[浏览读见的公开专栏](https://dujian.net/columns)。有 Pro 权益的读者还可以在[读见网](https://dujian.net/)按兴趣创建私人专栏。比如写下「我想看团队如何评审 AI 生成的代码，多选一线复盘，少看新品发布」，先读样刊，满意后再定期收读。
+| 订阅包 | 来源数 | 代表来源 |
+|---|---:|---|
+| [中文](./opml/languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
+| [英文](./opml/languages/en.opml) | 2,115 | Martin Fowler · Aeon |
 
-有优质 RSS 源推荐？欢迎提 [Issue](https://github.com/ginobefun/BestBlogs/issues)。
+公众号、X、小宇宙和 B 站的订阅依赖转换服务，更新可能有延迟。部分视频源只提供更新提醒。[反馈失效链接或推荐新来源](https://github.com/ginobefun/BestBlogs/issues)
+
+**用 BestBlogs 挑文章，用读见跟进主题**
+
+[BestBlogs](https://www.bestblogs.dev/) 提炼单篇内容的摘要和要点，方便你决定是否细读。Pro 用户还可以通过「我的早报」，每天收到根据关注来源和阅读偏好选出的内容。
+
+想持续跟进一个问题，可以先免费[浏览读见的公开专栏](https://dujian.net/columns)。有 Pro 权益的读者可以在[读见网](https://dujian.net/)创建私人专栏。比如写下「我想看开发团队如何评审 AI 生成的代码，优先选有代码示例的实践文章，略过新品发布」，读过样刊再调整偏好。
 
 ---
 
