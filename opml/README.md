@@ -13,44 +13,44 @@
 
 ## 按主题
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [人工智能](topics/ai.opml) | 676 | 机器之心 · Hugging Face |
-| [编程技术](topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
-| [产品设计](topics/product-design.opml) | 194 | 辛未设计 · Figma |
-| [商业科技](topics/business-tech.opml) | 458 | 硅谷101 · Y Combinator |
-| [财经经济](topics/finance.opml) | 337 | 知行小酒馆 · 面基 |
-| [效率成长](topics/productivity.opml) | 238 | 神经现实 · Forte Labs |
-| [媒体资讯](topics/news.opml) | 264 | 人物 · Nieman Lab |
-| [生活文化](topics/culture.opml) | 450 | 看理想圆桌 · Aeon |
-| [体育](topics/sports.opml) | 188 | 体坛周报 · Cycling Weekly |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [人工智能（676）](topics/ai.opml) | 机器之心 · Hugging Face |
+| [编程技术（452）](topics/programming.opml) | 腾讯技术工程 · Martin Fowler |
+| [产品设计（194）](topics/product-design.opml) | 辛未设计 · Figma |
+| [商业科技（458）](topics/business-tech.opml) | 硅谷101 · Y Combinator |
+| [财经经济（337）](topics/finance.opml) | 知行小酒馆 · 面基 |
+| [效率成长（238）](topics/productivity.opml) | 神经现实 · Forte Labs |
+| [媒体资讯（264）](topics/news.opml) | 人物 · Nieman Lab |
+| [生活文化（450）](topics/culture.opml) | 看理想圆桌 · Aeon |
+| [体育（188）](topics/sports.opml) | 体坛周报 · Cycling Weekly |
 
 ## 按平台
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [网站与独立播客](platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [微信公众号](platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
-| [X / Twitter](platforms/x.opml) | 530 | Andrej Karpathy · swyx |
-| [YouTube](bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [B 站](bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
-| [小宇宙](bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [网站与独立播客（1,563）](platforms/web.opml) | Simon Willison · Paul Graham |
+| [微信公众号（671）](platforms/wechat.opml) | 机器之心 · 晚点 LatePost |
+| [X / Twitter（530）](platforms/x.opml) | Andrej Karpathy · swyx |
+| [YouTube（282）](bestblogs_youtube_opml_all.opml) | 跟李沐学AI · 3Blue1Brown |
+| [B 站（105）](bestblogs_bilibili_opml_all.opml) | 影视飓风 · 何同学 |
+| [小宇宙（106）](bestblogs_podcast_opml_all.opml) | 硅谷101 · 知行小酒馆 |
 
 ## 按内容类型或语言
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [全部文章](types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
-| [全部播客](types/podcasts.opml) | 182 | 面基 · Practical AI |
-| [全部视频](types/videos.opml) | 387 | 影视飓风 · Fireship |
-| [X / Twitter](platforms/x.opml) | 530 | Andrej Karpathy · swyx |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [全部文章（2,158）](types/articles.opml) | 腾讯技术工程 · Paul Graham |
+| [全部播客（182）](types/podcasts.opml) | 面基 · Practical AI |
+| [全部视频（387）](types/videos.opml) | 影视飓风 · Fireship |
+| [X / Twitter（530）](platforms/x.opml) | Andrej Karpathy · swyx |
 
 播客包包含小宇宙，视频包包含 YouTube 和 B 站，无需重复导入。
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [中文](languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
-| [英文](languages/en.opml) | 2,115 | Martin Fowler · Aeon |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [中文（1,141）](languages/zh.opml) | 神经现实 · 体坛周报 |
+| [英文（2,115）](languages/en.opml) | Martin Fowler · Aeon |
 
 公众号、X、小宇宙和 B 站的订阅依赖转换服务，更新可能有延迟。部分视频源只提供更新提醒。[反馈失效链接或推荐新来源](https://github.com/ginobefun/BestBlogs/issues)
 

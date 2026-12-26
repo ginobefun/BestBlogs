@@ -173,50 +173,50 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 - [精选入门包 · 36 个来源](./opml/bestblogs_starter.opml)　每个主题各选 2 个中文、2 个英文来源。
 - [完整订阅包 · 3,257 个来源](./opml/bestblogs_public_rss.opml)　按文章、播客、视频和 X 分组。
 
-按需下载　[按主题](#按主题选) · [按平台](#按平台选) · [按内容类型或语言](#按内容类型或语言选)
+[按主题](#按主题选) · [按平台](#按平台选) · [按类型或语言](#按内容类型或语言选)
 
 打开文件，点 **Download raw file**，再到阅读器选择「导入 OPML」。只想读精选内容，可以直接[订阅 BestBlogs 的 RSS](#7-订阅-bestblogs-的-rss)。
 
 ### 按主题选
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [人工智能](./opml/topics/ai.opml) | 676 | 机器之心 · Hugging Face |
-| [编程技术](./opml/topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
-| [产品设计](./opml/topics/product-design.opml) | 194 | 辛未设计 · Figma |
-| [商业科技](./opml/topics/business-tech.opml) | 458 | 硅谷101 · Y Combinator |
-| [财经经济](./opml/topics/finance.opml) | 337 | 知行小酒馆 · 面基 |
-| [效率成长](./opml/topics/productivity.opml) | 238 | 神经现实 · Forte Labs |
-| [媒体资讯](./opml/topics/news.opml) | 264 | 人物 · Nieman Lab |
-| [生活文化](./opml/topics/culture.opml) | 450 | 看理想圆桌 · Aeon |
-| [体育](./opml/topics/sports.opml) | 188 | 体坛周报 · Cycling Weekly |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [人工智能（676）](./opml/topics/ai.opml) | 机器之心 · Hugging Face |
+| [编程技术（452）](./opml/topics/programming.opml) | 腾讯技术工程 · Martin Fowler |
+| [产品设计（194）](./opml/topics/product-design.opml) | 辛未设计 · Figma |
+| [商业科技（458）](./opml/topics/business-tech.opml) | 硅谷101 · Y Combinator |
+| [财经经济（337）](./opml/topics/finance.opml) | 知行小酒馆 · 面基 |
+| [效率成长（238）](./opml/topics/productivity.opml) | 神经现实 · Forte Labs |
+| [媒体资讯（264）](./opml/topics/news.opml) | 人物 · Nieman Lab |
+| [生活文化（450）](./opml/topics/culture.opml) | 看理想圆桌 · Aeon |
+| [体育（188）](./opml/topics/sports.opml) | 体坛周报 · Cycling Weekly |
 
 ### 按平台选
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [网站与独立播客](./opml/platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [微信公众号](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
-| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
-| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
-| [小宇宙](./opml/bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [网站与独立播客（1,563）](./opml/platforms/web.opml) | Simon Willison · Paul Graham |
+| [微信公众号（671）](./opml/platforms/wechat.opml) | 机器之心 · 晚点 LatePost |
+| [X / Twitter（530）](./opml/platforms/x.opml) | Andrej Karpathy · swyx |
+| [YouTube（282）](./opml/bestblogs_youtube_opml_all.opml) | 跟李沐学AI · 3Blue1Brown |
+| [B 站（105）](./opml/bestblogs_bilibili_opml_all.opml) | 影视飓风 · 何同学 |
+| [小宇宙（106）](./opml/bestblogs_podcast_opml_all.opml) | 硅谷101 · 知行小酒馆 |
 
 ### 按内容类型或语言选
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [全部文章](./opml/types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
-| [全部播客](./opml/types/podcasts.opml) | 182 | 面基 · Practical AI |
-| [全部视频](./opml/types/videos.opml) | 387 | 影视飓风 · Fireship |
-| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [全部文章（2,158）](./opml/types/articles.opml) | 腾讯技术工程 · Paul Graham |
+| [全部播客（182）](./opml/types/podcasts.opml) | 面基 · Practical AI |
+| [全部视频（387）](./opml/types/videos.opml) | 影视飓风 · Fireship |
+| [X / Twitter（530）](./opml/platforms/x.opml) | Andrej Karpathy · swyx |
 
 播客包包含小宇宙，视频包包含 YouTube 和 B 站，无需重复导入。
 
-| 订阅包 | 数量 | 代表来源 |
-|---|---:|---|
-| [中文](./opml/languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
-| [英文](./opml/languages/en.opml) | 2,115 | Martin Fowler · Aeon |
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [中文（1,141）](./opml/languages/zh.opml) | 神经现实 · 体坛周报 |
+| [英文（2,115）](./opml/languages/en.opml) | Martin Fowler · Aeon |
 
 公众号、X、小宇宙和 B 站的订阅依赖转换服务，更新可能有延迟。部分视频源只提供更新提醒。[反馈失效链接或推荐新来源](https://github.com/ginobefun/BestBlogs/issues)
 
