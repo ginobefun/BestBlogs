@@ -6,8 +6,10 @@ The open web and open-source tools helped us build BestBlogs. To give back, we�
 
 Updated December 26, 2026 · **3,257 unique feeds**
 
-- [Starter pack](bestblogs_starter.opml) · 50 feeds. Popular feeds across nine topics, including 量子位, InfoQ 中文, TED and Aeon. All 50 come from the high and medium priority groups.
+- [Starter pack](bestblogs_starter.opml) · 50 feeds. 34 English and 16 Chinese feeds across nine topics. Read first-hand accounts from Simon Willison, GitHub and Cloudflare. We favor feeds that include the full article.
 - [Full collection](bestblogs_public_rss.opml) · All sources grouped by articles, podcasts, videos and X. Examples include 量子位 and InfoQ 中文.
+
+We selected 25 high-priority and 25 medium-priority article feeds, including 12 high-priority feeds in English. We sampled recent posts to check how much you can read in an RSS reader. Some posts still link out for the rest.
 
 **Import**　Open a file on GitHub, click **Download raw file**, then choose **Import OPML** in your RSS reader. Pick one file to start. Collections overlap.
 

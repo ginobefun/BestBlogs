@@ -170,7 +170,7 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。现在把订阅源整理成 25 份 OPML，分享给大家。
 
-- [精选入门包 · 50 个来源](./opml/bestblogs_starter.opml)　从高、中优先级中精选，兼顾关注人数和阅读量。9 个主题里有量子位、InfoQ 中文、《知行小酒馆》和 Aeon。
+- [精选入门包 · 50 个来源](./opml/bestblogs_starter.opml)　34 个英文源、16 个中文源，覆盖 9 个主题。优先选能在阅读器里读到全文的一手分享，比如 Simon Willison 的实测和 GitHub、Cloudflare 的工程实践。
 - [完整订阅包 · 3,257 个来源](./opml/bestblogs_public_rss.opml)　按文章、播客、视频和 X 分组。比如量子位、InfoQ 中文。
 
 [优先级](#按优先级选) · [主题](#按主题选) · [平台](#按平台选) · [类型和语言](#按内容类型或语言选)

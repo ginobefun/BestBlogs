@@ -170,7 +170,7 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 The open web and open-source tools helped us build BestBlogs. To give back, we’ve organized our feeds into 25 OPML files you can use in your own reader.
 
-- [Starter pack · 50 feeds](./opml/bestblogs_starter.opml) — Popular feeds across nine topics, including 量子位, InfoQ 中文, TED and Aeon. All 50 come from the high and medium priority groups.
+- [Starter pack · 50 feeds](./opml/bestblogs_starter.opml) — 34 English and 16 Chinese feeds across nine topics. Read first-hand accounts from Simon Willison, GitHub and Cloudflare. We favor feeds that include the full article.
 - [Full collection · 3,257 feeds](./opml/bestblogs_public_rss.opml) — Grouped into articles, podcasts, videos and X. Examples include 量子位 and InfoQ 中文.
 
 Choose by [priority](#choose-by-priority) · [topic](#choose-by-topic) · [platform](#choose-by-platform) · [format or language](#choose-by-format-or-language)
