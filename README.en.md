@@ -3,7 +3,7 @@
 > **Discover content truly worth your time.**  
 > BestBlogs is an AI-powered personal reading assistant.
 
-BestBlogs helps you find articles, podcasts and videos in English and Chinese across RSS feeds, newsletters, X and YouTube. Follow sources, personalize your daily brief or bring content into your own tools with [RSS collections](./opml/README.en.md), OpenAPI, the CLI and Skills.
+BestBlogs helps you find articles, podcasts and videos in English and Chinese across RSS feeds, newsletters, X and YouTube. Follow sources, personalize your daily brief or bring content into your own tools with [RSS collections](#8-rss-downloads), OpenAPI, the CLI and Skills.
 
 Want to follow a topic over time? **[Dujian (读见网 · dujian.net)](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-intro)** is a Chinese-language reading platform from BestBlogs. Read public columns for free or use Pro to create a private column around your interests.
 
@@ -146,7 +146,7 @@ Every Friday, **BestBlogs Weekly** delivers a hand-curated collection of the wee
 
 ---
 
-## 7. RSS Feeds
+## 7. BestBlogs RSS feeds
 
 Content feeds return up to 100 items by default. If your reader syncs frequently, add `limit=20` or `limit=50` to reduce downloads. You may miss older items if more than that many appear between syncs. The weekly and daily feeds have separate schedules.
 
@@ -162,11 +162,39 @@ Content feeds return up to 100 items by default. If your reader syncs frequently
 
 Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
-### RSS downloads
+---
 
-Updated December 26, 2026. Import the [36-feed starter pack](./opml/bestblogs_starter.opml), get the [full collection of 3,257 feeds](./opml/bestblogs_public_rss.opml), or [browse all OPML files by topic, platform, format and language](./opml/README.en.md).
+## 8. RSS downloads
 
-Open a file and choose **Download raw file**. Import the downloaded OPML in your reader. The full collection already includes the platform feeds below.
+**3,257 feeds · 9 topics · 6 platforms**　Updated December 26, 2026 · [Full directory](./opml/README.en.md)
+
+Import an OPML file to follow each source individually in your reader. To read a single stream curated by BestBlogs, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds) above.
+
+| I want to… | Start here | What I get |
+|---|---|---|
+| Try a week of reading | [Starter pack](./opml/bestblogs_starter.opml) | 36 feeds, two in Chinese and two in English per topic |
+| Follow one subject | [Choose by topic](#choose-by-topic) | One file per subject, from AI to finance to sports |
+| Bring a platform into my reader | [Choose by platform](#choose-by-platform) | WeChat, X, YouTube, Bilibili, Xiaoyuzhou or independent sites |
+| Pick a format or language | [Choose by format or language](#choose-by-format-or-language) | For example, all 182 podcasts or all 1,141 Chinese feeds |
+| Build my own directory | [Full collection](./opml/bestblogs_public_rss.opml) | 3,257 feeds grouped into articles, podcasts, videos and X |
+
+**How to import**　Open a file, choose **Download raw file** on GitHub, then import the OPML file in your RSS reader. Start with one file. The full collection includes all subsets, and files from different sections overlap.
+
+### Choose by topic
+
+| Collection | Feeds | Examples |
+|---|---:|---|
+| [Artificial Intelligence](./opml/topics/ai.opml) | 676 | 机器之心 · Hugging Face |
+| [Programming & Technology](./opml/topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
+| [Product & Design](./opml/topics/product-design.opml) | 194 | 辛未设计 · Figma |
+| [Business & Technology](./opml/topics/business-tech.opml) | 458 | 硅谷101 · Y Combinator |
+| [Finance & Economics](./opml/topics/finance.opml) | 337 | 知行小酒馆 · 面基 |
+| [Productivity & Growth](./opml/topics/productivity.opml) | 238 | 神经现实 · Forte Labs |
+| [News & Media](./opml/topics/news.opml) | 264 | 人物 · Nieman Lab |
+| [Lifestyle & Culture](./opml/topics/culture.opml) | 450 | 看理想圆桌 · Aeon |
+| [Sports](./opml/topics/sports.opml) | 188 | 体坛周报 · Cycling Weekly |
+
+### Choose by platform
 
 | Collection | Feeds |
 |---|---:|
@@ -177,9 +205,27 @@ Open a file and choose **Download raw file**. Import the downloaded OPML in your
 | [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
 | [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 |
 
-The [original Wechat2RSS snapshot](./opml/bestblogs_wechat2rss_opml_all.opml) contains 660 accounts as of December 22, 2026. It overlaps with the active WeChat collection.
+Choose Xiaoyuzhou for those 106 shows alone. To include independent podcasts too, choose All podcasts below. It already includes Xiaoyuzhou.
 
-### Earlier curated OPML files
+### Choose by format or language
+
+| Collection | Feeds |
+|---|---:|
+| [All articles](./opml/types/articles.opml) | 2,158 |
+| [All podcasts](./opml/types/podcasts.opml) | 182 |
+| [All videos](./opml/types/videos.opml) | 387 |
+| [X / Twitter](./opml/platforms/x.opml) | 530 |
+
+| Language | Feeds |
+|---|---:|
+| [Chinese](./opml/languages/zh.opml) | 1,141 |
+| [English](./opml/languages/en.opml) | 2,115 |
+| [Korean](./opml/languages/ko.opml) | 1 |
+
+<details>
+<summary>Earlier collections and the Wechat2RSS snapshot</summary>
+
+The [original Wechat2RSS snapshot](./opml/bestblogs_wechat2rss_opml_all.opml) contains 660 accounts as of December 22, 2026. For everyday use, choose [active WeChat feeds](./opml/platforms/wechat.opml). The lists overlap.
 
 - **All (400)**: [BestBlogs_RSS_ALL.opml](./BestBlogs_RSS_ALL.opml)
 - **Articles (170)**: [BestBlogs_RSS_Articles.opml](./BestBlogs_RSS_Articles.opml)
@@ -187,11 +233,13 @@ The [original Wechat2RSS snapshot](./opml/bestblogs_wechat2rss_opml_all.opml) co
 - **Videos (40)**: [BestBlogs_RSS_Videos.opml](./BestBlogs_RSS_Videos.opml)
 - **Twitter (160)**: [BestBlogs_RSS_Twitters.opml](./BestBlogs_RSS_Twitters.opml)
 
+</details>
+
 Have a quality RSS source to recommend? [Open an Issue](https://github.com/ginobefun/BestBlogs/issues).
 
 ---
 
-## 8. OpenAPI v2
+## 9. OpenAPI v2
 
 BestBlogs v2 API is open to developers, providing content discovery, reading, and personal data management.
 
@@ -213,7 +261,7 @@ Typical flow: Auth → Intake (build profile) → Discover (find content) → Re
 
 ---
 
-## 9. CLI & Agent Skills
+## 10. CLI & Agent Skills
 
 ### @bestblogs/cli
 
@@ -265,7 +313,7 @@ After install, just say:
 
 ---
 
-## 10. Build in Public
+## 11. Build in Public
 
 BestBlogs and Dujian are built in public. Here are behind-the-scenes posts on product decisions and technical implementation:
 
@@ -283,7 +331,7 @@ BestBlogs and Dujian are built in public. Here are behind-the-scenes posts on pr
 
 ---
 
-## 11. Docs & Resources
+## 12. Docs & Resources
 
 ### Product, Brand & Design Docs
 
@@ -311,7 +359,7 @@ Historical v1 API docs and early materials live in `archive/` and Git history.
 
 ---
 
-## 12. How It Works
+## 13. How It Works
 
 ### AI Content Processing & Column Curation Pipeline
 
@@ -337,7 +385,7 @@ Early v1.0 Dify workflow DSLs remain preserved in this repository as an open ref
 
 ---
 
-## 13. Community & Support
+## 14. Community & Support
 
 If you're interested in RSS, AI-powered reading, column curation, agent workflows, or high-quality sources, follow BestBlogs and Dujian here:
 

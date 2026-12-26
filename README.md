@@ -3,7 +3,7 @@
 > **Discover content truly worth your time.**  
 > 发现真正适合你的高质量内容 —— BestBlogs 是 AI 驱动的私人阅读助手。
 
-BestBlogs 帮你从 RSS、Newsletter、X、YouTube 和播客中发现值得读的中英文内容。你可以关注来源、定制早报，也可以通过 [RSS 订阅包](./opml/README.md)、OpenAPI、CLI 和 Skills 把内容接入自己的工具。
+BestBlogs 帮你从 RSS、Newsletter、X、YouTube 和播客中发现值得读的中英文内容。你可以关注来源、定制早报，也可以通过 [RSS 订阅包](#8-rss-订阅下载)、OpenAPI、CLI 和 Skills 把内容接入自己的工具。
 
 想长期跟进一个话题？在 BestBlogs 出品的 **[读见网（dujian.net）](https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=dujian-intro)**，你可以免费读公开专栏，或用 Pro 把自己的阅读偏好写成一份定期更新的私人专栏。
 
@@ -146,7 +146,7 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 ---
 
-## 7. RSS 订阅
+## 7. 订阅 BestBlogs 的 RSS
 
 内容订阅默认最多返回 100 条。阅读器同步频繁时，可在地址里加 `limit=20` 或 `limit=50`，减少下载量。两次同步之间新增内容超过上限时，阅读器可能漏掉较早的条目。周刊和早报单独提供订阅。
 
@@ -162,24 +162,70 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 更多参数说明见 [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)。
 
-### RSS 订阅下载
+---
 
-2026 年 12 月 26 日更新。第一次使用可以先导入 [36 个精选来源](./opml/bestblogs_starter.opml)，也可以下载[完整订阅包（3,257 个来源）](./opml/bestblogs_public_rss.opml)，或[按主题、平台、内容类型和语言挑选](./opml/README.md)。
+## 8. RSS 订阅下载
 
-打开文件后点击 **Download raw file**，再将 OPML 导入 RSS 阅读器。完整订阅包已包含下表各平台的来源。
+**3,257 个来源 · 9 个主题 · 6 个平台**　更新于 2026 年 12 月 26 日 · [查看完整目录](./opml/README.md)
 
-| 来源 | 数量 |
+OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每个来源。只想读 BestBlogs 选出的内容，可以用[上一节的 RSS 地址](#7-订阅-bestblogs-的-rss)。
+
+| 我想…… | 推荐下载 | 导入后会看到什么 |
+|---|---|---|
+| 先试读一周 | [精选入门包](./opml/bestblogs_starter.opml) | 36 个来源，每个主题各 2 个中文、2 个英文 |
+| 只追一个方向 | [按主题选](#按主题选) | 例如人工智能、财经经济或体育，每个主题一份文件 |
+| 把常用平台放进阅读器 | [按平台选](#按平台选) | 公众号、X、YouTube、B 站、小宇宙或独立网站 |
+| 只听播客、看视频或读某种语言 | [按内容类型或语言选](#按内容类型或语言选) | 例如全部 182 个播客，或全部 1,141 个中文来源 |
+| 建自己的来源库 | [完整订阅包](./opml/bestblogs_public_rss.opml) | 3,257 个来源，按文章、播客、视频和 X 分组 |
+
+**下载与导入**　点击文件名，在 GitHub 文件页点击 **Download raw file**，再在 RSS 阅读器中选择「导入 OPML」。先选一份即可。总包已包含各分包，跨组导入会有重叠。
+
+### 按主题选
+
+| 订阅包 | 来源数 | 来源举例 |
+|---|---:|---|
+| [人工智能](./opml/topics/ai.opml) | 676 | 机器之心 · Hugging Face |
+| [编程技术](./opml/topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
+| [产品设计](./opml/topics/product-design.opml) | 194 | 辛未设计 · Figma |
+| [商业科技](./opml/topics/business-tech.opml) | 458 | 硅谷101 · Y Combinator |
+| [财经经济](./opml/topics/finance.opml) | 337 | 知行小酒馆 · 面基 |
+| [效率成长](./opml/topics/productivity.opml) | 238 | 神经现实 · Forte Labs |
+| [媒体资讯](./opml/topics/news.opml) | 264 | 人物 · Nieman Lab |
+| [生活文化](./opml/topics/culture.opml) | 450 | 看理想圆桌 · Aeon |
+| [体育](./opml/topics/sports.opml) | 188 | 体坛周报 · Cycling Weekly |
+
+### 按平台选
+
+| 订阅包 | 来源数 |
 |---|---:|
 | [网站与独立播客](./opml/platforms/web.opml) | 1,563 |
-| [在用公众号](./opml/platforms/wechat.opml) | 671 |
+| [微信公众号](./opml/platforms/wechat.opml) | 671 |
 | [X / Twitter](./opml/platforms/x.opml) | 530 |
 | [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 |
 | [B 站](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
 | [小宇宙](./opml/bestblogs_podcast_opml_all.opml) | 106 |
 
-另存 [Wechat2RSS 上游原始清单](./opml/bestblogs_wechat2rss_opml_all.opml)，含 2026 年 12 月 22 日的 660 个公众号，与在用公众号清单有重叠。
+只想听小宇宙就选 106 个来源的小宇宙包。还想听独立播客，直接选下方的全部播客包，已包含小宇宙。
 
-### 早期精选订阅清单
+### 按内容类型或语言选
+
+| 订阅包 | 来源数 |
+|---|---:|
+| [全部文章](./opml/types/articles.opml) | 2,158 |
+| [全部播客](./opml/types/podcasts.opml) | 182 |
+| [全部视频](./opml/types/videos.opml) | 387 |
+| [X / Twitter](./opml/platforms/x.opml) | 530 |
+
+| 主要语言 | 来源数 |
+|---|---:|
+| [中文](./opml/languages/zh.opml) | 1,141 |
+| [英文](./opml/languages/en.opml) | 2,115 |
+| [韩文](./opml/languages/ko.opml) | 1 |
+
+<details>
+<summary>历史清单与 Wechat2RSS 上游快照</summary>
+
+[Wechat2RSS 上游原始清单](./opml/bestblogs_wechat2rss_opml_all.opml) 保存了 2026 年 12 月 22 日的 660 个公众号。日常订阅建议选[微信公众号包](./opml/platforms/wechat.opml)，两份清单有重叠。
 
 - **全部（400 个）**：[BestBlogs_RSS_ALL.opml](./BestBlogs_RSS_ALL.opml)
 - **文章（170 个）**：[BestBlogs_RSS_Articles.opml](./BestBlogs_RSS_Articles.opml)
@@ -187,11 +233,13 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 - **视频（40 个）**：[BestBlogs_RSS_Videos.opml](./BestBlogs_RSS_Videos.opml)
 - **Twitter（160 个）**：[BestBlogs_RSS_Twitters.opml](./BestBlogs_RSS_Twitters.opml)
 
+</details>
+
 有优质 RSS 源推荐？欢迎提 [Issue](https://github.com/ginobefun/BestBlogs/issues)。
 
 ---
 
-## 8. 开放 API（v2）
+## 9. 开放 API（v2）
 
 BestBlogs v2 API 面向开发者开放，提供内容发现、阅读与个人数据管理能力。
 
@@ -213,7 +261,7 @@ BestBlogs v2 API 面向开发者开放，提供内容发现、阅读与个人数
 
 ---
 
-## 9. CLI & Agent Skills
+## 10. CLI & Agent Skills
 
 ### @bestblogs/cli
 
@@ -265,7 +313,7 @@ npx @bestblogs/skills upgrade     # 升级到最新版
 
 ---
 
-## 10. Build in Public
+## 11. Build in Public
 
 BestBlogs 与读见完全公开建造过程，以下是部分建造日志与背后的思考：
 
@@ -283,7 +331,7 @@ BestBlogs 与读见完全公开建造过程，以下是部分建造日志与背�
 
 ---
 
-## 11. 文档与资源
+## 12. 文档与资源
 
 ### 产品、品牌与设计文档
 
@@ -311,7 +359,7 @@ v1 API 与早期资料仅存 Git 历史与 `archive/` 目录。
 
 ---
 
-## 12. 实现原理
+## 13. 实现原理
 
 ### AI 内容处理与专栏选编流水线
 
@@ -337,7 +385,7 @@ v1 API 与早期资料仅存 Git 历史与 `archive/` 目录。
 
 ---
 
-## 13. 支持与交流
+## 14. 支持与交流
 
 如果你对 RSS、AI 阅读、专栏策展、Agent 工作流和高质量信息源感兴趣，可以通过以下渠道继续关注 BestBlogs 与读见：
 
