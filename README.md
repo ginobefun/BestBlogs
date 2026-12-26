@@ -168,55 +168,69 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 **3,257 个来源 · 9 个主题 · 6 个平台**　更新于 2026 年 12 月 26 日 · [查看完整目录](./opml/README.md)
 
-做 BestBlogs 这几年，我们受益于开放的互联网和开源社区。这次也把自己关注的来源整理成 22 份 OPML，分享给大家。
+做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。现在把订阅源整理成 25 份 OPML，分享给大家。
 
-- [精选入门包 · 36 个来源](./opml/bestblogs_starter.opml)　每个主题各选 2 个中文、2 个英文来源。
-- [完整订阅包 · 3,257 个来源](./opml/bestblogs_public_rss.opml)　按文章、播客、视频和 X 分组。
+- [精选入门包 · 36 个来源](./opml/bestblogs_starter.opml)　每个主题各选 2 个中文、2 个英文来源。比如机器之心、腾讯技术工程。
+- [完整订阅包 · 3,257 个来源](./opml/bestblogs_public_rss.opml)　按文章、播客、视频和 X 分组。比如量子位、InfoQ 中文。
 
-[按主题](#按主题选) · [按平台](#按平台选) · [按类型或语言](#按内容类型或语言选)
+[优先级](#按优先级选) · [主题](#按主题选) · [平台](#按平台选) · [类型和语言](#按内容类型或语言选)
 
 打开文件，点 **Download raw file**，再到阅读器选择「导入 OPML」。只想读精选内容，可以直接[订阅 BestBlogs 的 RSS](#7-订阅-bestblogs-的-rss)。
+
+**让 AI 帮你挑**　把这页发给 AI，说明你关心的话题，请它推荐两份订阅包。下载后把 OPML 一起发给它，让它选出 8 个与你兴趣相符的来源、2 个能拓宽视野的来源，保留原始订阅地址。
+
+### 按优先级选
+
+这三份按 BestBlogs 的优先级划分，互不重复。想少订一点，先看高优先级包。
+
+| 订阅包（来源数） | 代表来源 |
+|---|---|
+| [高优先级（107）](./opml/priorities/high.opml) | InfoQ 中文 · 腾讯科技 |
+| [中优先级（658）](./opml/priorities/medium.opml) | 量子位 · 机器之心 |
+| [普通优先级（2,492）](./opml/priorities/normal.opml) | Berryxia.AI · 卫斯理 |
+
+各文件夹按 BestBlogs 关注人数、近三个月阅读量和同期更新频率综合排序。部分阅读器导入后会按名称重新排列。
 
 ### 按主题选
 
 | 订阅包（来源数） | 代表来源 |
 |---|---|
-| [人工智能（676）](./opml/topics/ai.opml) | 机器之心 · Hugging Face |
-| [编程技术（452）](./opml/topics/programming.opml) | 腾讯技术工程 · Martin Fowler |
-| [产品设计（194）](./opml/topics/product-design.opml) | 辛未设计 · Figma |
-| [商业科技（458）](./opml/topics/business-tech.opml) | 硅谷101 · Y Combinator |
-| [财经经济（337）](./opml/topics/finance.opml) | 知行小酒馆 · 面基 |
-| [效率成长（238）](./opml/topics/productivity.opml) | 神经现实 · Forte Labs |
-| [媒体资讯（264）](./opml/topics/news.opml) | 人物 · Nieman Lab |
-| [生活文化（450）](./opml/topics/culture.opml) | 看理想圆桌 · Aeon |
-| [体育（188）](./opml/topics/sports.opml) | 体坛周报 · Cycling Weekly |
+| [人工智能（676）](./opml/topics/ai.opml) | 量子位 · 机器之心 |
+| [编程技术（452）](./opml/topics/programming.opml) | InfoQ 中文 · InfoQ (EN) |
+| [产品设计（194）](./opml/topics/product-design.opml) | 人人都是产品经理 · Ding |
+| [商业科技（458）](./opml/topics/business-tech.opml) | 腾讯科技 · Founder Park |
+| [财经经济（337）](./opml/topics/finance.opml) | 财联社 · 华尔街见闻 |
+| [效率成长（238）](./opml/topics/productivity.opml) | 笔记侠 · 罗辑思维 |
+| [媒体资讯（264）](./opml/topics/news.opml) | 爱范儿 · 人民日报 |
+| [生活文化（450）](./opml/topics/culture.opml) | 槽边往事 · 三联生活周刊 |
+| [体育（188）](./opml/topics/sports.opml) | 张佳玮写字的地方 · 体坛周报 |
 
 ### 按平台选
 
 | 订阅包（来源数） | 代表来源 |
 |---|---|
-| [网站与独立播客（1,563）](./opml/platforms/web.opml) | Simon Willison · Paul Graham |
-| [微信公众号（671）](./opml/platforms/wechat.opml) | 机器之心 · 晚点 LatePost |
-| [X / Twitter（530）](./opml/platforms/x.opml) | Andrej Karpathy · swyx |
-| [YouTube（282）](./opml/bestblogs_youtube_opml_all.opml) | 跟李沐学AI · 3Blue1Brown |
-| [B 站（105）](./opml/bestblogs_bilibili_opml_all.opml) | 影视飓风 · 何同学 |
-| [小宇宙（106）](./opml/bestblogs_podcast_opml_all.opml) | 硅谷101 · 知行小酒馆 |
+| [网站与独立播客（1,563）](./opml/platforms/web.opml) | 量子位 · InfoQ (EN) |
+| [微信公众号（671）](./opml/platforms/wechat.opml) | InfoQ 中文 · 机器之心 |
+| [X / Twitter（530）](./opml/platforms/x.opml) | 宝玉 · OpenAI |
+| [YouTube（282）](./opml/bestblogs_youtube_opml_all.opml) | AI Engineer · OpenAI |
+| [B 站（105）](./opml/bestblogs_bilibili_opml_all.opml) | 晚点 LatePost · 二次元的Datawhale |
+| [小宇宙（106）](./opml/bestblogs_podcast_opml_all.opml) | 张小珺商业访谈录 · 跨国串门儿计划 |
 
 ### 按内容类型或语言选
 
 | 订阅包（来源数） | 代表来源 |
 |---|---|
-| [全部文章（2,158）](./opml/types/articles.opml) | 腾讯技术工程 · Paul Graham |
-| [全部播客（182）](./opml/types/podcasts.opml) | 面基 · Practical AI |
-| [全部视频（387）](./opml/types/videos.opml) | 影视飓风 · Fireship |
-| [X / Twitter（530）](./opml/platforms/x.opml) | Andrej Karpathy · swyx |
+| [全部文章（2,158）](./opml/types/articles.opml) | 量子位 · InfoQ 中文 |
+| [全部播客（182）](./opml/types/podcasts.opml) | 张小珺商业访谈录 · 跨国串门儿计划 |
+| [全部视频（387）](./opml/types/videos.opml) | AI Engineer · OpenAI |
+| [X / Twitter（530）](./opml/platforms/x.opml) | 宝玉 · OpenAI |
 
 播客包包含小宇宙，视频包包含 YouTube 和 B 站，无需重复导入。
 
 | 订阅包（来源数） | 代表来源 |
 |---|---|
-| [中文（1,141）](./opml/languages/zh.opml) | 神经现实 · 体坛周报 |
-| [英文（2,115）](./opml/languages/en.opml) | Martin Fowler · Aeon |
+| [中文（1,141）](./opml/languages/zh.opml) | 量子位 · InfoQ 中文 |
+| [英文（2,115）](./opml/languages/en.opml) | InfoQ (EN) · Hugging Face Blog |
 
 公众号、X、小宇宙和 B 站的订阅依赖转换服务，更新可能有延迟。部分视频源只提供更新提醒。[反馈失效链接或推荐新来源](https://github.com/ginobefun/BestBlogs/issues)
 

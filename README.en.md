@@ -168,55 +168,69 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 **3,257 feeds · 9 topics · 6 platforms**　Updated December 26, 2026 · [Full directory](./opml/README.en.md)
 
-We found many of our favorite writers through the open web, shared reading lists and open-source tools. To give back, we’ve organized the feeds we follow into 22 OPML files you can import into your own reader.
+The open web and open-source tools helped us build BestBlogs. To give back, we’ve organized our feeds into 25 OPML files you can use in your own reader.
 
-- [Starter pack · 36 feeds](./opml/bestblogs_starter.opml) — Two Chinese and two English sources for each of nine topics.
-- [Full collection · 3,257 feeds](./opml/bestblogs_public_rss.opml) — Grouped into articles, podcasts, videos and X.
+- [Starter pack · 36 feeds](./opml/bestblogs_starter.opml) — Two Chinese and two English sources for each of nine topics. Examples include 机器之心 and 腾讯技术工程.
+- [Full collection · 3,257 feeds](./opml/bestblogs_public_rss.opml) — Grouped into articles, podcasts, videos and X. Examples include 量子位 and InfoQ 中文.
 
-Choose by [topic](#choose-by-topic) · [platform](#choose-by-platform) · [format or language](#choose-by-format-or-language)
+Choose by [priority](#choose-by-priority) · [topic](#choose-by-topic) · [platform](#choose-by-platform) · [format or language](#choose-by-format-or-language)
 
 Open a file and choose **Download raw file**, then **Import OPML** in your reader. To follow our editorial picks in one stream, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds).
+
+**Try this with an AI assistant**　Share this page and ask it to suggest two collections based on your interests. Attach the downloaded OPML files to narrow the list to ten feeds, including two outside your usual reading. Ask it to keep the original feed URLs.
+
+### Choose by priority
+
+These three collections group feeds by their priority at BestBlogs. Each feed appears in just one of them. Start with high priority for the shortest list.
+
+| Collection | Feeds | Examples |
+|---|---:|---|
+| [High priority](./opml/priorities/high.opml) | 107 | InfoQ 中文 · 腾讯科技 |
+| [Medium priority](./opml/priorities/medium.opml) | 658 | 量子位 · 机器之心 |
+| [Normal priority](./opml/priorities/normal.opml) | 2,492 | Berryxia.AI · 卫斯理 |
+
+Within each folder, feeds are ordered by BestBlogs followers, reads in the past three months and how often new items appeared over that period. Readers that sort alphabetically may change the order.
 
 ### Choose by topic
 
 | Collection | Feeds | Examples |
 |---|---:|---|
-| [Artificial Intelligence](./opml/topics/ai.opml) | 676 | 机器之心 · Hugging Face |
-| [Programming & Technology](./opml/topics/programming.opml) | 452 | 腾讯技术工程 · Martin Fowler |
-| [Product & Design](./opml/topics/product-design.opml) | 194 | 辛未设计 · Figma |
-| [Business & Technology](./opml/topics/business-tech.opml) | 458 | 硅谷101 · Y Combinator |
-| [Finance & Economics](./opml/topics/finance.opml) | 337 | 知行小酒馆 · 面基 |
-| [Productivity & Growth](./opml/topics/productivity.opml) | 238 | 神经现实 · Forte Labs |
-| [News & Media](./opml/topics/news.opml) | 264 | 人物 · Nieman Lab |
-| [Lifestyle & Culture](./opml/topics/culture.opml) | 450 | 看理想圆桌 · Aeon |
-| [Sports](./opml/topics/sports.opml) | 188 | 体坛周报 · Cycling Weekly |
+| [Artificial Intelligence](./opml/topics/ai.opml) | 676 | 量子位 · 机器之心 |
+| [Programming & Technology](./opml/topics/programming.opml) | 452 | InfoQ 中文 · InfoQ (EN) |
+| [Product & Design](./opml/topics/product-design.opml) | 194 | 人人都是产品经理 · Ding |
+| [Business & Technology](./opml/topics/business-tech.opml) | 458 | 腾讯科技 · Founder Park |
+| [Finance & Economics](./opml/topics/finance.opml) | 337 | 财联社 · 华尔街见闻 |
+| [Productivity & Growth](./opml/topics/productivity.opml) | 238 | 笔记侠 · 罗辑思维 |
+| [News & Media](./opml/topics/news.opml) | 264 | 爱范儿 · 人民日报 |
+| [Lifestyle & Culture](./opml/topics/culture.opml) | 450 | 槽边往事 · 三联生活周刊 |
+| [Sports](./opml/topics/sports.opml) | 188 | 张佳玮写字的地方 · 体坛周报 |
 
 ### Choose by platform
 
 | Collection | Feeds | Examples |
 |---|---:|---|
-| [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 | Simon Willison · Paul Graham |
-| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 | 机器之心 · 晚点 LatePost |
-| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
-| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | 跟李沐学AI · 3Blue1Brown |
-| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 影视飓风 · 何同学 |
-| [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 | 硅谷101 · 知行小酒馆 |
+| [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 | 量子位 · InfoQ (EN) |
+| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 | InfoQ 中文 · 机器之心 |
+| [X / Twitter](./opml/platforms/x.opml) | 530 | 宝玉 · OpenAI |
+| [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 | AI Engineer · OpenAI |
+| [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 | 晚点 LatePost · 二次元的Datawhale |
+| [Xiaoyuzhou](./opml/bestblogs_podcast_opml_all.opml) | 106 | 张小珺商业访谈录 · 跨国串门儿计划 |
 
 ### Choose by format or language
 
 | Collection | Feeds | Examples |
 |---|---:|---|
-| [All articles](./opml/types/articles.opml) | 2,158 | 腾讯技术工程 · Anthropic Engineering |
-| [All podcasts](./opml/types/podcasts.opml) | 182 | 面基 · Practical AI |
-| [All videos](./opml/types/videos.opml) | 387 | 影视飓风 · Fireship |
-| [X / Twitter](./opml/platforms/x.opml) | 530 | Andrej Karpathy · swyx |
+| [All articles](./opml/types/articles.opml) | 2,158 | 量子位 · InfoQ 中文 |
+| [All podcasts](./opml/types/podcasts.opml) | 182 | 张小珺商业访谈录 · 跨国串门儿计划 |
+| [All videos](./opml/types/videos.opml) | 387 | AI Engineer · OpenAI |
+| [X / Twitter](./opml/platforms/x.opml) | 530 | 宝玉 · OpenAI |
 
 The podcast collection includes all 106 Xiaoyuzhou shows. The video collection covers both YouTube and Bilibili.
 
 | Collection | Feeds | Examples |
 |---|---:|---|
-| [Chinese](./opml/languages/zh.opml) | 1,141 | 神经现实 · 体坛周报 |
-| [English](./opml/languages/en.opml) | 2,115 | Martin Fowler · Aeon |
+| [Chinese](./opml/languages/zh.opml) | 1,141 | 量子位 · InfoQ 中文 |
+| [English](./opml/languages/en.opml) | 2,115 | InfoQ (EN) · Hugging Face Blog |
 
 WeChat, X, Xiaoyuzhou and Bilibili feeds use conversion services and may be delayed. Some video feeds only notify you of new uploads. [Report a broken feed or suggest a source](https://github.com/ginobefun/BestBlogs/issues).
 
