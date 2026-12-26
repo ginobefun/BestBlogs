@@ -14,7 +14,7 @@ cover: https://media.ginonotes.com/covers/bestblogs-sources-part1-cover.jpeg
 
 这些来源已整理为 OPML，可直接导入 RSS 阅读器；也会作为 BestBlogs 后续公共来源池和个性化阅读流的一部分，持续维护。
 
-**OPML 下载地址：** [https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_wechat2rss_opml_all.opml](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_wechat2rss_opml_all.opml)
+[下载最新的微信公众号订阅包（按主题分组）](../opml/platforms/wechat.opml)
 
 后续还会继续分享 X / Twitter 高质量账号、播客与 YouTube 频道，以及 AI、编程、商业科技、投资财经等重点领域的来源清单。
 
@@ -551,4 +551,4 @@ BestBlogs 是 AI 驱动的私人阅读助手，可以帮你关注来源、筛选
 
 **访问地址：** [https://www.bestblogs.dev](https://www.bestblogs.dev)
 
-**OPML 下载地址：** [https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_wechat2rss_opml_all.opml](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_wechat2rss_opml_all.opml)
+[下载最新的微信公众号订阅包（按主题分组）](../opml/platforms/wechat.opml)
