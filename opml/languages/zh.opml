@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>BestBlogs · Chinese</title>
+    <title>中文 / Chinese (1,141) · BestBlogs 整理</title>
+    <dateModified>Sat, 26 Dec 2026 03:23:46 GMT</dateModified>
+    <ownerName>BestBlogs</ownerName>
+    <ownerId>https://www.bestblogs.dev/</ownerId>
   </head>
   <body>
     <outline text="人工智能 / Artificial Intelligence" title="人工智能 / Artificial Intelligence">

@@ -168,6 +168,8 @@ npx @bestblogs/skills           # 一键安装所有 Skills
 
 **3,257 个来源 · 9 个主题 · 6 个平台**　更新于 2026 年 12 月 26 日 · [查看完整目录](./opml/README.md)
 
+做 BestBlogs 这几年，我们从开放的互联网和开源社区受益良多。有人坚持写博客、提供 RSS，有人分享自己的订阅清单，也有人长期维护开源工具。我们把平时关注的来源去重、分类，整理成 23 份 OPML，分享给大家自由选用。
+
 OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每个来源。只想读 BestBlogs 选出的内容，可以用[上一节的 RSS 地址](#7-订阅-bestblogs-的-rss)。
 
 | 我想…… | 推荐下载 | 导入后会看到什么 |
@@ -178,7 +180,7 @@ OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每
 | 只听播客、看视频或读某种语言 | [按内容类型或语言选](#按内容类型或语言选) | 例如全部 182 个播客，或全部 1,141 个中文来源 |
 | 建自己的来源库 | [完整订阅包](./opml/bestblogs_public_rss.opml) | 3,257 个来源，按文章、播客、视频和 X 分组 |
 
-**下载与导入**　点击文件名，在 GitHub 文件页点击 **Download raw file**，再在 RSS 阅读器中选择「导入 OPML」。先选一份即可。总包已包含各分包，跨组导入会有重叠。
+**下载与导入**　点击文件名，在 GitHub 文件页点击 **Download raw file**，再在 RSS 阅读器中选择「导入 OPML」。先选一份即可。总包已包含所有分包，跨组导入可能重复。
 
 ### 按主题选
 
@@ -222,18 +224,7 @@ OPML 是一份订阅清单。导入后，阅读器会分别订阅清单中的每
 | [英文](./opml/languages/en.opml) | 2,115 |
 | [韩文](./opml/languages/ko.opml) | 1 |
 
-<details>
-<summary>历史清单与 Wechat2RSS 上游快照</summary>
-
-[Wechat2RSS 上游原始清单](./opml/bestblogs_wechat2rss_opml_all.opml) 保存了 2026 年 12 月 22 日的 660 个公众号。日常订阅建议选[微信公众号包](./opml/platforms/wechat.opml)，两份清单有重叠。
-
-- **全部（400 个）**：[BestBlogs_RSS_ALL.opml](./BestBlogs_RSS_ALL.opml)
-- **文章（170 个）**：[BestBlogs_RSS_Articles.opml](./BestBlogs_RSS_Articles.opml)
-- **播客（30 个）**：[BestBlogs_RSS_Podcasts.opml](./BestBlogs_RSS_Podcasts.opml)
-- **视频（40 个）**：[BestBlogs_RSS_Videos.opml](./BestBlogs_RSS_Videos.opml)
-- **Twitter（160 个）**：[BestBlogs_RSS_Twitters.opml](./BestBlogs_RSS_Twitters.opml)
-
-</details>
+**想持续跟进一个话题？** 可以先免费[浏览读见的公开专栏](https://dujian.net/columns)。有 Pro 权益的读者还可以在[读见网](https://dujian.net/)按兴趣创建私人专栏。比如写下「我想看团队如何评审 AI 生成的代码，多选一线复盘，少看新品发布」，先读样刊，满意后再定期收读。
 
 有优质 RSS 源推荐？欢迎提 [Issue](https://github.com/ginobefun/BestBlogs/issues)。
 

@@ -307,7 +307,7 @@ AI 类是 BestBlogs 收录最多的分类，播客侧重中文圈对 AI 产业�
 
 ## 最后
 
-订阅源分享系列目前已完成两波：[375 个微信公众号（第一波）](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_wechat2rss_opml_all.opml)、[57 个播客](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_podcast_opml_all.opml) 和 [119 个 YouTube 频道](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_youtube_opml_all.opml)（第二波），合计 **551** 个订阅源。播客与 YouTube 的 OPML 也可从上述仓库批量导入 RSS 阅读器。接下来几天还会继续整理和分享更多来源。
+订阅源分享系列目前已完成两波：[375 个微信公众号（第一波）](./bestblogs_sources_wechat_part1.md)、[57 个播客](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_podcast_opml_all.opml) 和 [119 个 YouTube 频道](https://github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_youtube_opml_all.opml)（第二波），合计 **551** 个订阅源。播客与 YouTube 的 OPML 也可从上述仓库批量导入 RSS 阅读器。接下来几天还会继续整理和分享更多来源。
 
 BestBlogs 是 AI 驱动的私人阅读助手，支持摘要、翻译、解释和 AI 伴读。新用户可获 **7** 天体验会员，老用户可领取 **14** 天会员——从这份清单里挑几档来源试用即可。
 

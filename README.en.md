@@ -168,6 +168,8 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 **3,257 feeds · 9 topics · 6 platforms**　Updated December 26, 2026 · [Full directory](./opml/README.en.md)
 
+BestBlogs grew thanks to authors who publish on the open web, readers who share their subscriptions and developers who maintain open-source tools. We’ve checked for duplicate feeds and grouped the sources we follow into 23 OPML files so you can build your own reading list.
+
 Import an OPML file to follow each source individually in your reader. To read a single stream curated by BestBlogs, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds) above.
 
 | I want to… | Start here | What I get |
@@ -178,7 +180,7 @@ Import an OPML file to follow each source individually in your reader. To read a
 | Pick a format or language | [Choose by format or language](#choose-by-format-or-language) | For example, all 182 podcasts or all 1,141 Chinese feeds |
 | Build my own directory | [Full collection](./opml/bestblogs_public_rss.opml) | 3,257 feeds grouped into articles, podcasts, videos and X |
 
-**How to import**　Open a file, choose **Download raw file** on GitHub, then import the OPML file in your RSS reader. Start with one file. The full collection includes all subsets, and files from different sections overlap.
+**How to import**　Open a file, choose **Download raw file** on GitHub, then import the OPML file in your RSS reader. Start with one file. The full collection includes all subsets. Importing several files may create duplicates.
 
 ### Choose by topic
 
@@ -199,7 +201,7 @@ Import an OPML file to follow each source individually in your reader. To read a
 | Collection | Feeds |
 |---|---:|
 | [Web & independent podcasts](./opml/platforms/web.opml) | 1,563 |
-| [Active WeChat accounts](./opml/platforms/wechat.opml) | 671 |
+| [WeChat Official Accounts](./opml/platforms/wechat.opml) | 671 |
 | [X / Twitter](./opml/platforms/x.opml) | 530 |
 | [YouTube](./opml/bestblogs_youtube_opml_all.opml) | 282 |
 | [Bilibili](./opml/bestblogs_bilibili_opml_all.opml) | 105 |
@@ -222,18 +224,7 @@ Choose Xiaoyuzhou for those 106 shows alone. To include independent podcasts too
 | [English](./opml/languages/en.opml) | 2,115 |
 | [Korean](./opml/languages/ko.opml) | 1 |
 
-<details>
-<summary>Earlier collections and the Wechat2RSS snapshot</summary>
-
-The [original Wechat2RSS snapshot](./opml/bestblogs_wechat2rss_opml_all.opml) contains 660 accounts as of December 22, 2026. For everyday use, choose [active WeChat feeds](./opml/platforms/wechat.opml). The lists overlap.
-
-- **All (400)**: [BestBlogs_RSS_ALL.opml](./BestBlogs_RSS_ALL.opml)
-- **Articles (170)**: [BestBlogs_RSS_Articles.opml](./BestBlogs_RSS_Articles.opml)
-- **Podcasts (30)**: [BestBlogs_RSS_Podcasts.opml](./BestBlogs_RSS_Podcasts.opml)
-- **Videos (40)**: [BestBlogs_RSS_Videos.opml](./BestBlogs_RSS_Videos.opml)
-- **Twitter (160)**: [BestBlogs_RSS_Twitters.opml](./BestBlogs_RSS_Twitters.opml)
-
-</details>
+**Following a topic across sources?** You can [browse public columns on Dujian](https://dujian.net/columns) for free. With Pro, [create a private column](https://dujian.net/) around a question you care about, such as how engineering teams review AI-generated code. Tell Dujian what to prioritize and what to skip, then preview a sample issue before you subscribe.
 
 Have a quality RSS source to recommend? [Open an Issue](https://github.com/ginobefun/BestBlogs/issues).
 
