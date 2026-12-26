@@ -6,12 +6,12 @@ The open web and open-source tools helped us build BestBlogs. To give back, we�
 
 Updated December 26, 2026 · **3,257 unique feeds**
 
-- [Starter pack](bestblogs_starter.opml) · 36 sources, two in Chinese and two in English for each of nine topics. Examples include 机器之心 and 腾讯技术工程.
+- [Starter pack](bestblogs_starter.opml) · 50 feeds. Popular feeds across nine topics, including 量子位, InfoQ 中文, TED and Aeon. All 50 come from the high and medium priority groups.
 - [Full collection](bestblogs_public_rss.opml) · All sources grouped by articles, podcasts, videos and X. Examples include 量子位 and InfoQ 中文.
 
 **Import**　Open a file on GitHub, click **Download raw file**, then choose **Import OPML** in your RSS reader. Pick one file to start. Collections overlap.
 
-**Try this with an AI assistant**　Share this page and ask it to suggest two collections based on your interests. Attach the downloaded OPML files to narrow the list to ten feeds, including two outside your usual reading. Ask it to keep the original feed URLs.
+**Ask AI to choose 30 feeds**　Attach a downloaded OPML file and describe your interests. Ask for 20 feeds that match them and 10 that broaden your perspective. Keep the original feed URLs and export the two groups as one OPML file.
 
 ## By priority
 
@@ -24,6 +24,8 @@ These three collections group feeds by their priority at BestBlogs. Each feed ap
 | [Normal priority](priorities/normal.opml) | 2,492 | Berryxia.AI · 卫斯理 |
 
 Within each folder, feeds are ordered by BestBlogs followers, reads in the past three months and how often new items appeared over that period. Readers that sort alphabetically may change the order. We weight followers, reads and update frequency at 50%, 35% and 15% after log scaling. We estimate frequency from items indexed in three months, capped at 90. Missing metrics add no points.
+
+We regularly review subscriber counts, reads, update frequency and content ratings to adjust priorities, categories and tags. Reader activity and discoveries from Dujian columns help us find new writers and retire stale feeds.
 
 ## By topic
 
@@ -74,4 +76,4 @@ All content belongs to its creators.
 
 [BestBlogs](https://www.bestblogs.dev/) summarizes individual pieces and highlights key points. With Pro, your daily brief highlights items based on the sources you follow and your reading preferences.
 
-To follow a question over time, [browse public columns on Dujian](https://dujian.net/columns) for free. With Pro, [create a private column](https://dujian.net/). Try “How do engineering teams review AI-generated code? Prioritize first-hand accounts and skip product announcements.” Preview a sample issue and refine your preferences before subscribing.
+With [Dujian](https://dujian.net/) Pro, use your shortlist of 30 feeds to create a private column. Choose preferred sources, describe what you want to read and preview a sample issue. Set a daily schedule and enable email delivery to receive new issues at your verified address. You can also [read public columns](https://dujian.net/columns) for free.

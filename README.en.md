@@ -170,14 +170,14 @@ Full parameter reference: [BestBlogs_RSS_Doc.md](./BestBlogs_RSS_Doc.md)
 
 The open web and open-source tools helped us build BestBlogs. To give back, we’ve organized our feeds into 25 OPML files you can use in your own reader.
 
-- [Starter pack · 36 feeds](./opml/bestblogs_starter.opml) — Two Chinese and two English sources for each of nine topics. Examples include 机器之心 and 腾讯技术工程.
+- [Starter pack · 50 feeds](./opml/bestblogs_starter.opml) — Popular feeds across nine topics, including 量子位, InfoQ 中文, TED and Aeon. All 50 come from the high and medium priority groups.
 - [Full collection · 3,257 feeds](./opml/bestblogs_public_rss.opml) — Grouped into articles, podcasts, videos and X. Examples include 量子位 and InfoQ 中文.
 
 Choose by [priority](#choose-by-priority) · [topic](#choose-by-topic) · [platform](#choose-by-platform) · [format or language](#choose-by-format-or-language)
 
 Open a file and choose **Download raw file**, then **Import OPML** in your reader. To follow our editorial picks in one stream, use the [BestBlogs RSS feeds](#7-bestblogs-rss-feeds).
 
-**Try this with an AI assistant**　Share this page and ask it to suggest two collections based on your interests. Attach the downloaded OPML files to narrow the list to ten feeds, including two outside your usual reading. Ask it to keep the original feed URLs.
+**Ask AI to choose 30 feeds**　Attach a downloaded OPML file and describe your interests. Ask for 20 feeds that match them and 10 that broaden your perspective. Keep the original feed URLs and export the two groups as one OPML file.
 
 ### Choose by priority
 
@@ -238,7 +238,7 @@ WeChat, X, Xiaoyuzhou and Bilibili feeds use conversion services and may be dela
 
 [BestBlogs](https://www.bestblogs.dev/) summarizes individual pieces and highlights key points. With Pro, your daily brief highlights items based on the sources you follow and your reading preferences.
 
-To follow a question over time, [browse public columns on Dujian](https://dujian.net/columns) for free. With Pro, [create a private column](https://dujian.net/). Try “How do engineering teams review AI-generated code? Prioritize first-hand accounts and skip product announcements.” Preview a sample issue and refine your preferences before subscribing.
+With [Dujian](https://dujian.net/) Pro, use your shortlist of 30 feeds to create a private column. Choose preferred sources, describe what you want to read and preview a sample issue. Set a daily schedule and enable email delivery to receive new issues at your verified address. You can also [read public columns](https://dujian.net/columns) for free.
 
 ---
 

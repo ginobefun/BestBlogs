@@ -1,65 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>精选入门包 / Starter (36) · BestBlogs 整理</title>
-    <dateModified>Sat, 26 Dec 2026 04:27:10 GMT</dateModified>
+    <title>精选入门包 / Starter (50) · BestBlogs 整理</title>
+    <dateModified>Sat, 26 Dec 2026 04:37:46 GMT</dateModified>
     <ownerName>BestBlogs</ownerName>
     <ownerId>https://www.bestblogs.dev/</ownerId>
   </head>
   <body>
     <outline text="人工智能 / Artificial Intelligence" title="人工智能 / Artificial Intelligence">
+      <outline text="量子位" title="量子位" type="rss" xmlUrl="https://www.qbitai.com/feed" />
       <outline text="机器之心" title="机器之心" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8d97af31b0de9e48da74558af128a4673d78c9a3.xml" />
       <outline text="Hugging Face - Blog" title="Hugging Face - Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" />
-      <outline text="DeepSeek" title="DeepSeek" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml" />
-      <outline text="vLLM Blog" title="vLLM Blog" type="rss" xmlUrl="https://vllm.ai/blog/atom.xml" />
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" />
+      <outline text="Latent.Space" title="Latent.Space" type="rss" xmlUrl="https://www.latent.space/feed" />
+      <outline text="Simon Willison's Weblog" title="Simon Willison's Weblog" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" />
+      <outline text="宝玉(@dotey)" title="宝玉(@dotey)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/97f1484ae48c430fbbf3438099743674" />
     </outline>
     <outline text="编程技术 / Programming &amp; Technology" title="编程技术 / Programming &amp; Technology">
+      <outline text="InfoQ 中文" title="InfoQ 中文" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/13da94d7eb314b49fa251cb7e8399cae29d772db.xml" />
       <outline text="腾讯技术工程" title="腾讯技术工程" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1e0ac39f8952b2e7f0807313cf2633d25078a171.xml" />
-      <outline text="大淘宝技术" title="大淘宝技术" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/26fef2307bebc8673703f7e726982d8f56c9a219.xml" />
-      <outline text="Martin Fowler" title="Martin Fowler" type="rss" xmlUrl="https://martinfowler.com/feed.atom" />
-      <outline text="Engineering at Meta" title="Engineering at Meta" type="rss" xmlUrl="https://engineering.fb.com/feed/" />
+      <outline text="阿里技术" title="阿里技术" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6535a444e9651fecae3383363be7589acdebe2b6.xml" />
+      <outline text="字节跳动技术团队" title="字节跳动技术团队" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d3a9e4d6f125cc98d1691dbc30cd97fec7ae2d03.xml" />
+      <outline text="freeCodeCamp" title="freeCodeCamp" type="rss" xmlUrl="https://www.freecodecamp.org/news/rss/" />
+      <outline text="The GitHub Blog" title="The GitHub Blog" type="rss" xmlUrl="https://github.blog/feed/" />
+      <outline text="The Cloudflare Blog" title="The Cloudflare Blog" type="rss" xmlUrl="https://blog.cloudflare.com/rss" />
+    </outline>
+    <outline text="商业科技 / Business &amp; Technology" title="商业科技 / Business &amp; Technology">
+      <outline text="腾讯科技" title="腾讯科技" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/a81bdfcbb9eefe870d285e81510ffa1af26e4520.xml" />
+      <outline text="Founder Park" title="Founder Park" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f940695505f2be1399d23cc98182297cadf6f90d.xml" />
+      <outline text="张小珺Jùn｜商业访谈录" title="张小珺Jùn｜商业访谈录" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/626b46ea9cbbf0451cf5a962" />
+      <outline text="跨国串门儿计划" title="跨国串门儿计划" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/670f3da40d2f24f28978736f" />
+      <outline text="少数派" title="少数派" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f0e37a7d597231efed4bf6dd05b5d904de6dbcc1.xml" />
+      <outline text="Paul Graham(@paulg)" title="Paul Graham(@paulg)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/900549ddadf04e839d3f7a17ebaba3fc" />
     </outline>
     <outline text="媒体资讯 / News &amp; Media" title="媒体资讯 / News &amp; Media">
       <outline text="爱范儿" title="爱范儿" type="rss" xmlUrl="https://www.ifanr.com/feed" />
+      <outline text="南方周末" title="南方周末" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/eeb58b367f5515e9e3b56a8517aac4f7a71ce821.xml" />
+      <outline text="新周刊" title="新周刊" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/caded2232a667e519168abd292ed0784d1442c69.xml" />
+      <outline text="TED" title="TED" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCAuUUnT6oDeKwE6v1NGQxug" />
       <outline text="人物" title="人物" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ffd27daeb694ea7d39b113aa143deb3669d4a4a4.xml" />
-      <outline text="Hacker News: Front Page" title="Hacker News: Front Page" type="rss" xmlUrl="https://hnrss.org/frontpage" />
-      <outline text="Nieman Lab" title="Nieman Lab" type="rss" xmlUrl="https://www.niemanlab.org/feed/" />
+    </outline>
+    <outline text="财经经济 / Finance &amp; Economics" title="财经经济 / Finance &amp; Economics">
+      <outline text="财联社" title="财联社" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/8e9c7dfaf07013f4da379dd0f87c3a298f2ed501.xml" />
+      <outline text="华尔街见闻" title="华尔街见闻" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4162e7fc1ecdeca20d88e9ce3fa0d9070af3eaff.xml" />
+      <outline text="央视财经" title="央视财经" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f53a1ab575594fbfdcb65815157c1eccf2de048a.xml" />
+      <outline text="猫笔刀" title="猫笔刀" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/21762bfa023b817580db467d80c446ec0dd752fe.xml" />
+      <outline text="知行小酒馆" title="知行小酒馆" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6013f9f58e2f7ee375cf4216" />
     </outline>
     <outline text="产品设计 / Product &amp; Design" title="产品设计 / Product &amp; Design">
       <outline text="人人都是产品经理" title="人人都是产品经理" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/2d790e38f8af54c5af77fa5fed687a7c66d34c22.xml" />
-      <outline text="Lenny's Podcast" title="Lenny's Podcast" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC6t1O76G0jYXOAoYCm153dA" />
-      <outline text="Figma" title="Figma" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCQsVmhSa4X-G3lHlUtejzLA" />
-      <outline text="辛未设计" title="辛未设计" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/d75c62128ef444cd448fbff98147be54aaa90bcf.xml" />
-    </outline>
-    <outline text="商业科技 / Business &amp; Technology" title="商业科技 / Business &amp; Technology">
-      <outline text="Y Combinator" title="Y Combinator" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCcefcZRL2oaA_uBNeo5UOWg" />
-      <outline text="硅谷101" title="硅谷101" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e5c52c9418a84a04625e6cc" />
-      <outline text="晚点LatePost" title="晚点LatePost" type="rss" xmlUrl="https://rsshub.bestblogs.dev/bilibili/user/video/478559884/0" />
-      <outline text="Sequoia Capital" title="Sequoia Capital" type="rss" xmlUrl="https://sequoiacap.com/feed/" />
-    </outline>
-    <outline text="财经经济 / Finance &amp; Economics" title="财经经济 / Finance &amp; Economics">
-      <outline text="知行小酒馆" title="知行小酒馆" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6013f9f58e2f7ee375cf4216" />
-      <outline text="面基" title="面基" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6388760f22567e8ea6ad070f" />
-      <outline text="Musings on Markets" title="Musings on Markets" type="rss" xmlUrl="https://aswathdamodaran.blogspot.com/rss.xml" />
-      <outline text="Invest Like The Best" title="Invest Like The Best" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCpQBb0fToph3jrDulwz1iUQ" />
-    </outline>
-    <outline text="生活文化 / Lifestyle &amp; Culture" title="生活文化 / Lifestyle &amp; Culture">
-      <outline text="Aeon | a world of ideas" title="Aeon | a world of ideas" type="rss" xmlUrl="https://aeon.co/feed.rss" />
-      <outline text="The Marginalian" title="The Marginalian" type="rss" xmlUrl="https://www.themarginalian.org/feed/" />
-      <outline text="看理想圆桌" title="看理想圆桌" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e4ff4c7418a84a046977618" />
-      <outline text="澎湃 · 私家历史" title="澎湃 · 私家历史" type="rss" xmlUrl="https://rsshub.bestblogs.dev/thepaper/list/25457" />
-    </outline>
-    <outline text="体育 / Sports" title="体育 / Sports">
-      <outline text="体坛周报" title="体坛周报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/43e3b2bdf6d571e6b0cb02441d4046509ce61a38.xml" />
-      <outline text="网球之家" title="网球之家" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/64a019a1e45694a099bfb865ef40ffe944f47cb4.xml" />
-      <outline text="Cycling Weekly" title="Cycling Weekly" type="rss" xmlUrl="https://www.cyclingweekly.com/feeds.xml" />
-      <outline text="FanGraphs Baseball · Daily Graphings" title="FanGraphs Baseball · Daily Graphings" type="rss" xmlUrl="https://blogs.fangraphs.com/category/daily-graphs/feed/" />
+      <outline text="Ding(@dingyi)" title="Ding(@dingyi)" type="rss" xmlUrl="https://api.xgo.ing/rss/user/da142413d31e432ea2e850d2e37239eb" />
+      <outline text="Clip设计夹" title="Clip设计夹" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/ebd5f5bd705dd531066eeca5ee500a1e6a269e17.xml" />
+      <outline text="Product School" title="Product School" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC6hlQ0x6kPbAGjYkoz53cvA" />
+      <outline text="UX Collective" title="UX Collective" type="rss" xmlUrl="https://uxdesign.cc/feed" />
     </outline>
     <outline text="效率成长 / Productivity &amp; Growth" title="效率成长 / Productivity &amp; Growth">
-      <outline text="返朴" title="返朴" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/950508da45d4ca1be856422f6fcc6c9822ea0439.xml" />
-      <outline text="Forte Labs" title="Forte Labs" type="rss" xmlUrl="https://fortelabs.com/feed/" />
-      <outline text="神经现实" title="神经现实" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/66c8815235aa2853fb61e2f08d5bd930b4156cef.xml" />
-      <outline text="Stanford Online" title="Stanford Online" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCBa5G_ESCn8Yd4vw5U-gIcg" />
+      <outline text="笔记侠" title="笔记侠" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/4c5d9bcc2fbfcd1dc81fb67559653f8957ef4760.xml" />
+      <outline text="罗辑思维" title="罗辑思维" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/63deef75fd7e51c6717d17d9215d1969f99f401c.xml" />
+      <outline text="效率火箭" title="效率火箭" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/86d7291e830e7503595cb126a6d225fb80d7c1ae.xml" />
+      <outline text="L先生说" title="L先生说" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/31c7fb6f7959a5ff90ae997b536e78b8b3f23321.xml" />
+      <outline text="纵横四海" title="纵横四海" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/62694abdb221dd5908417d1e" />
+    </outline>
+    <outline text="生活文化 / Lifestyle &amp; Culture" title="生活文化 / Lifestyle &amp; Culture">
+      <outline text="槽边往事" title="槽边往事" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/0e8853d7a9fba6a4ed3556806c0ee832539a703e.xml" />
+      <outline text="三联生活周刊" title="三联生活周刊" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/29d9e4b80072d04e39dc5a25735733853496390d.xml" />
+      <outline text="知乎日报" title="知乎日报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/66409f5474b55660063087a3aa0cee09949c60e6.xml" />
+      <outline text="理想国imaginist" title="理想国imaginist" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/cecf220bb3ee02e582839f1f70df4160a8485ecf.xml" />
+      <outline text="Aeon | a world of ideas" title="Aeon | a world of ideas" type="rss" xmlUrl="https://aeon.co/feed.rss" />
+      <outline text="果壳" title="果壳" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/f6110e1e1dd6986dacc3aa77cc3ea15dbe00ebdc.xml" />
+    </outline>
+    <outline text="体育 / Sports" title="体育 / Sports">
+      <outline text="张佳玮写字的地方" title="张佳玮写字的地方" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/5019ddf8938007d443a07a12874aa10d3a5bdfb5.xml" />
+      <outline text="体坛周报" title="体坛周报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/43e3b2bdf6d571e6b0cb02441d4046509ce61a38.xml" />
+      <outline text="足球报" title="足球报" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/6f55a87674766367be332b6d463021613c2b8630.xml" />
+      <outline text="腾讯NBA" title="腾讯NBA" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/b8cdac6015dab300f2468038221dfd297dceacc1.xml" />
     </outline>
   </body>
 </opml>
