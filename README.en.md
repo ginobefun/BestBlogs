@@ -9,6 +9,8 @@ Want to follow a topic over time? **[Dujian (读见网 · dujian.net)](https://d
 
 <p align="center">
   <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 Try BestBlogs →</b></a> &nbsp;·&nbsp;
+  <a href="https://www.bestblogs.dev/en/2026?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-annual-2026"><b>📊 2026 Year in Review</b></a> &nbsp;·&nbsp;
+  <a href="https://www.bestblogs.dev/en/annual/2026?utm_source=github&utm_medium=readme&utm_campaign=personal-annual-2026"><b>📖 My Year in Reading</b></a> &nbsp;·&nbsp;
   <a href="https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-dujian"><b>📖 Explore Dujian (dujian.net)</b></a> &nbsp;·&nbsp;
   <a href="https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-secondary"><b>📬 Subscribe to BestBlogs Weekly</b></a> &nbsp;·&nbsp;
   <a href="https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-pro"><b>⭐ Explore Pro</b></a> &nbsp;·&nbsp;
@@ -322,6 +324,8 @@ BestBlogs and Dujian are built in public. Here are behind-the-scenes posts on pr
 
 | Post | Date | Summary |
 |---|---|---|
+| [2026 Top 100 sources and reads (ZH)](./posts/20270101_bestblogs_2026/BestBlogs-2026-Top100.md) | Jan 2027 | Two rankings with reading links and Top 10 posters |
+| [What did BestBlogs readers read in 2026? (ZH)](./posts/20261231_bestblogs_2026_year_in_review.md) | Dec 2026 | Full-year figures, four reading trends and the story behind Dujian |
 | [Year Three of BestBlogs: A Letter to Our Readers (ZH)](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=build-in-public-letter) | Dec 2026 | Three-year recap, clear BestBlogs × Dujian boundary, 2027 roadmap, and column host invitation |
 | [Turn What You Care About Into a Column: Thoughts on BestBlogs 3.0 (ZH)](./posts/20260831_bestblogs_3_start_from_what_you_care_about.mdx) | Aug 2026 | Moving from source feeds to intent-driven ongoing columns — the origin of Dujian |
 | [BestBlogs Source Curation Vol. 3: High-Quality AI Sources (ZH)](./posts/bestblogs_sources_part3_ai_high_quality_sources.md) | Jun 2026 | High-quality AI sources selected from our full source directory and interest tag taxonomy |
