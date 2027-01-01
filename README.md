@@ -9,7 +9,8 @@ BestBlogs 帮你从 RSS、Newsletter、X、YouTube 和播客中发现值得读�
 
 <p align="center">
   <a href="https://bestblogs.dev/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-primary"><b>🚀 打开 BestBlogs →</b></a> &nbsp;·&nbsp;
-  <a href="https://bestblogs.dev/2026?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-annual-2026"><b>📊 2026 年度报告</b></a> &nbsp;·&nbsp;
+  <a href="https://www.bestblogs.dev/2026?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-annual-2026"><b>📊 2026 年度报告</b></a> &nbsp;·&nbsp;
+  <a href="https://www.bestblogs.dev/annual/2026?utm_source=github&utm_medium=readme&utm_campaign=personal-annual-2026"><b>📖 我的年度阅读回顾</b></a> &nbsp;·&nbsp;
   <a href="https://dujian.net/?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-dujian"><b>📖 探索读见（dujian.net）</b></a> &nbsp;·&nbsp;
   <a href="https://bestblogs.dev/newsletter?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-secondary"><b>📬 订阅《BestBlogs 精选周刊》</b></a> &nbsp;·&nbsp;
   <a href="https://bestblogs.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=hero-cta-pro"><b>⭐ 了解 Pro</b></a> &nbsp;·&nbsp;
@@ -323,7 +324,8 @@ BestBlogs 与读见完全公开建造过程，以下是部分建造日志与背�
 
 | 文章 | 日期 | 说明 |
 |---|---|---|
-| [2026 这一年，BestBlogs 的读者都在读什么？](./posts/20261231_bestblogs_2026_year_in_review.md) | 2026-12 | 2026 年度数据与四个内容信号、热读 Top 10、BestBlogs 2.0 到读见的演进与个人年度回顾 |
+| [2026 年度订阅源与热读内容 Top 100](./posts/20270101_bestblogs_2026/BestBlogs-2026-Top100.md) | 2027-01 | 两份完整清单、来源代表作与 Top 10 海报 |
+| [2026 这一年，BestBlogs 的读者都在读什么？](./posts/20261231_bestblogs_2026_year_in_review.md) | 2026-12 | 全年数据、四个阅读趋势、热读前十和读见的由来 |
 | [做 BestBlogs 的第三年，想给你写封信](https://dujian.net/announcements/20261221?utm_source=github&utm_medium=readme&utm_campaign=build-in-public-letter) | 2026-12 | 三年回顾、BestBlogs 与读见的清晰分工、2027 规划与专栏主理人招募 |
 | [把你关心的变成专栏：谈谈 BestBlogs 3.0 的一些思考](./posts/20260831_bestblogs_3_start_from_what_you_care_about.mdx) | 2026-08 | 从「订阅源与早报」走向「用户意图驱动的持续专栏」——读见的起点 |
 | [BestBlogs 订阅源分享第三波：AI 领域高质量来源篇](./posts/bestblogs_sources_part3_ai_high_quality_sources.md) | 2026-06 | 基于全量订阅源与标签体系整理的 AI 领域高质量内容来源清单 |
